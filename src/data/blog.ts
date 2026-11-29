@@ -39,6 +39,90 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-11-29-1627',
+    title: 'Hotteok: the Korean sweet pancake you should not bite too fast',
+    description:
+      'What hotteok is, the fillings to try (brown sugar, seeds, glass noodles), how to eat it without burning your mouth, and where to find it in Seoul and Busan.',
+    teaser: 'The filling is lava. Everybody learns that once.',
+    icon: 'pancakes',
+    date: '2026-11-29',
+    updated: '2026-11-29',
+    keywords: ['Hotteok', 'KoreanStreetFood', 'KoreanSnack', 'WinterInKorea', 'BusanFood', 'SeoulFood', 'KoreanFood', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'hotteok-seed-cup.jpg',
+        alt: 'A hand holding a folded seed hotteok in a paper cup, stuffed with sunflower and pumpkin seeds, on a busy evening street',
+        caption: 'Seed hotteok, folded into a paper cup so you can eat it as you walk.',
+        href: 'https://commons.wikimedia.org/wiki/File:Ssiat-hotteok.jpg',
+        credit: { author: 'bryan...', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "When it gets cold in Korea, small carts with a hot griddle show up on street corners. Some sell fish bread. The ones with the longer queue often sell **호떡** (hotteok).",
+      },
+      {
+        type: 'p',
+        text: "It's a soft yeast dough wrapped around **brown sugar, cinnamon and crushed nuts**, fried in oil until the outside is crisp. By the time it reaches you, the sugar inside has melted into syrup.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'hot_face', text: 'How not to burn your tongue' },
+      {
+        type: 'p',
+        text: "That syrup is very hot. The classic first-timer move is a big bite straight into the middle. You only make it once.",
+      },
+      {
+        type: 'img',
+        src: 'hotteok-syrup-inside.jpg',
+        alt: 'A bitten hotteok held between fingers, showing the shiny brown sugar syrup inside',
+        caption: 'The brown sugar turns to syrup inside. Start from the edge.',
+        href: 'https://commons.wikimedia.org/wiki/File:Hotteokfilling.jpg',
+        credit: { author: 'keizie', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'list',
+        items: [
+          'Take it in its paper cup or folded paper, so the syrup stays off your fingers and your coat.',
+          'Bite the edge first and let the steam out.',
+          'Give it a minute. It is still great warm, and much kinder.',
+        ],
+      },
+      {
+        type: 'p',
+        text: "Most stalls charge about ₩1,500 to ₩2,500 for one. Recent reviews put the famous one at **Namdaemun Market** at ₩2,500.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'peanuts', text: 'Which one to try' },
+      {
+        type: 'img',
+        src: 'hotteok-griddle-press.jpg',
+        alt: 'Hotteok frying in oil on a street griddle in Busan, one being flattened with a round metal press, a tray of seeds behind',
+        caption: 'A hotteok griddle in Busan. The round press flattens each one, and the seeds wait in the tray.',
+        href: 'https://commons.wikimedia.org/wiki/File:Busan_20241221_131804.jpg',
+        credit: { author: 'Ka23 13', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'dishes',
+        items: [
+          { icon: 'pancakes', text: "**Classic**: brown sugar, cinnamon and nuts. Start here." },
+          { icon: 'peanuts', text: "**씨앗호떡** (ssiat hotteok), seed hotteok: Busan's version. After frying, it's cut open and stuffed with sunflower and pumpkin seeds. Look for it around **BIFF Square** in Nampo-dong." },
+          { icon: 'bread', text: "[야채호떡](https://www.google.com/search?tbm=isch&q=%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%BC%EC%B1%84%ED%98%B8%EB%96%A1) (yachae hotteok), vegetable hotteok: savoury, filled with glass noodles and vegetables, at Namdaemun Market. Expect a queue." },
+          { icon: 'teacup_without_handle', text: "[녹차호떡](https://www.google.com/search?tbm=isch&q=%EB%85%B9%EC%B0%A8%ED%98%B8%EB%96%A1) (nokcha hotteok), green tea hotteok: a green dough you'll see around **Insadong**." },
+        ],
+      },
+      {
+        type: 'p',
+        text: "Hotteok came to Korea with Chinese merchants, and Koreans made it sweet. It even gave the language a saying: **호떡집에 불났다** (hotteokjibe bul natda), the hotteok shop is on fire, for any place that's suddenly loud and chaotic.",
+      },
+      { type: 'route', cityId: 'busan', pathId: 'villages-and-hotspots', text: 'Our Busan walk passes BIFF Square and the Nampo-dong markets, where the seed hotteok carts stand' },
+      {
+        type: 'verdict',
+        text: "Fish bread is cuter, but hotteok is the one we'd queue for on a cold evening. Eat it in its paper cup, start at the edge, and wait a minute.",
+      },
+    ],
+  },
+  {
     id: '2026-11-28-1730',
     title: 'Korean age: why a bowl of rice cake soup makes you a year older',
     description:
