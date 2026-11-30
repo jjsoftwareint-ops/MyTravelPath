@@ -380,7 +380,7 @@ export const cities: City[] = [
         seoDescription:
           'Walk Gyeongbokgung stop by stop on the official course, then Changdeokgung, Changgyeonggung, Deoksugung and Gyeonghuigung. Guard ceremony times, hours, night tours.',
         duration: 'Full day',
-        updated: '2026-11-12',
+        updated: '2026-11-30',
         tags: [{ icon: 'village', label: 'Traditional' }, { icon: 'moon', label: 'Night walk' }],
         whyVisit: [
           "Five royal palaces sit within walking distance of each other in the old city, and **a stroll through them in hanbok is the picture of a Seoul trip**.",
@@ -524,6 +524,7 @@ export const cities: City[] = [
               places: [
                 "[[Heunghwamun Gate|경희궁 흥화문]], at the end of Jeongdong-gil. This palace has no ticket.",
                 "[[Sungjeongjeon|경희궁 숭정전]], the throne hall on its stone terraces, **with hardly any visitors**.",
+                "[[Dilkusha|종로 딜쿠샤]], a 7-minute walk up the hill past the palace: the 1920s red-brick house of the American reporter Albert Taylor, and the model for the house in the drama **100 Days of Deception**. A small museum now, {red:closed on Mondays}.",
               ],
             },
             {
@@ -3932,7 +3933,7 @@ export const cities: City[] = [
         seoTitle: 'K-drama filming locations in Korea: 20 spots on a map',
         seoDescription:
           'Where Korean dramas were filmed: Mr. Sunshine, The Glory, Goblin, Winter Sonata, Jumong and more. Over 20 sets and locations on one map, with the drama behind each place.',
-        updated: '2026-11-17',
+        updated: '2026-11-30',
         image: 'kdrama.jpg',
         imageCredit: 'Photo: Choi2451 · CC BY-SA 4.0',
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1EYhgxfPiltP6Ns7IbUJQiuwoBN6ha2U',
@@ -3977,6 +3978,7 @@ export const cities: City[] = [
             "[[Korean Folk Village|용인 한국민속촌]], Yongin: a Joseon-style village with a market street and a government office. One report names KBS2's Eun-ae-ha-neun Doejeok-nim-a, shot at its Jeju-mok bridge.",
             "[[Wolhwawon Garden|수원 월화원]], Hyowon Park, Suwon: a Cantonese garden built under a 2003 Gyeonggi–Guangdong friendship agreement. Known as a location of Scarlet Heart: Ryeo and Moonlight Drawn by Clouds, both 2016.",
             "[[Unhyeongung Yanggwan|서울 운현궁 양관]], Seoul: the Western-style house of the Unhyeongung estate. Goblin used Unhyeongung as Kim Shin's house; the sources I found do not say which building. Duksung Women's University uses the Yanggwan today.",
+            "[[Dilkusha|100일의 거짓말 딜쿠샤]], Haengchon-dong, Seoul: the 1920s red-brick house of the American reporter Albert Taylor. The art team of **100 Days of Deception** (2026) built the house Huiwon after it; the scenes were shot on a set, not here. A small museum now, {red:closed on Mondays}.",
             "[[Yanghwajin Historical Park|서울 양화진 역사공원]], Seoul: a riverside history park with a public toilet at its car park. I found no named drama here; it is a calm Han River stop between the other places.",
             "[[Incheon Open Port Street|인천 개항장 거리]]: the late-1800s port district. Mr. Sunshine is set in this era and its characters sail from Jemulpo, though it was filmed in Nonsan. Incheon's Goblin course also passes Freedom Park and the Jemulpo Club.",
             "[[Cheongnaru|인천 청라호수공원]], Cheongna Lake Park: the pavilion beside the baduk-park scenes of The Glory. It began as a temporary set, so check what stands there now (see the box above).",
