@@ -39,6 +39,85 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-11-30-2002',
+    title: '100 Days of Deception on Netflix, and the real Seoul house behind it',
+    description:
+      "100 Days of Deception: a pickpocket spies inside the colonial government in 1932 Seoul. What it's about, and the real red-brick house behind its set.",
+    teaser: 'A pickpocket, a spy mission and a 100-day clock.',
+    icon: 'clapper_board',
+    date: '2026-11-30',
+    updated: '2026-11-30',
+    keywords: ['100DaysOfDeception', 'KDrama', 'Netflix', 'KimYouJung', 'ParkJinYoung', 'Dilkusha', 'Gyeongseong', 'SeoulHistory', 'KoreaTravel'],
+    body: [
+      {
+        type: 'p',
+        text: "Our pick for a cold weekend is **100 Days of Deception**, **100일의 거짓말** (baegirui geojinmal), a Korean drama on Netflix. The last two episodes aired this weekend, so all 16 are there to watch in one go.",
+      },
+      {
+        type: 'video',
+        id: 'P0ElxnFyfXY',
+        title: '100 Days of Deception | Official Trailer | Netflix',
+        caption: 'The official trailer. Video: Netflix K-Content on YouTube.',
+      },
+      { type: 'h', text: 'What it is about', icon: 'hourglass_not_done' },
+      {
+        type: 'p',
+        text: "Seoul, 1932. The city is called **경성** (Gyeongseong) and Korea is under Japanese rule. Lee Ga-kyung is the best pickpocket in town, and all she wants is a ticket to America.",
+      },
+      {
+        type: 'p',
+        text: "Then a secret independence group makes her an offer. She goes undercover as a trainee interpreter inside the colonial government, and she has **100 days** to get what they need. The man she has to fool is its star interpreter.",
+      },
+      {
+        type: 'p',
+        text: "**Kim You-jung** plays the thief and **Park Jin-young**, Jinyoung of GOT7, plays the interpreter. The director made Extraordinary Attorney Woo, and in Korea the show kept coming first in its weekend time slot.",
+      },
+      {
+        type: 'p',
+        text: "Expect spies, a forbidden romance and a lot of very good 1930s coats and hats.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', text: 'The house is real', icon: 'house_with_garden' },
+      {
+        type: 'img',
+        src: 'dilkusha-seoul-house.jpg',
+        alt: 'Dilkusha, a two-storey red-brick house with arched white windows and a tall chimney, in Jongno, Seoul',
+        caption: 'Dilkusha in Jongno, the red-brick house behind the drama’s Huiwon.',
+        href: 'https://commons.wikimedia.org/wiki/File:Dilkusha_House_Seoul_02.jpg',
+        credit: { author: 'Grapesurgeon', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "Two of the resistance fighters live undercover in a red-brick house the show calls Huiwon. Its art team built it after **Dilkusha**, **딜쿠샤** (dilkusha), a real house that still stands in Jongno, Seoul.",
+      },
+      {
+        type: 'p',
+        text: "An American reporter, Albert Taylor, built it for his family in the 1920s and named it in Persian: \"palace of a joyful heart\". It was restored in 2021 and is now a small museum run by the Seoul Museum of History.",
+      },
+      {
+        type: 'img',
+        src: 'dilkusha-seoul-living-room.jpg',
+        alt: 'A living room at Dilkusha with a red-brick fireplace, pale blue walls, a patterned rug and old lamps',
+        caption: 'Inside Dilkusha, the rooms furnished again as a family home.',
+        href: 'https://commons.wikimedia.org/wiki/File:Dilkusha_House_Seoul_12.jpg',
+        credit: { author: 'Grapesurgeon', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "A small thing fans have noticed: in the drama the house's first owner is a British reporter. The real one was American.",
+      },
+      {
+        type: 'p',
+        text: "It's up a quiet lane near Dongnimmun Station. Check the Seoul Museum of History website for the opening days before you go.",
+      },
+      {
+        type: 'verdict',
+        text: 'Our verdict: start it on a cold weekend, then go and stand in front of the real house.',
+      },
+    ],
+  },
+  {
     id: '2026-11-29-1627',
     title: 'Hotteok: the Korean sweet pancake you should not bite too fast',
     description:
