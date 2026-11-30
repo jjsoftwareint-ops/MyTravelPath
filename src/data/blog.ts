@@ -111,6 +111,17 @@ export const posts: Post[] = [
         type: 'p',
         text: "It's up a quiet lane near Dongnimmun Station. Check the Seoul Museum of History website for the opening days before you go.",
       },
+      { type: 'space' },
+      {
+        type: 'p',
+        text: "And the song that stays in your head after the last episode: **환희** (hwanhui), \"joy\", by **Lee Young-hoon**, from the drama's soundtrack.",
+      },
+      {
+        type: 'video',
+        id: 'gMlXqKOPjWQ',
+        title: 'Lee Young-hoon - 환희 (hwanhui), 100 Days of Deception OST',
+        caption: 'The song with its lyrics. Video: Lyrical on YouTube.',
+      },
       {
         type: 'verdict',
         text: 'Our verdict: start it on a cold weekend, then go and stand in front of the real house.',
