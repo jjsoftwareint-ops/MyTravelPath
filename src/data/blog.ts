@@ -39,6 +39,70 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-01-1541',
+    title: 'Why Koreans eat seaweed soup on their birthday (miyeokguk)',
+    description:
+      'Why Koreans eat seaweed soup, miyeokguk, on their birthday: the new-mother custom behind it, the whale story, and why students never eat it before an exam.',
+    teaser: 'The birthday bowl is really for your mum.',
+    icon: 'pot_of_food',
+    date: '2026-12-01',
+    updated: '2026-12-01',
+    keywords: ['Miyeokguk', 'SeaweedSoup', 'KoreanBirthday', 'KoreanCulture', 'KoreanFood', 'KoreanCustoms', 'Suneung', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'miyeokguk-seaweed-soup.jpg',
+        alt: 'A grey ceramic bowl of Korean seaweed soup, dark green seaweed in a clear broth, on a wooden table',
+        caption: 'Miyeokguk, the soup on every Korean birthday table.',
+        href: 'https://commons.wikimedia.org/wiki/File:Miyeok-guk.jpg',
+        credit: { author: 'National Institute of Korean Language', license: 'CC BY-SA 2.0 KR', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "Ask a Korean friend what they had for breakfast on their birthday. Odds are it was **미역국** (miyeokguk): a dark green soup of soft seaweed, usually cooked with beef and a splash of sesame oil.",
+      },
+      {
+        type: 'p',
+        text: "We thought it was just a quirky birthday dish. Then we learned who the soup is really about, and it isn't the person blowing out the candles.",
+      },
+      { type: 'h', text: 'A bowl for your mum', icon: 'shortcake' },
+      {
+        type: 'p',
+        text: "In Korea, a new mother eats seaweed soup after giving birth, often at every meal for weeks. Seaweed is full of iron, iodine and calcium, and every grandmother will tell you it helps the body recover.",
+      },
+      {
+        type: 'p',
+        text: "So on your birthday you eat the soup your mum ate the week you arrived. It's a small **thank-you to your mother**, and plenty of mums still get up early to cook it for their grown-up kids.",
+      },
+      {
+        type: 'p',
+        text: "Where did the idea come from? An old story says people watched **whales** eat seaweed after giving birth and copied them. Nobody can prove it, but we love a custom that starts with a whale.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      {
+        type: 'img',
+        src: 'miyeokguk-korean-home-table.jpg',
+        alt: 'A Korean home dinner table seen from above, with side dishes in the middle and a bowl of seaweed soup and rice at every seat',
+        caption: 'A Korean home table, with a bowl of seaweed soup at every seat.',
+        href: 'https://commons.wikimedia.org/wiki/File:2016%EB%85%84_5%EC%9B%94_31%EC%9D%BC_%ED%95%9C%EA%B5%AD_%EC%9A%94%EB%A6%AC_DSC01430.jpg',
+        credit: { author: 'Choe Kwangmo', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+      },
+      { type: 'h', text: 'Never before an exam', icon: 'memo' },
+      {
+        type: 'p',
+        text: "Seaweed is slippery, and in Korean you can \"slip\" in an exam the way you fail one in English. So students skip the soup on exam day, and parents keep it out of the lunch box on **수능** (suneung), the big university entrance exam.",
+      },
+      {
+        type: 'p',
+        text: "The joke goes further: **미역국 먹었다** (miyeokguk meogeotda), \"I ate seaweed soup\", is an old way of saying you failed. A student whose birthday falls on exam day has a real dilemma.",
+      },
+      {
+        type: 'verdict',
+        text: "Our verdict: when a Korean friend has a birthday, ask if they had their miyeokguk. If they have an exam the next day, don't offer them any.",
+      },
+    ],
+  },
+  {
     id: '2026-11-30-2002',
     title: '100 Days of Deception on Netflix, and the real Seoul house behind it',
     description:
