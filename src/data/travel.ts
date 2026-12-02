@@ -3543,13 +3543,14 @@ export const cities: City[] = [
   },
   {
     id: 'gyeongju-jeonju',
-    name: 'Gyeongju & Jeonju',
-    seoTitle: 'Gyeongju & Jeonju walks: Silla tombs, hanok lanes',
+    name: 'Gyeongju, Jeonju & Asan',
+    seoTitle: 'Gyeongju, Jeonju & Asan: Silla tombs, hanok, hot springs',
     seoDescription:
-      'Free walking maps of Gyeongju and Jeonju: Silla tombs and Wolji pond at night, Jeonju Hanok Village, Gyeonggijeon, Deokjin Park and cherry blossom spots.',
+      'Walking maps for Gyeongju, Jeonju and Asan: Silla tombs and Wolji at night, Jeonju Hanok Village, and a car-free hot-spring day in Asan.',
     intro: [
-      "Two of Korea's most traditional cities. **Gyeongju** was the capital of the Silla kingdom for nearly a thousand years, with royal tombs between the houses and a **UNESCO World Heritage** historic centre. **Jeonju** is the home of bibimbap and a UNESCO City of Gastronomy, with one of Korea's largest hanok villages.",
+      "Two of Korea's most traditional cities and a hot-spring town. **Gyeongju** was the capital of the Silla kingdom for nearly a thousand years, with royal tombs between the houses and a **UNESCO World Heritage** historic centre. **Jeonju** is the home of bibimbap and a UNESCO City of Gastronomy, with one of Korea's largest hanok villages.",
       "Gyeongju's centre is flat and walkable, with **Bulguksa temple** on the hills to the east. Jeonju is for walking the hanok lanes in hanbok and eating at **Nambu Market**.",
+      "**Asan** is hot-spring country at the end of subway Line 1, about an hour and a half from Seoul by train, with the Onyang royal spa town and the stone walls of **Oeam Folk Village**.",
     ],
     image: 'gyeongju-jeonju.jpg',
     imageCredit: 'Photo: lumoplank · CC0',
@@ -3804,21 +3805,6 @@ export const cities: City[] = [
           ],
         },
       },
-    ],
-  },
-  {
-    id: 'chungcheong',
-    name: 'Chungcheong',
-    seoTitle: 'Chungcheong day trips by train: Asan hot springs',
-    seoDescription:
-      'Car-free day trips to Chungcheong: the Onyang hot springs and spa resorts of Asan, with Oeam Folk Village, Hyeonchungsa and the ginkgo tree road.',
-    intro: [
-      "The farm and hill country just south of Gyeonggi, split into North and South Chungcheong, with **Daejeon** as its big city.",
-      "**Asan** is hot-spring country at the end of subway Line 1, close to Pyeongtaek and Cheonan and about an hour and a half from Seoul by train.",
-    ],
-    image: 'chungcheong.jpg',
-    imageCredit: 'Photo: indytrucks · CC BY 2.0',
-    paths: [
       {
         id: 'asan',
         name: 'Asan: Onyang hot springs and Oeam Folk Village',

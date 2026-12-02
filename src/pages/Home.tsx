@@ -79,6 +79,10 @@ export default function Home() {
       icon={<BrandMark />}
       showBlog
     >
+      <p className="home-intro">
+        Walking routes for Korea, drawn stop by stop on a map by a Korean, with the story of each place.
+      </p>
+
       <WeekCard />
 
       <NewPosts />

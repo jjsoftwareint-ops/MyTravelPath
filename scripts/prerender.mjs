@@ -36,7 +36,13 @@ for (const { path } of list) {
 }
 // Addresses that moved. GitHub Pages cannot send a 301, so each old address gets a small page that points at the new one
 // (canonical link, instant refresh and a visible link). They stay out of the sitemap.
-const MOVED = { '/suwon/': '/gyeonggi-do/hwaseong/', '/suwon/hwaseong/': '/gyeonggi-do/hwaseong/' }
+const MOVED = {
+  '/suwon/': '/gyeonggi-do/hwaseong/',
+  '/suwon/hwaseong/': '/gyeonggi-do/hwaseong/',
+  // Chungcheong had only Asan; merged into Gyeongju, Jeonju & Asan on 2026-12-02.
+  '/chungcheong/': '/gyeongju-jeonju/',
+  '/chungcheong/asan/': '/gyeongju-jeonju/asan/',
+}
 for (const [from, to] of Object.entries(MOVED)) {
   const dir = join(dist, from)
   mkdirSync(dir, { recursive: true })
@@ -46,6 +52,15 @@ for (const [from, to] of Object.entries(MOVED)) {
       `<link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0; url=${to}"></head>` +
       `<body><p>This page moved to <a href="${to}">${SITE}${to}</a>.</p></body></html>\n`,
   )
+}
+// The Saved page lives only in the visitor's browser, but every page's header links to it: render its empty shell so
+// the link answers 200 instead of 404 (a broken link on every page). Kept out of the sitemap and marked noindex.
+{
+  const dir = join(dist, 'saved')
+  mkdirSync(dir, { recursive: true })
+  writeFileSync(join(dir, 'index.html'), page('/saved/')
+      .replace(/<title>[^<]*<\/title>/, '<title>Saved | My Travel Path</title>')
+      .replace('</head>', '<meta name="robots" content="noindex"></head>'))
 }
 // Unknown URLs: GitHub Pages serves this with status 404; the client then navigates home.
 writeFileSync(join(dist, '404.html'), page('/'))

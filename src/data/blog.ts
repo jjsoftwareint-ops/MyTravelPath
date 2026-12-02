@@ -46,7 +46,7 @@ export const posts: Post[] = [
     teaser: 'No turkey. Just the cake.',
     icon: 'shortcake',
     date: '2026-12-02',
-    updated: '2026-12-02',
+    updated: '2026-12-03',
     keywords: ['ChristmasCake', 'KoreanChristmas', 'ChristmasInKorea', 'StrawberryCake', 'KoreanBakery', 'KoreanDessert', 'SeoulChristmas', 'KoreaTravel'],
     body: [
       {
@@ -99,7 +99,11 @@ export const posts: Post[] = [
         type: 'photo',
         src: 'korean-character-ice-cream-cakes.jpg',
         alt: 'A shop fridge in Korea with ice cream cakes shaped like a pink peach character, a chocolate bear and an orange lion character, plus Happy Birthday cakes',
-        caption: 'Everyday character ice cream cakes in a Korean shop. At Christmas they get festive versions.',
+        caption: 'Kakao character ice cream cakes in a Baskin-Robbins fridge in Korea.',
+      },
+      {
+        type: 'p',
+        text: "I took that photo in a **Baskin-Robbins** in Korea. I love the Kakao characters and they looked so cute, but I walked out without buying one.",
       },
       { type: 'h', text: 'From 23,000 to 600,000 won', icon: 'money_bag' },
       {
@@ -108,7 +112,7 @@ export const posts: Post[] = [
       },
       {
         type: 'verdict',
-        text: "Our verdict: in Korea for Christmas? Order a strawberry cake from the bakery near your stay and share it on the 24th. That's the whole tradition, and the bakery one tastes just as festive.",
+        text: "In Korea for Christmas? Order a strawberry cake from the bakery near your stay and share it on the 24th. That's the whole tradition, and the bakery one tastes just as festive.",
       },
     ],
   },
@@ -120,7 +124,7 @@ export const posts: Post[] = [
     teaser: 'The birthday bowl is really for your mum.',
     icon: 'pot_of_food',
     date: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-03',
     keywords: ['Miyeokguk', 'SeaweedSoup', 'KoreanBirthday', 'KoreanCulture', 'KoreanFood', 'KoreanCustoms', 'Suneung', 'KoreaTravel'],
     body: [
       {
@@ -152,6 +156,10 @@ export const posts: Post[] = [
         type: 'p',
         text: "Where did the idea come from? An old story says people watched **whales** eat seaweed after giving birth and copied them. Nobody can prove it, but we love a custom that starts with a whale.",
       },
+      {
+        type: 'p',
+        text: "I don't keep it for birthdays. I make miyeokguk whenever I feel run down, or just when I crave it.",
+      },
       { type: 'ad', slot: 'inArticle' },
       {
         type: 'img',
@@ -172,7 +180,7 @@ export const posts: Post[] = [
       },
       {
         type: 'verdict',
-        text: "Our verdict: when a Korean friend has a birthday, ask if they had their miyeokguk. If they have an exam the next day, don't offer them any.",
+        text: "When a Korean friend has a birthday, ask if they had their miyeokguk. If they have an exam the next day, don't offer them any.",
       },
     ],
   },
@@ -184,7 +192,7 @@ export const posts: Post[] = [
     teaser: 'A pickpocket, a spy mission and a 100-day clock.',
     icon: 'clapper_board',
     date: '2026-11-30',
-    updated: '2026-11-30',
+    updated: '2026-12-03',
     keywords: ['100DaysOfDeception', 'KDrama', 'Netflix', 'KimYouJung', 'ParkJinYoung', 'Dilkusha', 'Gyeongseong', 'SeoulHistory', 'KoreaTravel'],
     body: [
       {
@@ -213,6 +221,10 @@ export const posts: Post[] = [
       {
         type: 'p',
         text: "Expect spies, a forbidden romance and a lot of very good 1930s coats and hats.",
+      },
+      {
+        type: 'p',
+        text: "I watched every episode, and after the last one I cried for ten minutes. Netflix calls the story fiction, but the history around it is real.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
@@ -249,6 +261,10 @@ export const posts: Post[] = [
         type: 'p',
         text: "It's up a quiet lane near Dongnimmun Station. Check the Seoul Museum of History website for the opening days before you go.",
       },
+      {
+        type: 'p',
+        text: "I haven't been inside Dilkusha myself yet.",
+      },
       { type: 'space' },
       {
         type: 'p',
@@ -262,7 +278,7 @@ export const posts: Post[] = [
       },
       {
         type: 'verdict',
-        text: 'Our verdict: start it on a cold weekend, then go and stand in front of the real house.',
+        text: 'Start it on a cold weekend, then go and stand in front of the real house.',
       },
     ],
   },
@@ -274,7 +290,7 @@ export const posts: Post[] = [
     teaser: 'The filling is lava. Everybody learns that once.',
     icon: 'pancakes',
     date: '2026-11-29',
-    updated: '2026-11-29',
+    updated: '2026-12-03',
     keywords: ['Hotteok', 'KoreanStreetFood', 'KoreanSnack', 'WinterInKorea', 'BusanFood', 'SeoulFood', 'KoreanFood', 'KoreaTravel'],
     body: [
       {
@@ -320,6 +336,10 @@ export const posts: Post[] = [
         type: 'p',
         text: "Most stalls charge about ₩1,500 to ₩2,500 for one. Recent reviews put the famous one at **Namdaemun Market** at ₩2,500.",
       },
+      {
+        type: 'p',
+        text: "At home I make it from an instant **hotteok mix**. Street hotteok in Korea tastes better, of course, but the mix is quick and easy.",
+      },
       { type: 'space' },
       { type: 'h', icon: 'peanuts', text: 'Which one to try' },
       {
@@ -358,7 +378,7 @@ export const posts: Post[] = [
     teaser: "In Korea you don't turn a year older on your birthday. You eat it.",
     icon: 'steaming_bowl',
     date: '2026-11-28',
-    updated: '2026-11-28',
+    updated: '2026-12-03',
     keywords: ['KoreanAge', 'Tteokguk', 'KoreanNewYear', 'Seollal', 'KoreanCulture', 'KoreanFood', 'NewYearInKorea', 'KoreaTravel'],
     body: [
       {
@@ -416,6 +436,10 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
+        text: "When the law changed, I got younger on paper. Honestly, I never felt older anyway: my heart has stayed at 27.",
+      },
+      {
+        type: 'p',
         text: "So when someone asks, the easiest answer is your birth year. Koreans ask it that way all the time: **몇 년생이에요?** (myeot nyeonsaeng-ieyo?), what year were you born?",
       },
       {
@@ -436,7 +460,7 @@ export const posts: Post[] = [
     teaser: 'Europe has fireworks at midnight. Seoul has a bell.',
     icon: 'bell',
     date: '2026-11-27',
-    updated: '2026-11-27',
+    updated: '2026-12-03',
     keywords: ['NewYearInKorea', 'Bosingak', 'SeoulNewYear', 'NewYearsEve', 'Jongno', 'KoreanCulture', 'SeoulInDecember', 'KoreaTravel'],
     body: [
       {
@@ -454,6 +478,10 @@ export const posts: Post[] = [
       {
         type: 'p',
         text: "Koreans call it **제야의 종** (jeya-ui jong), the New Year's Eve bell, and it goes out live on TV across the country.",
+      },
+      {
+        type: 'p',
+        text: "I've never been to Bosingak at midnight myself. I watch it on TV or a YouTube live, and some years I counted down in church instead.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
@@ -507,7 +535,7 @@ export const posts: Post[] = [
     teaser: 'Families already have two holidays of their own.',
     icon: 'christmas_tree',
     date: '2026-11-26',
-    updated: '2026-11-27',
+    updated: '2026-12-03',
     keywords: ['ChristmasInKorea', 'KoreanChristmas', 'ChristmasEve', 'ChristmasDate', 'SeoulLights', 'Cheonggyecheon', 'SeoulInDecember', 'KoreaTravel'],
     body: [
       {
@@ -525,6 +553,10 @@ export const posts: Post[] = [
       {
         type: 'p',
         text: "On the 24th the streets under the lights fill with couples holding hands, and single friends joke that Christmas is meant to be spent with Kevin, the boy from Home Alone.",
+      },
+      {
+        type: 'p',
+        text: "That was me too: on Christmas I used to walk around with my girlfriend just to feel the atmosphere, and we'd go out to see the light displays.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
@@ -600,7 +632,7 @@ export const posts: Post[] = [
       { type: 'route', cityId: 'seoul', pathId: 'seoul-station-myeongdong', text: 'Myeong-dong, the department store film and the cathedral, on our evening walk' },
       {
         type: 'verdict',
-        text: "Our verdict: in Seoul on 24 December with someone you like, you're doing Christmas the Korean way. On your own, the lights on the stream are just as pretty, and the restaurants are easier the next day.",
+        text: "In Seoul on 24 December with someone you like, you're doing Christmas the Korean way. On your own, the lights on the stream are just as pretty, and the restaurants are easier the next day.",
       },
     ],
   },
@@ -687,7 +719,7 @@ export const posts: Post[] = [
     teaser: 'The real New Year party starts at 7:30 in the morning.',
     icon: 'sunrise',
     date: '2026-11-25',
-    updated: '2026-11-25',
+    updated: '2026-12-03',
     keywords: ['FirstSunrise', 'Haedoji', 'KoreanNewYear', 'NewYearInKorea', 'Jeongdongjin', 'Haeundae', 'SeongsanIlchulbong', 'KoreaInWinter', 'KoreaTravel'],
     body: [
       {
@@ -705,6 +737,10 @@ export const posts: Post[] = [
       {
         type: 'p',
         text: "This is **해돋이** (haedoji), the first sunrise of the year. Going out to greet it is called **해맞이** (haemaji), and for many people it's as much a part of New Year as the midnight countdown.",
+      },
+      {
+        type: 'p',
+        text: "The first sunrise I remember best was on **Jirisan** (지리산), in the army. We had to climb the mountain to see it.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
@@ -751,7 +787,7 @@ export const posts: Post[] = [
       },
       {
         type: 'verdict',
-        text: "Our verdict: if you're in Korea on 1 January, set an alarm for once. A Seoul hill is enough, but the sea is better.",
+        text: "If you're in Korea on 1 January, set an alarm for once. A Seoul hill is enough, but the sea is better.",
       },
     ],
   },
@@ -763,12 +799,16 @@ export const posts: Post[] = [
     teaser: 'A family still lives behind the blue gate.',
     icon: 'umbrella_with_rain_drops',
     date: '2026-11-24',
-    updated: '2026-11-24',
+    updated: '2026-12-03',
     keywords: ['LovelyRunner', 'LovelyRunnerFilmingLocations', 'KDrama', 'Suwon', 'Hwaseong', 'Haenggungdong', 'ByeonWooSeok', 'KoreaTravel'],
     body: [
       {
         type: 'p',
         text: "In **Lovely Runner** (선재 업고 튀어, Seonjae eopgo twieo), Sol goes back in time to save Sun-jae, the singer she loves, and lands in the year they were both nineteen. Most of those school-days scenes were filmed in one old corner of **Suwon**, an hour from Seoul, and you can walk all of them in an afternoon.",
+      },
+      {
+        type: 'p',
+        text: "I haven't watched it myself yet, but it's on my watch list now.",
       },
       {
         type: 'img',
@@ -815,7 +855,7 @@ export const posts: Post[] = [
       { type: 'route', cityId: 'gyeonggi-do', pathId: 'hwaseong', text: 'All six Suwon filming spots on our fortress walk map' },
       {
         type: 'verdict',
-        text: 'Our verdict: go to Suwon on a weekday afternoon, walk the wall, and stay until the lights come on at the pond.',
+        text: 'Go to Suwon on a weekday afternoon, walk the wall, and stay until the lights come on at the pond.',
       },
     ],
   },

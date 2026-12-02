@@ -1069,6 +1069,18 @@ a:focus-visible {
   margin: 0 0 12px;
   color: var(--text-soft);
 }
+.prose p.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* One line at the top of the home page saying what the site is (first thing a reader or reviewer sees). */
+.home-intro {
+  margin: 0 2px 12px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
 
 /* ── Poster download page: compact preview, then the button ─ */
 .prose[lang="ko"] {

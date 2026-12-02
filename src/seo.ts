@@ -66,8 +66,8 @@ const STATIC: Record<string, { title: string; description: string; updated: stri
   about: {
     title: "About",
     description:
-      "Who makes My Travel Path, how the walking routes in Korea are built and checked, and how the site is funded.",
-    updated: "2026-10-20",
+      "Who makes My Travel Path, how the walking routes in Korea are drawn and checked, how the texts are written, and how the site is funded.",
+    updated: "2026-12-02",
   },
   contact: {
     title: "Contact",
