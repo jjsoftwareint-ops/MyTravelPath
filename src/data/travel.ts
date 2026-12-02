@@ -93,12 +93,12 @@ export const cities: City[] = [
         seoDescription:
           "Walk Seoul's city wall on Naksan at sunset, pass Ihwa mural village and Dongdaemun gate, then follow the lit Cheonggyecheon stream. Map and tips.",
         duration: '3h',
-        updated: '2026-12-02',
+        updated: '2026-12-03',
         tags: [{ icon: 'sunset', label: 'Evening walk' }, { icon: 'moon', label: 'Night walk' }],
         whyVisit: [
-          "Naksan Park has **the most beautiful sunset and night view in Seoul**, and you watch the sunset from a café on the lip of the old quarry or by the wall, with the whole of the old city below.",
-          "Then **the night walk along the 600-year-old wall**, with Jongno, the Bukhansan ridge and Namsan Tower lit up beneath you, for free. The hill is only 125 m, so you don't have to earn it.",
-          "A mural village through a secret gate, a gate standing alone in the traffic, and the lit stream through the old city to finish.",
+          "For me, Naksan Park has **the most beautiful sunset and night view in Seoul**. I used to walk up here often when I lived in Seoul, with my best friend or my girlfriend.",
+          "The night view is really calm. When my mind was heavy with worries, walking along the **600-year-old city wall** with the city lights below always helped. The hill is only 125 m, so it's an easy climb.",
+          "On the way down you pass a mural village through a small gate in the wall, the old Dongdaemun gate standing alone in the traffic, and the lit Cheonggyecheon stream at the end.",
         ],
         story: {
           title: 'A wall, and a river that was buried',
@@ -139,9 +139,9 @@ export const cities: City[] = [
         keywords: ['Seoul', 'NightWalk', 'Naksan', 'SeoulCityWall', 'Cheonggyecheon', 'Dongdaemun', 'NaksanCafe', 'SunsetView', 'KoreaTravel'],
         guide: {
           intro: [
-            "🌙 **Watch the sunset from a view café first**, at the old quarry or by the wall on the {blue:blue path}, and come onto the wall once the lights are on. The viewpoints and the night walk along the wall are what comes after, and the wall carries you downhill to Dongdaemun without you having to think about it.",
-            "From Dongdaemun it's the lit stream all the way west to Cheonggye Plaza. 5.6 km, almost all downhill or flat, about three hours if you dawdle, which you will.",
-            "The {red:red path} is the direct way down; the {blue:blue path} winds through alleys of old houses and hilltop cafés. Mix them however you like.",
+            "🌙 Come up before sunset. Watch it from a café by the old quarry or along the wall on the {blue:blue path}, and walk onto the wall when the city lights come on.",
+            "Then just follow the wall down to Dongdaemun, and the lit stream west to Cheonggye Plaza. It's 5.6 km, mostly downhill or flat. Give it about three hours, because you will stop a lot.",
+            "The {red:red path} is the direct way down. The {blue:blue path} goes through small lanes of old houses and hilltop cafés. You can mix them.",
           ],
           route: [
             "[[Hansungdae-ipgu Station|서울 한성대입구역]] exit 4, the alternate start onto the {blue:blue} spur: it joins the wall near 369 Village, a resident-run rest stop, and comes down to First View Plaza.",
@@ -297,9 +297,10 @@ export const cities: City[] = [
         seoTitle: 'Hanok villages in Seoul: Bukchon hours and walking map',
         seoDescription: 'Bukchon\'s busiest lane is open to visitors only 10:00–17:00. A 5.1 km walk through Seoul\'s hanok villages: Bukchon, Ikseon-dong, Insadong and Namsangol.',
         duration: '2h',
-        updated: '2026-12-02',
+        updated: '2026-12-03',
         tags: [{ icon: 'village', label: 'Traditional' }],
         whyVisit: [
+          "Bukchon is really crowded now, and I got tired within an hour. But **for a date, it's still worth it**.",
           "Three hanok quarters in one 5 km walk, laid out in 1394 and **still lived in**: tiled roofs stepping down a hill with Namsan Mountain behind them.",
           "There is a palace at each end, tea in Insadong, grills in the Ikseon-dong lanes and **a street that fills with pojangmacha tents after dark**.",
           "Two hours of walking that takes a whole day, because there is far too much good food along the way.",
@@ -343,7 +344,7 @@ export const cities: City[] = [
         keywords: ['Seoul', 'Bukchon', 'BaekinjeHouse', 'HanokVillage', 'Ikseondong', 'Insadong', 'Namsangol', 'Pildong', 'Jongno', 'Hanbok', 'Gyedonggil', 'BukchonView', 'SeoulPalaces', 'KoreaTravel'],
         guide: {
           intro: [
-            "🏯 This is the walk I give friends on their first day in Seoul. Start at Gyeongbokgung's east gate and climb into Bukchon while it's still quiet. Then drift east through the 1920s hanok of Ikseon-dong to Insadong and the spiral ramp at Ssamziegil.",
+            "🏯 Start at Gyeongbokgung's east gate and climb into Bukchon early, while it's still quiet. Then drift east through the 1920s hanok of Ikseon-dong to Insadong and the spiral ramp at Ssamziegil.",
             "It's 5.1 km and two hours of walking, but **take the whole day**: there are palaces and markets in the way, and you will stop to eat more than once. If you want a fourth hanok quarter, Namsangol at Chungmuro is the calm one.",
           ],
           route: [
@@ -380,9 +381,10 @@ export const cities: City[] = [
         seoDescription:
           'Walk Gyeongbokgung stop by stop on the official course, then Changdeokgung, Changgyeonggung, Deoksugung and Gyeonghuigung. Guard ceremony times, hours, night tours.',
         duration: 'Full day',
-        updated: '2026-12-02',
+        updated: '2026-12-03',
         tags: [{ icon: 'village', label: 'Traditional' }, { icon: 'moon', label: 'Night walk' }],
         whyVisit: [
+          "I took my wedding photos at **Changgyeonggung**. We were lucky: the cherry blossoms were out and there were hardly any people.",
           "Five royal palaces sit within walking distance of each other in the old city, and **a stroll through them in hanbok is the picture of a Seoul trip**.",
           "Gyeongbokgung has **the guard ceremony at its gate** and a banquet pavilion floating on a pond. Changdeokgung hides **a royal garden in the woods**.",
           "Deoksugung stays open until nine, so you can finish the day on **the stone-wall road under the lamps**.",
@@ -752,11 +754,12 @@ export const cities: City[] = [
         seoDescription:
           'Hongdae walks on one map: Gyeongui Line Forest Park and the Red Road, plus the Sinchon, Ewha and Yeonhui-dong streets and popular restaurants.',
         duration: '1–2h each',
-        updated: '2026-12-02',
+        updated: '2026-12-03',
         tags: [{ icon: 'hot', label: 'Hot place' }],
         image: 'hongdae-hot.jpg',
         imageCredit: 'Photo: Ken Eckert · CC BY-SA 4.0',
         whyVisit: [
+          "I lived not far from Hongdae. It's **really nice for a late meal**, because many restaurants stay open until midnight, and the streets are full of lights.",
           "Seoul's art-school quarter, where **the busking starts at seven and the night does not end at midnight**.",
           "A park laid along an old railway line, 250 m of book kiosks shaped like train carriages, then **dance crews on the Red Road all the way to the Han River**.",
           "Both walks start at one station, the park by day and the Red Road after dark.",
@@ -799,7 +802,7 @@ export const cities: City[] = [
         keywords: ['Seoul', 'Hongdae', 'Busking', 'YeontralPark', 'GyeonguiLineForestPark', 'RedRoad', 'Sinchon', 'EwhaShoppingStreet', 'Yeonhuidong', 'SeoulNightlife', 'HanRiver', 'KoreaTravel'],
         guide: {
           intro: [
-            "🎸 I have never once managed to walk through Hongdae quickly, so don't plan to. Walk the old railway line from Yeontral Park past the Book Street to Seogang. Take a break at the station, then follow the busking street all the way down to the river.",
+            "🎸 Don't plan to walk through Hongdae quickly. Walk the old railway line from Yeontral Park past the Book Street to Seogang. Take a break at the station, then follow the busking street all the way down to the river.",
             "The two walks are 4.6 km together, with the station in the middle. The busking is biggest on Friday and Saturday nights, and that is when I'd go.",
             "Sinchon and Ewha are the next two stops on line 2, each with a street of its own. Yeonhui-dong, with its café and food streets, is about 1.5 km north of Sinchon.",
           ],
@@ -834,11 +837,12 @@ export const cities: City[] = [
         seoDescription:
           'Dulle-gil trails 1 to 3 around Bukhansan: 9.3 km from Ui-dong over the Pine Forest, Pilgrimage and White Cloud paths. Toilets and cafés pinned.',
         duration: '4h',
-        updated: '2026-12-02',
+        updated: '2026-12-03',
         tags: [{ icon: 'hiking', label: 'Trekking' }],
         image: 'bukhansan.jpg',
         imageCredit: 'Photo: Korea.net / KOCIS · CC BY-SA 2.0',
         whyVisit: [
+          "I climbed to the summit once. It was hard, people were queuing for a photo at the top, and going down hurt my knees. This trail gives you the mountain **without all that**.",
           "**The mountain without the climb.** The path circles Bukhansan at the exact height where the city stops and the forest begins.",
           "Red pines, independence fighters' graves in the woods, and a 12 m tower above the treetops for **the cloud view**.",
           "9.3 km in three colours, each its own walk, with soft tofu at the start and a book café in the woods near the end.",
@@ -2067,11 +2071,12 @@ export const cities: City[] = [
         seoTitle: 'Jeju Olle Trail routes 5, 6, 7: south coast',
         seoDescription: 'Walk Jeju Olle routes 5, 6 and 7, Namwon to Seogwipo, one colour per route, on a free map with toilets, restaurants, cafés and winter camellia gardens.',
         duration: '1 day per route',
-        updated: '2026-12-02',
+        updated: '2026-12-03',
         tags: [{ icon: 'hiking', label: 'Trekking' }],
         image: 'olle.jpg',
         imageCredit: 'Photo: Jeju Olle Foundation · CC BY-SA 4.0',
         whyVisit: [
+          "I've been to Jeju twice, and Olle 5, 6 and 7 are what I enjoyed most. I even walked them in fog and drizzle. The deck paths are really well made, and **the views are unforgettable**.",
           "**Korea's answer to the Camino** runs 437 km around the island, and these three routes are its warm south coast through Seogwipo.",
           "Cliff paths, **a camellia forest that flowers in winter**, and Seogwipo's market at the end for black pork and the famous gimbap.",
           "One route a day, stamps at start, middle and end, and the blue horse signs show the way.",
@@ -2461,13 +2466,14 @@ export const cities: City[] = [
         seoTitle: "Gyeyangsan hiking: 3 trails up Incheon's peak",
         seoDescription: "Three trails up Gyeyangsan (395 m), Incheon's highest peak: deck stairs, a gentler museum route and a forest climb from Gyesan Station. Free map, night hike tips.",
         duration: '2–3h',
-        updated: '2026-12-02',
+        updated: '2026-12-03',
         tags: [{ icon: 'hiking', label: 'Hiking' }, { icon: 'moon', label: 'Night hiking' }],
         image: 'gyeyangsan.png',
         imageWhole: true,
         screenshot: 'gyeyangsan-naver-map.png',
         screenshotCaption: 'Naver Map: the Gyeyangsan courses and trailheads. Google Maps does not show these trails accurately.',
         whyVisit: [
+          "I love coming here. At the top there's **a night panorama** all around you, and one night I didn't even use a torch: the moon was bright enough to see the path.",
           "**A panoramic night view** over Incheon from the top of its highest peak, 395 m, ten minutes on foot from a subway station.",
           "Most people climb after dark, by deck stairs or a forest path, and at the summit pavilion the city lights spread out on every side.",
           "It is forty minutes to the top by the fast way, with **the lights below you** for the whole way down.",
@@ -2597,9 +2603,10 @@ export const cities: City[] = [
         seoDescription:
           "Incheon's big island in a day: a hanok-style church, an old temple, coastal forts and a textile town, with cafés and restaurants pinned on a free map.",
         duration: 'Full day',
-        updated: '2026-12-02',
+        updated: '2026-12-03',
         tags: [{ icon: 'village', label: 'Island day trip' }],
         whyVisit: [
+          "I used to come here with a friend or my girlfriend. We went to the temple and ate jjajangmyeon and jeyuk ssambap, like everyone does, and when I couldn't focus in the library, I read or studied in **a café with a beautiful view**.",
           "An island that **ruled Korea for forty years while the Mongols waited on the far shore**, one bus ride from Seoul.",
           "**A church built as a hanok**, a temple said to be among the oldest in the country, 48 small forts along the coast and a silk factory turned retro café.",
           "Rice fields, hills and sea between the stops: a day plan in clusters, not a walk.",
@@ -3666,9 +3673,10 @@ export const cities: City[] = [
         seoDescription:
           'Walk Jeonju Hanok Village: Gyeonggijeon, Jeondong Cathedral, Omokdae and the mural village, plus Deokjin Park, the rail bike and six cherry blossom spots.',
         duration: '2 days',
-        updated: '2026-12-02',
+        updated: '2026-12-03',
         tags: [{ icon: 'village', label: 'Traditional' }, { icon: 'blossom', label: 'Cherry blossom' }, { icon: 'railbike', label: 'Rail bike' }],
         whyVisit: [
+          "There are too many people in the hanok village, but I really enjoyed **Gyeonggijeon** and the bibimbap.",
           "Jeonju is **the home of Korean tradition and Korean taste**, the city where the Joseon dynasty began.",
           "Its hanok village is one of the largest in Korea and sits right in the city centre, **made for a slow walk in a rented hanbok**.",
           "Breakfast is bean-sprout soup, dinner is spicy mul-galbi, and on Friday and Saturday nights Nambu Market fills with street food stalls.",
