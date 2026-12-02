@@ -39,6 +39,80 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-02-1831',
+    title: 'Christmas cake in Korea: why the cake is the main event',
+    description:
+      'Why Koreans buy a Christmas cake: there is no Christmas dinner, just a strawberry and fresh cream cake. What it looks like, and what it costs this year.',
+    teaser: 'No turkey. Just the cake.',
+    icon: 'shortcake',
+    date: '2026-12-02',
+    updated: '2026-12-02',
+    keywords: ['ChristmasCake', 'KoreanChristmas', 'ChristmasInKorea', 'StrawberryCake', 'KoreanBakery', 'KoreanDessert', 'SeoulChristmas', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'christmas-cake-korea-bear.jpg',
+        alt: 'A white Korean Christmas cake topped with a little bear in a Santa hat, a snowy fir tree, a cookie tree and red and green presents',
+        caption: 'A Korean Christmas cake, bought on Christmas Eve.',
+        href: 'https://commons.wikimedia.org/wiki/File:Korea_Christmas_cake_(5287864641).jpg',
+        credit: { author: 'Sungmin Yun', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "Plenty of countries have a Christmas cake. Britain has its fruitcake, France its bûche de Noël, Italy its panettone. Korea has one too, the [크리스마스 케이크](https://www.google.com/search?tbm=isch&q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%BC%80%EC%9D%B4%ED%81%AC) (keuriseumaseu keikeu), and here it carries the whole holiday.",
+      },
+      {
+        type: 'p',
+        text: "Christmas is a public holiday in Korea, but there's no **Christmas dinner**: no turkey, no roast, no dish grandma always makes. Couples go out on [a date](https://koreatravelpath.com/blog/2026-11-26-1750/), friends meet up, and the one thing almost everyone brings home on the 24th is a cake.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'h', text: 'Strawberries and fresh cream', icon: 'strawberry' },
+      {
+        type: 'p',
+        text: "The classic is a **딸기 생크림 케이크** (ttalgi saengkeurim keikeu): soft sponge, light whipped cream and a crown of strawberries. It's a close cousin of the Japanese Christmas cake, and it works because Korean [strawberries are in season](https://koreatravelpath.com/blog/2026-11-19-1639/) in December.",
+      },
+      {
+        type: 'img',
+        src: 'christmas-cake-korea-strawberry.jpg',
+        alt: 'A small round strawberry mousse cake piled high with halved strawberries, on a white plate in a Korean café',
+        caption: 'A strawberry cake in a Korean café, three days before Christmas.',
+        href: 'https://commons.wikimedia.org/wiki/File:20241222_%EB%94%B8%EA%B8%B0_%EC%BC%80%EC%9D%B4%ED%81%AC.jpg',
+        credit: { author: 'Striker9498', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "From November the bakery chains fill their windows with them. Bakeries and hotels take **pre-orders**, so a lot of people order early and collect the cake on Christmas Eve.",
+      },
+      {
+        type: 'img',
+        src: 'korean-bakery-cake-fridge.jpg',
+        alt: 'Inside a Korean bakery chain: bread in baskets with price tags at the front, a glass fridge of whole cakes at the back',
+        caption: 'A Korean bakery: bread at the front, the cake fridge at the back.',
+        href: 'https://www.flickr.com/photos/28755382@N00/4525578032',
+        credit: { author: 'jgmarcelino', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/', via: 'Flickr' },
+      },
+      {
+        type: 'p',
+        text: "The other favourite is an **ice cream cake**, and in Korea a lot of them look like cartoon characters.",
+      },
+      {
+        type: 'photo',
+        src: 'korean-character-ice-cream-cakes.jpg',
+        alt: 'A shop fridge in Korea with ice cream cakes shaped like a pink peach character, a chocolate bear and an orange lion character, plus Happy Birthday cakes',
+        caption: 'Everyday character ice cream cakes in a Korean shop. At Christmas they get festive versions.',
+      },
+      { type: 'h', text: 'From 23,000 to 600,000 won', icon: 'money_bag' },
+      {
+        type: 'p',
+        text: "This year a supermarket strawberry cake costs about 23,000 won. Seoul's **hotel cakes** go the other way: the most expensive one costs 600,000 won, and the kitchen makes only three a day.",
+      },
+      {
+        type: 'verdict',
+        text: "Our verdict: in Korea for Christmas? Order a strawberry cake from the bakery near your stay and share it on the 24th. That's the whole tradition, and the bakery one tastes just as festive.",
+      },
+    ],
+  },
+  {
     id: '2026-12-01-1541',
     title: 'Why Koreans eat seaweed soup on their birthday (miyeokguk)',
     description:
