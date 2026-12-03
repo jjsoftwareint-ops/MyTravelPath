@@ -12,8 +12,8 @@ export default function About() {
         <h2>What this site is</h2>
         <p>
           My Travel Path is a collection of walking routes for travellers in
-          Korea. Each path is a real course drawn street by street on Google My
-          Maps, with the stops in walking order and a Naver Map link on every
+          Korea. Each path is a real course I drew myself, street by street, on
+          Google My Maps, with the stops in walking order and a Naver Map link on every
           pin, so navigation works once you are there. The page beside each map
           tells you why the walk is worth it, the story of the place and what to
           know before you go.
@@ -32,6 +32,23 @@ export default function About() {
           for the coming two weeks.
         </p>
 
+        <h2>The maps are my own work</h2>
+        <p>
+          Every map on this site, about 50 of them, is one I made myself. Google
+          My Maps only gives me the blank base map. Everything on top of it is
+          mine: the route line traced along real footpaths and stairs, the
+          numbered stops in walking order, the note and Naver Map link on each
+          pin, and a layer of public toilets along the way. Food pins are places
+          I checked on Kakao Map and kept only when Korean diners rate them
+          well.
+        </p>
+        <p>
+          The maps are not copied from tour companies or other travel sites, so
+          you will not find them anywhere else. When a place closes or a path
+          changes, I edit the map itself, and the link on each page always opens
+          the current version.
+        </p>
+
         <h2>Who runs it</h2>
         <p>
           The site is published by JJ SOFTWARE, a small registered business in
@@ -46,11 +63,11 @@ export default function About() {
 
         <h2>How the paths are made</h2>
         <p>
-          A path starts from a walk I know, a course a local YouTuber filmed, or
-          a list of places Koreans actually go. I look up every stop on Naver
-          Map, leave out places that have closed, and trace the route along
-          real footpaths and stairs. Every map also marks the public toilets
-          along the way. Opening hours and closing days on a path page carry the
+          Most paths are walks I have done myself, on my own trips around
+          Korea, and their pages say what I saw there. A few start from a
+          course a local YouTuber filmed or a list of places Koreans actually
+          go. I look up every stop on Naver
+          Map and leave out places that have closed. Opening hours and closing days on a path page carry the
           date they were last checked.
         </p>
 
@@ -100,7 +117,7 @@ export default function About() {
           days.
         </p>
 
-        <p className="muted">This page was last updated on 2 December 2026.</p>
+        <p className="muted">This page was last updated on 3 December 2026.</p>
       </section>
     </Layout>
   );
