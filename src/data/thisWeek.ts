@@ -58,7 +58,6 @@ export const thisWeek: ThisWeek = {
             '{red:The last bus back leaves the garden at 20:00}, Saturdays too; after that only taxis.',
           ],
           tip: '🚆 **Cheongpyeong Station**, then city bus **30-6** to the last stop.',
-          href: { label: 'VisitKorea page ↗', url: 'https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=77816' },
           routes: [{ cityId: 'gyeonggi-do', pathId: 'gapyeong', text: 'Gapyeong with Nami Island' }],
           posts: [{ id: '2026-11-20-1713', text: 'Garden of Morning Calm lights: worth the trip from Seoul without a car?' }],
         },
@@ -80,7 +79,6 @@ export const thisWeek: ThisWeek = {
             'Go up to the hillside road (Sanbok-doro, 산복도로) for more lights and night views over the port.',
           ],
           tip: '🚇 **Nampo Station** (line 1).',
-          href: { label: 'VisitKorea page (Korean) ↗', url: 'https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=cd3921dc-baf4-4033-a3f3-acc739585872' },
           routes: [{ cityId: 'busan', pathId: 'villages-and-hotspots', text: 'Nampo-dong markets and Busan highlights' }],
         },
         {
@@ -180,7 +178,6 @@ export const thisWeek: ThisWeek = {
         'Check the weather on the day.',
       ],
       tip: '🚇 **Gwangan Station** (line 2).',
-      href: { label: 'Official page ↗', url: 'https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=194990' },
       routes: [{ cityId: 'busan', pathId: 'villages-and-hotspots', text: 'Gwangalli night walk and Busan highlights' }],
     },
     {
@@ -349,7 +346,6 @@ export const thisWeek: ThisWeek = {
         'Walk around the lake after dark, when the light garden is lit with the street lamps.',
         'The fireworks show was on opening night, 31 Oct, so expect lights, not fireworks.',
       ],
-      href: { label: 'Event page ↗', url: 'https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=36374' },
     },
   ],
   comingUp: [
