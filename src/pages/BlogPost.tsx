@@ -97,8 +97,10 @@ function renderBlock(
           <tbody>
             {b.rows.map((r) => (
               <tr key={r[0]}>
-                {r.map((c) => (
-                  <td key={c}>{c}</td>
+                {r.map((c, j) => (
+                  <td key={j}>
+                    <RichText text={c} onPlace={onPlace} onLink={onLink} />
+                  </td>
                 ))}
               </tr>
             ))}

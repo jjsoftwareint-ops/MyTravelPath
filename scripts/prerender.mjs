@@ -29,10 +29,13 @@ const unsafe = list.filter(({ path }) => !/^\/[a-z0-9/-]*$/.test(path))
 if (unsafe.length) {
   throw new Error(`Route(s) not URL-safe, rename the id to lowercase-with-hyphens: ${unsafe.map((r) => JSON.stringify(r.path)).join(', ')}`)
 }
-for (const { path } of list) {
+for (const { path, inSitemap } of list) {
   const dir = join(dist, path)
   mkdirSync(dir, { recursive: true })
-  writeFileSync(join(dir, 'index.html'), page(path))
+  // Pages left out of the sitemap (the unlisted poster, paths still waiting for a map) are thin: keep them out of
+  // search results too, so a reviewer or a searcher never lands on them from Google (AdSense, 2026-12-03).
+  const html = page(path)
+  writeFileSync(join(dir, 'index.html'), inSitemap ? html : html.replace('</head>', '<meta name="robots" content="noindex"></head>'))
 }
 // Addresses that moved. GitHub Pages cannot send a 301, so each old address gets a small page that points at the new one
 // (canonical link, instant refresh and a visible link). They stay out of the sitemap.

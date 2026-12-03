@@ -96,7 +96,7 @@ export const cities: City[] = [
         updated: '2026-12-03',
         tags: [{ icon: 'sunset', label: 'Evening walk' }, { icon: 'moon', label: 'Night walk' }],
         whyVisit: [
-          "For me, Naksan Park has **the most beautiful sunset and night view in Seoul**. I used to walk up here often when I lived in Seoul, with my best friend or my girlfriend.",
+          "For me, Naksan Park has **the most beautiful sunset and night view in Seoul**. I used to walk up here often when I lived in Seoul, with my best friend.",
           "The night view is really calm. When my mind was heavy with worries, walking along the **600-year-old city wall** with the city lights below always helped. The hill is only 125 m, so it's an easy climb.",
           "On the way down you pass a mural village through a small gate in the wall, the old Dongdaemun gate standing alone in the traffic, and the lit Cheonggyecheon stream at the end.",
         ],
@@ -2606,7 +2606,7 @@ export const cities: City[] = [
         updated: '2026-12-03',
         tags: [{ icon: 'village', label: 'Island day trip' }],
         whyVisit: [
-          "I used to come here with a friend or my girlfriend. We went to the temple and ate jjajangmyeon and jeyuk ssambap, like everyone does, and when I couldn't focus in the library, I read or studied in **a café with a beautiful view**.",
+          "I used to come here with my best friend. We went to the temple and ate jjajangmyeon and jeyuk ssambap, like everyone does, and when I couldn't focus in the library, I read or studied in **a café with a beautiful view**.",
           "An island that **ruled Korea for forty years while the Mongols waited on the far shore**, one bus ride from Seoul.",
           "**A church built as a hanok**, a temple said to be among the oldest in the country, 48 small forts along the coast and a silk factory turned retro café.",
           "Rice fields, hills and sea between the stops: a day plan in clusters, not a walk.",
@@ -3659,7 +3659,7 @@ export const cities: City[] = [
             "[[Yangdong Village|경주 양동마을]]: in the north, a 500-year-old clan village and UNESCO site where people still live. Some houses serve a set Korean table.",
           ],
           tips: [
-            "🚇 From Seoul: KTX-Eum from **Cheongnyangni Station** to **Gyeongju Station** (high 30,000s won), or KTX from **Seoul Station** to **Singyeongju Station** (high 40,000s won). Fares as of December 2024.",
+            "🚇 From Seoul: KTX-Eum from **Cheongnyangni Station** to **Gyeongju Station** (high 30,000s won), or KTX from **Seoul Station** to the same **Gyeongju Station** (high 40,000s won; it was called Singyeongju until December 2023). Fares as of December 2024.",
             "⏰ Come to Hwangnidan-gil by day: the street is busy late, but many shops close early.",
             "🌙 Cheomseongdae has a media-art show projected onto it at night, so check the time before you go.",
             "🍜 Eat along the way: the pink pins on the map are the restaurants and cafés with the most Naver reviews and TV credits.",

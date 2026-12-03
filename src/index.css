@@ -1987,7 +1987,6 @@ button.cta {
 }
 .post-table td:first-child {
   font-weight: 700;
-  white-space: nowrap;
 }
 .post-body blockquote {
   margin: 0 0 22px;

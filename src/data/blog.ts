@@ -42,7 +42,7 @@ export const posts: Post[] = [
     id: '2026-12-03-1740',
     title: 'Odeng: how to eat fish-cake skewers at a Korean street cart',
     description:
-      'How a Korean fish-cake cart works: take a skewer yourself, broth in a paper cup, pay by the number of sticks. Prices, and why it is also called eomuk.',
+      'How a Korean odeng (eomuk) cart works: take a skewer, broth in a paper cup, pay by the sticks. What it costs, where to find one and what to say.',
     teaser: 'You help yourself, and you pay at the end.',
     icon: 'oden',
     date: '2026-12-03',
@@ -59,22 +59,21 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "When it gets cold in Korea, almost every street-food cart has a steaming steel tray of fish cakes on sticks. Most people call it **오뎅** (odeng). The official word is **어묵** (eomuk).",
+        text: "When it gets cold in Korea, almost every street-food cart has a steaming steel tray of fish cakes on sticks. Most people call it **odeng** (오뎅). The official word is **eomuk** (어묵).",
       },
       {
         type: 'p',
-        text: "It's fish paste pressed into thin sheets, folded onto a long wooden skewer and left to soak in a hot broth. It's soft, a little salty, and it warms your hands and your stomach at the same time.",
+        text: "It's fish paste pressed into thin sheets, folded onto a long wooden skewer and left to soak in a hot broth. It's soft, a little salty, and it warms your hands and your stomach at the same time. In Seoul one skewer is usually about ₩1,000, and you eat it standing right at the cart.",
       },
       {
         type: 'p',
-        text: "I used to eat odeng a lot in winter, on my way to work in the morning. In **Yeouido** and **Noryangjin**, where many commuters pass, there were many **포차** (pocha), street stalls selling tteokbokki and odeng.",
+        text: "I used to eat odeng a lot in winter, on my way to work in the morning. In **Yeouido** and **Noryangjin**, where many commuters pass, there were many **pocha** (포차), street stalls selling [tteokbokki](https://www.google.com/search?tbm=isch&q=%EB%96%A1%EB%B3%B6%EC%9D%B4) (떡볶이) and odeng. One skewer and a cup of broth, and my cold fingers worked again before the subway.",
       },
       {
         type: 'photo',
         src: 'eomuk-me-hongdae.jpg',
         alt: 'Me eating an odeng skewer at night beside a street stall in Hongdae, the big pot of broth with skewers in front, face blurred',
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'oden', text: 'How the cart works' },
       {
@@ -92,8 +91,9 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Bring some cash. Many carts are cash only, and there is no tipping.",
+        text: "Bring some cash. Many carts are cash only, and there is no tipping. Some now show a bank account number or a QR code for a transfer, but that needs a Korean bank app, so a few ₩1,000 notes are still the easiest way.",
       },
+      { type: 'ad', slot: 'inArticle' },
       {
         type: 'img',
         src: 'eomuk-four-skewers.jpg',
@@ -102,11 +102,15 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:%EC%98%A4%EB%8E%85%EA%B3%BC_%EB%A7%A4%EC%9A%B4%EC%98%A4%EB%8E%85.jpg',
         credit: { author: 'LR0725', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
       },
+      {
+        type: 'p',
+        text: "To find one, look near busy subway exits, bus stops and old markets, mostly from late autumn to early spring. Many tteokbokki stalls keep an odeng tray on the side. Some convenience stores sell fish cakes by the counter in winter too, but the cart is more fun.",
+      },
       { type: 'space' },
       { type: 'h', icon: 'money_bag', text: 'What it costs' },
       {
         type: 'p',
-        text: "In Seoul one skewer is usually about **₩1,000**. In Busan, news reports found ₩1,200 to ₩1,400 for the spicy **불오뎅** (bul-odeng), fire fish cake, at Haeundae Market.",
+        text: "In Seoul one skewer is usually about **₩1,000**. In Busan, news reports found ₩1,200 to ₩1,400 for the spicy **bul-odeng** (불오뎅), fire fish cake, at Haeundae Market.",
       },
       {
         type: 'p',
@@ -117,10 +121,32 @@ export const posts: Post[] = [
         text: "The broth was always a free extra, so it was news too when some stalls started charging for it: ₩100 for the paper cup, or ₩500 if you only want the broth.",
       },
       { type: 'space' },
+      { type: 'h', icon: 'speech_balloon', text: 'What to say at the cart' },
+      {
+        type: 'p',
+        text: "You can do all of it with a smile and a finger. A few words still make it nicer, and the owner will be happy you tried.",
+      },
+      {
+        type: 'table',
+        head: ['Say', 'Meaning'],
+        rows: [
+          ['eomuk hana meogeulgeyo (어묵 하나 먹을게요)', "I'll have one fish cake"],
+          ['maeun geo isseoyo? (매운 거 있어요?)', 'Do you have a spicy one?'],
+          ['gungmul (국물)', 'the broth'],
+          ['kadeu dwaeyo? (카드 돼요?)', 'Can I pay by card?'],
+          ['eolmayeyo? (얼마예요?)', 'How much is it?'],
+          ['jal meogeotseumnida (잘 먹었습니다)', 'Thank you, that was good'],
+        ],
+      },
+      {
+        type: 'p',
+        text: "When you finish, hand over your sticks and say **eolmayeyo** (얼마예요). The owner counts them and tells you the total. If you want to stay a bit longer, just take another skewer. Nobody will hurry you.",
+      },
+      { type: 'space' },
       { type: 'h', icon: 'fish', text: 'Odeng or eomuk?' },
       {
         type: 'p',
-        text: "**오뎅** (odeng) comes from Japanese oden, a stew of fish cakes, radish and eggs. **어묵** (eomuk) is the Korean word for the fish cake itself, and it's the one Korea's language guides have asked people to use for decades. At the cart, both work. I say odeng, like most people.",
+        text: "**Odeng** (오뎅) comes from Japanese oden, a stew of fish cakes, radish and eggs. **Eomuk** (어묵) is the Korean word for the fish cake itself, and it's the one Korea's language guides have asked people to use for decades. At the cart, both work. I say odeng, like most people.",
       },
       {
         type: 'p',
@@ -137,7 +163,7 @@ export const posts: Post[] = [
     id: '2026-12-02-1831',
     title: 'Christmas cake in Korea: why the cake is the main event',
     description:
-      'Why Koreans buy a Christmas cake: there is no Christmas dinner, just a strawberry and fresh cream cake. What it looks like, and what it costs this year.',
+      'Why Koreans buy a Christmas cake instead of a Christmas dinner: the strawberry cake, how to pre-order and pick it up, and what it costs this year.',
     teaser: 'In Korea, Christmas is about the cake.',
     icon: 'shortcake',
     date: '2026-12-02',
@@ -154,17 +180,20 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Many countries have a Christmas cake. Britain has fruitcake, France has bûche de Noël, Italy has panettone. Korea has the [크리스마스 케이크](https://www.google.com/search?tbm=isch&q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%BC%80%EC%9D%B4%ED%81%AC) (keuriseumaseu keikeu), and for a lot of people the cake is the whole Christmas.",
+        text: "Many countries have a Christmas cake. Britain has fruitcake, France has bûche de Noël, Italy has panettone. Korea has the [Christmas cake](https://www.google.com/search?tbm=isch&q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%BC%80%EC%9D%B4%ED%81%AC) (크리스마스 케이크), and for a lot of people the cake is the whole Christmas.",
       },
       {
         type: 'p',
         text: "Christmas is a public holiday here, but there is no **Christmas dinner**. No turkey, no roast, no special family dish. Couples go out on [a date](https://koreatravelpath.com/blog/2026-11-26-1750/), friends meet up, and on the 24th almost everyone brings home a cake.",
       },
-      { type: 'ad', slot: 'inArticle' },
+      {
+        type: 'p',
+        text: "So if you are in Korea for Christmas, do what Koreans do. Buy a strawberry and fresh cream cake from a bakery, order it a few days ahead if you can, and eat it on Christmas Eve.",
+      },
       { type: 'h', text: 'Strawberries and fresh cream', icon: 'strawberry' },
       {
         type: 'p',
-        text: "The classic one is **딸기 생크림 케이크** (ttalgi saengkeurim keikeu): soft sponge, whipped cream and strawberries on top. It's very close to the Japanese Christmas cake. Korean [strawberries are in season](https://koreatravelpath.com/blog/2026-11-19-1639/) in December, so it's the right time for it.",
+        text: "The classic one is the **ttalgi saengkeurim keikeu** (딸기 생크림 케이크): soft sponge, whipped cream and strawberries on top. It's very close to the Japanese Christmas cake. Korean [strawberries are in season](https://koreatravelpath.com/blog/2026-11-19-1639/) in December, so it's the right time for it.",
       },
       {
         type: 'img',
@@ -174,6 +203,22 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:20241222_%EB%94%B8%EA%B8%B0_%EC%BC%80%EC%9D%B4%ED%81%AC.jpg',
         credit: { author: 'Striker9498', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
       },
+      { type: 'ad', slot: 'inArticle' },
+      {
+        type: 'p',
+        text: "The other favourite is an **ice cream cake**. In Korea many of them look like cartoon characters.",
+      },
+      {
+        type: 'photo',
+        src: 'korean-character-ice-cream-cakes.jpg',
+        alt: 'A shop fridge in Korea with ice cream cakes shaped like a pink peach character, a chocolate bear and an orange lion character, plus Happy Birthday cakes',
+      },
+      {
+        type: 'p',
+        text: "I took that photo in a **Baskin-Robbins** in Korea. I love the Kakao characters and they looked so cute. I stood at the fridge for a long time, but I walked out without buying one.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'How to order one', icon: 'calendar' },
       {
         type: 'p',
         text: "From November the bakery chains put them in their windows. Bakeries and hotels take **pre-orders**, and a lot of people order early and pick the cake up on Christmas Eve.",
@@ -188,18 +233,17 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "The other favourite is an **ice cream cake**. In Korea many of them look like cartoon characters.",
-      },
-      {
-        type: 'photo',
-        src: 'korean-character-ice-cream-cakes.jpg',
-        alt: 'A shop fridge in Korea with ice cream cakes shaped like a pink peach character, a chocolate bear and an orange lion character, plus Happy Birthday cakes',
-        caption: 'Kakao character ice cream cakes in a Baskin-Robbins fridge in Korea.',
+        text: "Ordering ahead is cheaper. This year the big bakery and café chains give about 10 to 30% off in their apps, on cakes that cost about ₩31,000 to ₩42,000 at full price. One big bakery chain takes orders until 19 December and hands the cakes out from 21 to 25 December.",
       },
       {
         type: 'p',
-        text: "I took that photo in a **Baskin-Robbins** in Korea. I love the Kakao characters and they looked so cute, but I walked out without buying one.",
+        text: "The apps are in Korean and often want a Korean phone number. If that stops you, just walk in and buy one from the fridge. At one café chain about three in four pre-ordered cakes were picked up on the 24th or the 25th, so the shops are busy those two days. Go early in the day for the best choice.",
       },
+      {
+        type: 'p',
+        text: "If you did order, say **keikeu yeyakaesseoyo** (케이크 예약했어요), I ordered a cake, and give your name or phone number. The box usually comes with candles and a plastic knife.",
+      },
+      { type: 'space' },
       { type: 'h', text: 'From 23,000 to 600,000 won', icon: 'money_bag' },
       {
         type: 'p',
@@ -207,7 +251,15 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
+        text: "Most hotel cakes cost a lot less than that, but many are made in small numbers, some only 50 in total or two a day, and hotels report they fill up. If you want one, book it now.",
+      },
+      {
+        type: 'p',
         text: "If you're in Korea at Christmas, just get a strawberry cake from a bakery near your stay and share it on the 24th. You don't need a hotel cake for that.",
+      },
+      {
+        type: 'p',
+        text: "On Christmas Eve I used to walk around the city with my ex-girlfriend, just to feel the atmosphere and look at the lights. After that, cake at home felt like the right end to the night. For where to go before the cake, see [the Seoul Christmas markets](https://koreatravelpath.com/blog/2026-11-13-1755/).",
       },
     ],
   },
@@ -215,7 +267,7 @@ export const posts: Post[] = [
     id: '2026-12-01-1541',
     title: 'Why Koreans eat seaweed soup on their birthday (miyeokguk)',
     description:
-      'Why Koreans eat seaweed soup, miyeokguk, on their birthday: the new-mother custom behind it, the whale story, and why students never eat it before an exam.',
+      'Why Koreans eat seaweed soup, miyeokguk, on their birthday: the new-mother custom, how it is made, where to try it and why students skip it before exams.',
     teaser: 'The birthday bowl is really for your mum.',
     icon: 'pot_of_food',
     date: '2026-12-01',
@@ -232,11 +284,11 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Ask a Korean friend what they had for breakfast on their birthday. Odds are it was **미역국** (miyeokguk): a dark green soup of soft seaweed, usually cooked with beef and a splash of sesame oil.",
+        text: "Ask a Korean friend what they had for breakfast on their birthday. Odds are it was **miyeokguk** (미역국): a dark green soup of soft seaweed, usually cooked with beef and a splash of sesame oil.",
       },
       {
         type: 'p',
-        text: "It looks like a birthday dish, but the soup is really about someone else: your mother.",
+        text: "It looks like a birthday dish, but the soup is really about someone else: your mother. Koreans eat it on their birthday to remember the soup she ate after giving birth to them.",
       },
       { type: 'h', text: 'A bowl for your mum', icon: 'shortcake' },
       {
@@ -245,15 +297,15 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
+        text: "It still happens today. Hospitals and postpartum care centres, **sanhujoriwon** (산후조리원), serve it so often that some mothers say they can't look at seaweed soup for a while afterwards.",
+      },
+      {
+        type: 'p',
         text: "So on your birthday you eat the soup your mum ate the week you arrived. It's a small **thank-you to your mother**, and plenty of mums still get up early to cook it for their grown-up kids.",
       },
       {
         type: 'p',
         text: "Where did the idea come from? An old story says people watched **whales** eat seaweed after giving birth and copied them. Nobody can prove it, but I like that story.",
-      },
-      {
-        type: 'p',
-        text: "I don't keep it for birthdays. I make miyeokguk whenever I feel run down, or just when I crave it.",
       },
       { type: 'ad', slot: 'inArticle' },
       {
@@ -264,14 +316,42 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:2016%EB%85%84_5%EC%9B%94_31%EC%9D%BC_%ED%95%9C%EA%B5%AD_%EC%9A%94%EB%A6%AC_DSC01430.jpg',
         credit: { author: 'Choe Kwangmo', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
       },
-      { type: 'h', text: 'Never before an exam', icon: 'memo' },
+      { type: 'h', text: 'A soup I make when I am tired', icon: 'steaming_bowl' },
       {
         type: 'p',
-        text: "Seaweed is slippery, and in Korean you can \"slip\" in an exam the way you fail one in English. So students skip the soup on exam day, and parents keep it out of the lunch box on **수능** (suneung), the big university entrance exam.",
+        text: "I don't keep it for birthdays. I make miyeokguk whenever I feel run down, or just when I crave it. A big pot lasts me two or three days, and it tastes better on the second day.",
       },
       {
         type: 'p',
-        text: "The joke goes further: **미역국 먹었다** (miyeokguk meogeotda), \"I ate seaweed soup\", is an old way of saying you failed. A student whose birthday falls on exam day has a real dilemma.",
+        text: "It's an easy soup. You soak dried seaweed in water until it grows soft and big, cut it, and fry it in sesame oil with a little garlic and beef. Then you add water and let it simmer until the broth turns a little milky.",
+      },
+      {
+        type: 'p',
+        text: "Beef is the usual version, [sogogi miyeokguk](https://www.google.com/search?tbm=isch&q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AF%B8%EC%97%AD%EA%B5%AD) (소고기 미역국). Some families make it with clams, mussels or fish instead, and that one is lighter.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Where to try it', icon: 'round_pushpin' },
+      {
+        type: 'p',
+        text: "You don't need a birthday. Many Korean set-meal places serve seaweed soup as the soup of the day, and some restaurants serve nothing else. Search **miyeokguk** (미역국) on Naver Map near your stay and you will find one.",
+      },
+      {
+        type: 'p',
+        text: "Supermarkets and convenience stores sell instant seaweed soup in cups and pouches too. It's not like a homemade one, but on a cold night in a hotel room it's nice.",
+      },
+      {
+        type: 'p',
+        text: "If a Korean friend has a birthday, ask **miyeokguk meogeosseo?** (미역국 먹었어?), did you have your seaweed soup? It's a very Korean way to say happy birthday, together with **saengil chukahae** (생일 축하해).",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Never before an exam', icon: 'memo' },
+      {
+        type: 'p',
+        text: "Seaweed is slippery, and in Korean you can \"slip\" in an exam the way you fail one in English. So students skip the soup on exam day, and parents keep it out of the lunch box on **suneung** (수능), the big university entrance exam.",
+      },
+      {
+        type: 'p',
+        text: "The joke goes further: **miyeokguk meogeotda** (미역국 먹었다), \"I ate seaweed soup\", is an old way of saying you failed. A student whose birthday falls on exam day has a real dilemma.",
       },
       {
         type: 'p',
@@ -283,16 +363,20 @@ export const posts: Post[] = [
     id: '2026-11-30-2002',
     title: '100 Days of Deception on Netflix, and the real Seoul house behind it',
     description:
-      "100 Days of Deception: a pickpocket spies inside the colonial government in 1932 Seoul. What it's about, and the real red-brick house behind its set.",
+      "The house in 100 Days of Deception is based on Dilkusha, a real 1920s house in Seoul. Free entry, opening days, closing days and how to get there by subway.",
     teaser: 'A pickpocket, a spy mission and a 100-day clock.',
     icon: 'clapper_board',
     date: '2026-11-30',
     updated: '2026-12-03',
-    keywords: ['100DaysOfDeception', 'KDrama', 'Netflix', 'KimYouJung', 'ParkJinYoung', 'Dilkusha', 'Gyeongseong', 'SeoulHistory', 'KoreaTravel'],
+    keywords: ['100DaysOfDeception', '100DaysOfDeceptionHouse', 'KDrama', 'Netflix', 'KimYouJung', 'ParkJinYoung', 'Dilkusha', 'Gyeongseong', 'SeoulHistory', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "My pick for a cold weekend is **100 Days of Deception**, **100일의 거짓말** (baegirui geojinmal), a Korean drama on Netflix. The last two episodes aired this weekend, so all 16 are there now, and you can watch them in one go.",
+        text: "My pick for a cold weekend is **100 Days of Deception** (100일의 거짓말), a Korean drama on Netflix. The last two episodes aired at the end of November, so all 16 are there now, and you can watch them in one go.",
+      },
+      {
+        type: 'p',
+        text: "If you are looking for the house: the red-brick house in the drama is based on **Dilkusha**, a real house from the 1920s in Jongno, Seoul. It's a small free museum now, open Tuesday to Sunday, about ten minutes on foot from **Dongnimmun Station** (line 3).",
       },
       {
         type: 'video',
@@ -303,7 +387,7 @@ export const posts: Post[] = [
       { type: 'h', text: 'What it is about', icon: 'hourglass_not_done' },
       {
         type: 'p',
-        text: "Seoul, 1932. The city is called **경성** (Gyeongseong) and Korea is under Japanese rule. Lee Ga-kyung is the best pickpocket in town, and all she wants is a ticket to America.",
+        text: "Seoul, 1932. The city is called **Gyeongseong** (경성) and Korea is under Japanese rule. Lee Ga-kyung is the best pickpocket in town, and all she wants is a ticket to America.",
       },
       {
         type: 'p',
@@ -311,11 +395,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "**Kim You-jung** plays the thief and **Park Jin-young**, Jinyoung of GOT7, plays the interpreter. The director made Extraordinary Attorney Woo, and in Korea the show kept coming first in its weekend time slot.",
-      },
-      {
-        type: 'p',
-        text: "There are spies, a forbidden romance and a lot of really nice 1930s coats and hats.",
+        text: "**Kim You-jung** plays the thief and **Park Jin-young**, Jinyoung of GOT7, plays the interpreter. The director made Extraordinary Attorney Woo, and in Korea the show kept coming first in its weekend time slot. There are spies, a forbidden romance and a lot of really nice 1930s coats and hats.",
       },
       {
         type: 'p',
@@ -334,11 +414,11 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Two of the resistance fighters live undercover in a red-brick house the show calls Huiwon. Its art team built it after **Dilkusha**, **딜쿠샤** (dilkusha), a real house that still stands in Jongno, Seoul.",
+        text: "Two of the resistance fighters live undercover in a red-brick house the show calls Huiwon. It's their secret base. Its art team built it after **Dilkusha**, **dilkusha** (딜쿠샤), a real house that still stands in Jongno, Seoul.",
       },
       {
         type: 'p',
-        text: "An American reporter, Albert Taylor, built it for his family in the 1920s and named it in Persian: \"palace of a joyful heart\". It was restored in 2021 and is now a small museum run by the Seoul Museum of History.",
+        text: "An American reporter, Albert Taylor, built it for his family in the 1920s and named it in Persian: \"palace of a joyful heart\". He helped send Korea's 1919 Declaration of Independence out to the world, and Japan later forced him and his wife out of Korea. The house was restored in 2021 and is now a small museum run by the Seoul Museum of History.",
       },
       {
         type: 'img',
@@ -352,28 +432,45 @@ export const posts: Post[] = [
         type: 'p',
         text: "A small thing fans have noticed: in the drama the house's first owner is a British reporter. The real one was American.",
       },
+      { type: 'space' },
+      { type: 'h', text: 'Visiting Dilkusha', icon: 'round_pushpin' },
       {
-        type: 'p',
-        text: "It's up a quiet lane near Dongnimmun Station. Check the Seoul Museum of History website for the opening days before you go.",
+        type: 'list',
+        items: [
+          '🕘 **Open** Tuesday to Sunday, 09:00 to 18:00, last entry 17:30.',
+          '🚫 {red:Closed every Monday} (open if Monday is a public holiday) and {red:on 1 January}.',
+          '🎟️ **Entry is free.** You can look around without booking.',
+          '🗣️ **Guided tours** in Korean, English or Japanese need booking: call the Dilkusha desk on +82 70 4126 8853 a week before.',
+          '📍 17 Sajik-ro 2-gil, Jongno-gu.',
+        ],
       },
       {
         type: 'p',
-        text: "I haven't been inside Dilkusha myself yet.",
+        text: "Take **line 3** to **Dongnimmun Station** and use exit 3. Walk straight towards the Independence Gate, turn left at the big crossing towards Sajik Tunnel, then go up the lane beside a small church. It takes about ten minutes. You can also walk from **Seodaemun Station** (line 5), exit 4. The house sits on the hill behind Gyeonghuigung palace.",
+      },
+      {
+        type: 'p',
+        text: "Right next to the house stands a huge old ginkgo tree. It marks the site of the home of General Gwon Yul, a famous Joseon commander. I haven't been inside Dilkusha myself yet.",
       },
       { type: 'space' },
+      { type: 'h', text: 'More real history, and the song', icon: 'musical_note' },
       {
         type: 'p',
-        text: "The song that stays in your head after the last episode is **환희** (hwanhui), \"joy\", by **Lee Young-hoon**, from the drama's soundtrack.",
+        text: "If the drama makes you curious about the real independence fighters, **Seodaemun Prison History Hall** is right by Dongnimmun Station, exit 5. The red-brick prison held many of them. From November to February it's open 09:30 to 17:00 (last entry 16:30), and adult entry is ₩3,000. It is {red:closed on Mondays}, {red:1 January} and {red:the days of Seollal and Chuseok}.",
+      },
+      {
+        type: 'p',
+        text: "The song that stays in your head after the last episode is **hwanhui** (환희), \"joy\", by **Lee Young-hoon**, from the drama's soundtrack.",
       },
       {
         type: 'video',
         id: 'gMlXqKOPjWQ',
-        title: 'Lee Young-hoon - 환희 (hwanhui), 100 Days of Deception OST',
+        title: 'Lee Young-hoon - hwanhui (환희), 100 Days of Deception OST',
         caption: 'The song with its lyrics. Video: Lyrical on YouTube.',
       },
       {
         type: 'p',
-        text: "Start it on a cold weekend. Then, if you're in Seoul, go and see the real house.",
+        text: "Start it on a cold weekend. Then, if you're in Seoul, go and see the real house. For another drama from a sad time in Korean history, see [my Mr. Sunshine post](https://koreatravelpath.com/blog/2026-11-06-2323/).",
       },
     ],
   },
@@ -381,8 +478,8 @@ export const posts: Post[] = [
     id: '2026-11-29-1627',
     title: 'Hotteok: the Korean sweet pancake you should not bite too fast',
     description:
-      'What hotteok is, the fillings to try (brown sugar, seeds, glass noodles), how to eat it without burning your mouth, and where to find it in Seoul and Busan.',
-    teaser: 'The filling is lava. Everybody learns that once.',
+      'What hotteok is, the fillings to try, how to eat it without burning your mouth, what it costs, where to find it in Seoul and Busan, and how to make it at home.',
+    teaser: 'Start at the edge, and give it a minute.',
     icon: 'pancakes',
     date: '2026-11-29',
     updated: '2026-12-03',
@@ -398,13 +495,12 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "When it gets cold in Korea, small carts with a hot griddle show up on street corners. Some sell fish bread. The ones with the longer queue often sell **호떡** (hotteok).",
+        text: "When it gets cold in Korea, small carts with a hot griddle show up on street corners. Some sell [fish bread](https://koreatravelpath.com/blog/2026-11-11-0011/). The ones with the longer queue often sell **hotteok** (호떡).",
       },
       {
         type: 'p',
-        text: "It's a soft yeast dough wrapped around **brown sugar, cinnamon and crushed nuts**, fried in oil until the outside is crisp. By the time it reaches you, the sugar inside has melted into syrup.",
+        text: "It's a soft yeast dough wrapped around **brown sugar, cinnamon and crushed nuts**, fried in oil until the outside is crisp. By the time it reaches you, the sugar inside has melted into syrup. One costs about ₩1,500 to ₩2,500 at most stalls.",
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'hot_face', text: 'How not to burn your tongue' },
       {
@@ -427,13 +523,10 @@ export const posts: Post[] = [
           'Give it a minute. It is still great warm, and much kinder.',
         ],
       },
+      { type: 'ad', slot: 'inArticle' },
       {
         type: 'p',
-        text: "Most stalls charge about ₩1,500 to ₩2,500 for one. The famous one at **Namdaemun Market** is ₩2,500.",
-      },
-      {
-        type: 'p',
-        text: "At home I make it from an instant **hotteok mix**. Street hotteok in Korea tastes better, of course, but the mix is quick and easy.",
+        text: "To order, point and say **hotteok hana juseyo** (호떡 하나 주세요), one hotteok please. Change hana (하나) to dul (둘) for two. Many stalls fry them in batches, so you may wait a few minutes. Bring some cash for the small carts.",
       },
       { type: 'space' },
       { type: 'h', icon: 'peanuts', text: 'Which one to try' },
@@ -449,16 +542,48 @@ export const posts: Post[] = [
         type: 'dishes',
         items: [
           { icon: 'pancakes', text: "**Classic**: brown sugar, cinnamon and nuts. Start here." },
-          { icon: 'peanuts', text: "**씨앗호떡** (ssiat hotteok), seed hotteok: Busan's version. After frying, it's cut open and stuffed with sunflower and pumpkin seeds. Look for it around **BIFF Square** in Nampo-dong." },
-          { icon: 'bread', text: "[야채호떡](https://www.google.com/search?tbm=isch&q=%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%BC%EC%B1%84%ED%98%B8%EB%96%A1) (yachae hotteok), vegetable hotteok: savoury, filled with glass noodles and vegetables, at Namdaemun Market. Expect a queue." },
-          { icon: 'teacup_without_handle', text: "[녹차호떡](https://www.google.com/search?tbm=isch&q=%EB%85%B9%EC%B0%A8%ED%98%B8%EB%96%A1) (nokcha hotteok), green tea hotteok: a green dough you'll see around **Insadong**." },
+          { icon: 'peanuts', text: "**Ssiat hotteok** (씨앗호떡), seed hotteok: Busan's version. After frying, it's cut open and stuffed with sunflower and pumpkin seeds. Look for it around **BIFF Square** in Nampo-dong." },
+          { icon: 'bread', text: "[Yachae hotteok](https://www.google.com/search?tbm=isch&q=%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%BC%EC%B1%84%ED%98%B8%EB%96%A1) (야채호떡), vegetable hotteok: savoury, filled with glass noodles and vegetables, at Namdaemun Market. Expect a queue." },
+          { icon: 'teacup_without_handle', text: "[Nokcha hotteok](https://www.google.com/search?tbm=isch&q=%EB%85%B9%EC%B0%A8%ED%98%B8%EB%96%A1) (녹차호떡), green tea hotteok: a green dough you'll see around **Insadong**." },
         ],
       },
       {
         type: 'p',
-        text: "Hotteok came to Korea with Chinese merchants, and Koreans made it sweet. It even gave the language a saying: **호떡집에 불났다** (hotteokjibe bul natda), the hotteok shop is on fire, for any place that's suddenly loud and chaotic.",
+        text: "Hotteok came to Korea with Chinese merchants, and Koreans made it sweet. It even gave the language a saying: **hotteokjibe bul natda** (호떡집에 불났다), the hotteok shop is on fire, for any place that's suddenly loud and chaotic.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'round_pushpin', text: 'Where to find it' },
+      {
+        type: 'p',
+        text: "Hotteok is a cold-weather snack. The carts come out in late autumn and stay until about early spring. Look near subway exits, in traditional markets and on shopping streets.",
+      },
+      {
+        type: 'p',
+        text: "In Seoul, the famous stall at **Namdaemun Market** is ₩2,500, and some reviews already list ₩3,000 for the vegetable one. It's busy at lunchtime and stops when the dough runs out. {red:Most of Namdaemun Market is closed on Sundays}, the hotteok stall too, so go on a weekday or a Saturday.",
+      },
+      {
+        type: 'p',
+        text: "In Busan, walk to BIFF Square in Nampo-dong. The seed hotteok carts stand right in the street there, and you eat it as you walk.",
       },
       { type: 'route', cityId: 'busan', pathId: 'villages-and-hotspots', text: 'Our Busan walk passes BIFF Square and the Nampo-dong markets, where the seed hotteok carts stand' },
+      { type: 'space' },
+      { type: 'h', icon: 'bread', text: 'Hotteok at home' },
+      {
+        type: 'p',
+        text: "At home I make it from an instant **hotteok mix**. Street hotteok in Korea tastes better, of course, but the mix is quick and easy.",
+      },
+      {
+        type: 'p',
+        text: "You find the mix in any Korean supermarket. One box has the flour mix, a small bag of yeast and the sugar filling. You add warm water, knead it, let it rest a little, then wrap a spoon of sugar inside each ball and press it flat in an oiled pan. Low heat is better, so the sugar melts all the way.",
+      },
+      {
+        type: 'p',
+        text: "One box makes about eight. The dough is sticky, so oil your hands before you shape it. You can mix crushed nuts or seeds into the sugar, and then it's a little like the Busan one.",
+      },
+      {
+        type: 'p',
+        text: "Mine are never as round as the street ones. My kitchen smells like a hotteok cart for the whole evening, and I like that.",
+      },
       {
         type: 'p',
         text: "Fish bread is cuter, but on a cold evening I would pick hotteok. Eat it in its paper cup, start at the edge, and wait a minute.",
@@ -467,14 +592,14 @@ export const posts: Post[] = [
   },
   {
     id: '2026-11-28-1730',
-    title: 'Korean age: why a bowl of rice cake soup makes you a year older',
+    title: 'Korean age explained: why a bowl of rice cake soup makes you a year older',
     description:
-      'Why Koreans ask your age, how Korean age worked, what changed in 2023, and tteokguk, the New Year rice cake soup that adds a year.',
+      'How Korean age works since the 2023 law, why Koreans ask your age, the words that change with it, and tteokguk, the soup for Seollal on 7 February 2027.',
     teaser: "In Korea you don't turn a year older on your birthday. You eat it.",
     icon: 'steaming_bowl',
     date: '2026-11-28',
     updated: '2026-12-03',
-    keywords: ['KoreanAge', 'Tteokguk', 'KoreanNewYear', 'Seollal', 'KoreanCulture', 'KoreanFood', 'NewYearInKorea', 'KoreaTravel'],
+    keywords: ['KoreanAge', 'KoreanAgeExplained', 'Tteokguk', 'Seollal', 'KoreanNewYear', 'LearnKorean', 'KoreanCulture', 'KoreanFood', 'NewYearInKorea', 'KoreaTravel'],
     body: [
       {
         type: 'img',
@@ -486,22 +611,67 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Meet a Korean friend of a friend, and one question usually comes early: **how old are you?** It isn't nosy. The answer decides how you two will talk, and who gets to be **언니** (eonni), big sister.",
+        text: "Meet a Korean friend of a friend, and one question usually comes early: **how old are you?** It isn't nosy. The answer decides how you two will talk, and who gets to be **eonni** (언니), big sister.",
       },
       {
         type: 'p',
-        text: "There's an older, cuter way to ask: **떡국 몇 그릇 먹었어요?** (tteokguk myeot geureut meogeosseoyo?), how many bowls of tteokguk have you eaten?",
+        text: "Since June 2023 the law in Korea uses the same age as the rest of the world: the age you turn on your birthday. In daily life the old count hasn't gone away, and many people simply give their birth year instead.",
+      },
+      {
+        type: 'p',
+        text: "There's an older, cuter way to ask: **tteokguk myeot geureut meogeosseoyo?** (떡국 몇 그릇 먹었어요?), how many bowls of tteokguk have you eaten?",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'calendar', text: 'How Korean age works now' },
+      {
+        type: 'p',
+        text: "Under the old **Korean age**, **seneun nai** (세는 나이), you were 1 on the day you were born, and everyone got a year older together on 1 January. A baby born on 31 December turned 2 the next morning.",
+      },
+      {
+        type: 'p',
+        text: "In June 2023 the law switched to international age, **man nai** (만 나이), the one you know from home. Official papers use it now.",
+      },
+      {
+        type: 'p',
+        text: "A few rules still use a third count, **yeon nai** (연 나이): this year minus your birth year. School starting age and the army check-up go by it, and so do alcohol and cigarettes: you can buy them from 1 January of the year you turn 19.",
+      },
+      {
+        type: 'table',
+        head: ['Count', 'How it works', 'Born March 2000, asked in December 2026'],
+        rows: [
+          ['man nai (만 나이)', 'birthday age, the legal one', '26'],
+          ['yeon nai (연 나이)', 'this year minus birth year', '26'],
+          ['seneun nai (세는 나이)', 'old Korean age, 1 at birth', '27'],
+        ],
+      },
+      {
+        type: 'p',
+        text: "When the law changed, I got younger on paper. I don't feel older anyway. My heart always stays at 27.",
       },
       { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'speech_balloon', text: 'Why Koreans ask your age' },
+      {
+        type: 'p',
+        text: "Age decides how people talk to each other. To someone older you use polite speech, **jondaenmal** (존댓말). Casual speech, **banmal** (반말), comes later, once you are close or the same age.",
+      },
+      {
+        type: 'p',
+        text: "It also decides what you call each other. Women call an older woman **eonni** (언니) and an older man **oppa** (오빠). Men say **nuna** (누나) and **hyeong** (형). If you were born in the same year, you are **donggap** (동갑), and in Korean only then are you really **chingu** (친구), friends.",
+      },
+      {
+        type: 'p',
+        text: "People still mix the counts, so many give their birth year and their age together. The easiest answer for you is your birth year. Koreans ask it that way all the time: **myeot nyeonsaeng-ieyo?** (몇 년생이에요?), what year were you born?",
+      },
       { type: 'space' },
       { type: 'h', icon: 'steaming_bowl', text: 'One bowl, one year' },
       {
         type: 'p',
-        text: "**떡국** (tteokguk) is a light soup of sliced white rice cakes, usually in beef broth, with egg and seaweed on top. Families eat it on the morning of **Seollal** (설날), the Lunar New Year, and many on 1 January too.",
+        text: "**Tteokguk** (떡국) is a light soup of sliced white rice cakes, usually in beef broth, with egg and seaweed on top. Families eat it on the morning of **Seollal** (설날), the Lunar New Year, and many on 1 January too.",
       },
       {
         type: 'p',
-        text: "The old saying goes that **you only turn a year older once you've eaten it**. A Joseon scholar even gave it a nickname: **첨세병** (cheomsebyeong), the cake that adds a year.",
+        text: "The old saying goes that **you only turn a year older once you've eaten it**. A Joseon scholar even gave it a nickname: **cheomsebyeong** (첨세병), the cake that adds a year.",
       },
       {
         type: 'list',
@@ -519,44 +689,40 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:Tteokguk_(rice_cake_soup)_02.jpg',
         credit: { author: 'EBS', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/', via: 'Wikimedia Commons' },
       },
+      {
+        type: 'p',
+        text: "You don't have to wait for New Year to try the soup. Many Korean restaurants serve it all year, often with dumplings as **tteok-mandu-guk** (떡만둣국).",
+      },
       { type: 'space' },
-      { type: 'h', icon: 'calendar', text: 'So how old are you?' },
+      { type: 'h', icon: 'red_paper_lantern', text: 'Tteokguk on Seollal 2027' },
       {
         type: 'p',
-        text: "Under the old **Korean age**, you were 1 on the day you were born, and everyone got a year older together on 1 January. A baby born on 31 December turned 2 the next morning.",
+        text: "Seollal next year falls on **Sunday 7 February**. The holiday runs from Saturday 6 to Tuesday 9 February, with Tuesday as the extra day off. Families meet, and in many homes the soup comes after a short memorial for the ancestors, **charye** (차례).",
       },
       {
         type: 'p',
-        text: "In June 2023 the law switched to international age, **만 나이** (man nai), the one you know from home. Daily life hasn't fully followed. Plenty of people still count by the year they were born, and some rules do too: you can buy alcohol from 1 January of the year you turn 19.",
+        text: "Then the younger ones bow deeply to their elders, **sebae** (세배), wish them a happy new year and get a little money in an envelope, **sebaetdon** (세뱃돈).",
       },
       {
         type: 'p',
-        text: "When the law changed, I got younger on paper. Honestly, I never felt older anyway: my heart has stayed at 27.",
+        text: "If you are in Seoul that week, the city is quiet. Many small restaurants {red:close on Seollal day itself}, while convenience stores and big malls stay open. Trains out of Seoul sell out early. For a bowl of tteokguk, go the day before or after.",
       },
       {
         type: 'p',
-        text: "So when someone asks, the easiest answer is your birth year. Koreans ask it that way all the time: **몇 년생이에요?** (myeot nyeonsaeng-ieyo?), what year were you born?",
-      },
-      {
-        type: 'p',
-        text: "You don't have to wait for New Year to try the soup. Many Korean restaurants serve it all year, often with dumplings as **떡만둣국** (tteok-mandu-guk).",
-      },
-      {
-        type: 'p',
-        text: "I like that a birthday is yours, but getting older is something Korea does together. Seollal next year falls on 7 February. Eat your bowl that morning, and you get your year the old way.",
+        text: "I like this custom. A birthday is only yours, but the year at Seollal is one everybody gets together. The [Bosingak bell](https://koreatravelpath.com/blog/2026-11-27-1652/) and the [first sunrise](https://koreatravelpath.com/blog/2026-11-25-2027/) start the solar new year a few weeks earlier.",
       },
     ],
   },
   {
     id: '2026-11-27-1652',
-    title: "Why Seoul rings a bell 33 times on New Year's Eve",
+    title: "Why Seoul rings a bell 33 times on New Year's Eve, and how to be there",
     description:
-      "At midnight on New Year's Eve, Seoul rings the Bosingak bell 33 times. Where the number comes from, who rings it, and how to be there.",
+      "Seoul rings the Bosingak bell 33 times at midnight on 31 December. Why 33, when to arrive, which stations to use and what to say at midnight.",
     teaser: 'Europe has fireworks at midnight. Seoul has a bell.',
     icon: 'bell',
     date: '2026-11-27',
     updated: '2026-12-03',
-    keywords: ['NewYearInKorea', 'Bosingak', 'SeoulNewYear', 'NewYearsEve', 'Jongno', 'KoreanCulture', 'SeoulInDecember', 'KoreaTravel'],
+    keywords: ['NewYearInKorea', 'Bosingak', 'BosingakBell', 'SeoulNewYear', 'NewYearsEve', 'Jongno', 'KoreanCulture', 'LearnKorean', 'SeoulInDecember', 'KoreaTravel'],
     body: [
       {
         type: 'img',
@@ -568,17 +734,16 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "At midnight in Europe the sky fills with fireworks. In Seoul, a crowd counts down in the street outside **보신각** (Bosingak), a bell pavilion in Jongno, and then a bell rings, slowly, 33 times.",
+        text: "At midnight in Europe the sky fills with fireworks. In Seoul, a crowd counts down in the street outside **Bosingak** (보신각), a bell pavilion in Jongno, and then a bell rings, slowly, 33 times.",
       },
       {
         type: 'p',
-        text: "Koreans call it **제야의 종** (jeya-ui jong), the New Year's Eve bell, and it goes out live on TV across the country.",
+        text: "Koreans call it **jeya-ui jong** (제야의 종), the New Year's Eve bell, and it goes out live on TV across the country. It rings again this year, on the night of **31 December 2026**. The exact program and train times usually come out in the last days of December, so below is how it went last year.",
       },
       {
         type: 'p',
         text: "I've never been to Bosingak at midnight myself. I watch it on TV or a YouTube live, and some years I counted down in church instead.",
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'bell', text: 'Why 33' },
       {
@@ -599,39 +764,87 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "The bell you hear is a newer one. The old bell, more than 500 years old, now rests in the **National Museum of Korea**, where you can see it any day.",
+        text: "The bell you hear is a newer one. The old bell, more than 500 years old, now rests in the **National Museum of Korea**. The museum is open most days, but it is {red:closed on 1 January}, so see the bell on another day of your trip.",
       },
       { type: 'space' },
-      { type: 'h', icon: 'alarm_clock', text: 'Being there' },
+      { type: 'h', icon: 'alarm_clock', text: 'When to arrive, and the crowd' },
       {
         type: 'p',
-        text: "The ringers are about a dozen ordinary people the city picks each year from public nominations. Last time they included a bus driver who had saved his passengers.",
+        text: "Last year the event ran from **11 pm to 12:20 am**. There were shows on a stage and light art on the front of the pavilion first, then the bell at midnight. The music before and after is free, and you don't need to sign up.",
       },
       {
         type: 'p',
-        text: "Last year the roads around Bosingak closed from 6 pm, and the last subways and buses ran later than usual. In other years trains have skipped Jonggak Station that night, so plan to walk the last bit. Come well before 11 pm and dress really warm.",
+        text: "The ringers are about a dozen ordinary people the city picks each year from public nominations. Last time there were 11, and they included a bus driver who had saved his passengers.",
       },
+      {
+        type: 'p',
+        text: "About **15,000 people** came last year, on a night with a cold-wave warning. Come well before 11 pm if you want to see the pavilion, and dress really warm.",
+      },
+      { type: 'ad', slot: 'inArticle' },
       {
         type: 'p',
         text: "Gwanghwamun Square, a short walk away, holds its own countdown show with light art on the buildings, if the crowd at the bell is too much.",
       },
+      { type: 'space' },
+      { type: 'h', icon: 'metro', text: 'Getting there and home' },
       {
         type: 'p',
-        text: "I like that Seoul starts the year with a bell. If you go, stand close for the 33rd strike, then find somewhere warm.",
+        text: "Last year the streets around Bosingak closed to traffic from 6 pm until 7 am the next morning, and {red:trains skipped Jonggak Station from 11 pm to 1 am}. In other years trains have skipped it too, so get off one station away and walk the last bit. These stations are all about ten minutes on foot:",
+      },
+      {
+        type: 'list',
+        items: [
+          '**Jongno 3-ga** (Lines 1, 3 and 5)',
+          '**City Hall** (Lines 1 and 2)',
+          '**Euljiro 1-ga** (Line 2)',
+          '**Gwanghwamun** (Line 5)',
+        ],
+      },
+      {
+        type: 'p',
+        text: "For the way home: last year the subway and the buses near Bosingak ran until about **2 am**, two hours later than usual, on Seoul subway Lines 1 to 9. Expect something similar this year, but check the city's notice in the last days of December.",
+      },
+      {
+        type: 'p',
+        text: "If you'd rather stay warm, the bell also goes out live on the Seoul city YouTube channel. That's how I usually see it.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'speech_balloon', text: 'What to say at midnight' },
+      {
+        type: 'p',
+        text: "When the bell starts, people turn to whoever is next to them and say **saehae bok mani badeuseyo** (새해 복 많이 받으세요), \"receive a lot of luck in the new year\". You'll hear it for weeks, in shops, in messages and on TV, all the way to the Lunar New Year.",
+      },
+      {
+        type: 'table',
+        head: ['Say', 'Korean', 'Meaning'],
+        rows: [
+          ['saehae bok mani badeuseyo', '새해 복 많이 받으세요', 'Happy New Year (polite, to anyone)'],
+          ['saehae bok mani badeo', '새해 복 많이 받아', 'Happy New Year (to a friend)'],
+          ['saehae', '새해', 'the new year'],
+          ['jeya-ui jong', '제야의 종', "the New Year's Eve bell"],
+        ],
+      },
+      {
+        type: 'p',
+        text: "The answer is easy: say the same words back. With friends or someone younger, the short form is fine.",
+      },
+      {
+        type: 'p',
+        text: "I like that Seoul starts the year with a bell. If you go, stand close for the 33rd strike, then find somewhere warm. A few hours later comes the first sunrise of the year, and my [first sunrise post](https://koreatravelpath.com/blog/2026-11-25-2027/) has where to watch it.",
       },
       { type: 'route', cityId: 'seoul', pathId: 'naksan-cheonggyecheon', text: 'Our night walk along the city wall and Cheonggyecheon ends a few streets from Bosingak' },
     ],
   },
   {
     id: '2026-11-26-1750',
-    title: "Christmas in Korea is a couples' holiday: where Seoul lights up for it",
+    title: "Christmas in Korea is a couples' holiday: where Seoul lights up for it in 2026",
     description:
-      "In Korea, Christmas Eve is a date night, not a family dinner. Why couples took it, and the lights they walk under, from Cheonggyecheon to a lit garden.",
+      "Christmas Eve in Korea is a date night. Where Seoul lights up in December 2026, from Cheonggyecheon to Myeong-dong, with dates, hours and how to get there.",
     teaser: 'Families already have two holidays of their own.',
     icon: 'christmas_tree',
     date: '2026-11-26',
     updated: '2026-12-03',
-    keywords: ['ChristmasInKorea', 'KoreanChristmas', 'ChristmasEve', 'ChristmasDate', 'SeoulLights', 'Cheonggyecheon', 'SeoulInDecember', 'KoreaTravel'],
+    keywords: ['ChristmasInKorea', 'KoreanChristmas', 'ChristmasEve', 'ChristmasDate', 'SeoulLights', 'SeoulLanternFestival', 'Cheonggyecheon', 'SeoulInDecember', 'KoreaTravel'],
     body: [
       {
         type: 'img',
@@ -643,7 +856,11 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "In Europe, Christmas is the big family dinner. In Korea, **크리스마스 이브** (keuriseumaseu ibeu), Christmas Eve, is **a date night**, as big as Valentine's Day.",
+        text: "In Europe, Christmas is the big family dinner. In Korea, **Christmas Eve** (크리스마스 이브) is **a date night**, as big as Valentine's Day.",
+      },
+      {
+        type: 'p',
+        text: "So where do couples go? They walk under the lights. This December that means the lanterns on the **Cheonggyecheon** stream from 11 December, the light film on a department store in **Myeong-dong**, a Christmas market by the Han River and a garden of lights outside the city. Dates, hours and stations are below.",
       },
       {
         type: 'p',
@@ -651,21 +868,25 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "That was me too: on Christmas I used to walk around with my girlfriend just to feel the atmosphere, and we'd go out to see the light displays.",
+        text: "That was me too. On Christmas I used to walk around with my ex-girlfriend just to feel the atmosphere, and we'd go out to see the light displays. We never had a real plan. We walked until our hands got cold, then went in somewhere warm.",
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'love_letter', text: 'Why couples got it' },
       {
         type: 'p',
-        text: "Most Koreans aren't Christian, and families already have two long holidays of their own, **설날** (Seollal) and **추석** (Chuseok), three days each around one big table. Christmas is a single day off.",
+        text: "Most Koreans aren't Christian, and families already have two long holidays of their own, **Seollal** (설날) and **Chuseok** (추석), three days each around one big table. Christmas is a single day off.",
       },
       {
         type: 'p',
         text: "There's an old reason too. For decades Korea had a night curfew, and Christmas Eve was one of the few nights it was lifted. Couples made the most of it.",
       },
+      {
+        type: 'p',
+        text: "The 25th is a public holiday, and it is a slow day. People sleep late, meet friends and finish the Christmas cake from the night before. The cake is a big deal here, so it has [its own post](https://koreatravelpath.com/blog/2026-12-02-1831/). I still remember the ice cream cakes with Kakao characters on them. They looked so cute, but I didn't buy one.",
+      },
+      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
-      { type: 'h', icon: 'purple_heart', text: 'How the night goes' },
+      { type: 'h', icon: 'purple_heart', text: 'Where Seoul lights up this year' },
       {
         type: 'p',
         text: "Dinner is booked weeks ahead, but most of the evening is a walk under the lights, and in December the lights are everywhere:",
@@ -673,9 +894,10 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          "**The stream.** The [서울빛초롱축제](https://www.google.com/search?tbm=isch&q=%EC%84%9C%EC%9A%B8%EB%B9%9B%EC%B4%88%EB%A1%B1%EC%B6%95%EC%A0%9C%20%EC%B2%AD%EA%B3%84%EC%B2%9C) (Seoul Bitchorong Chukje), the Seoul Lantern Festival, fills Cheonggyecheon with light sculptures every evening from 6 to 11 pm. This winter it runs from 11 December to 31 January. Last winter there was also a Christmas market and a carousel on Gwanghwamun Square next door.",
-          "**Myeong-dong.** The whole front of a department store plays a Christmas film, and the lit trees outside **Myeongdong Cathedral** are five minutes away.",
-          "**A garden of lights.** Out in Gapyeong, the **Garden of Morning Calm** wraps its trees and whole hillsides in coloured lights from 4 December to 14 March. Couples go for the afternoon and stay until dark.",
+          "**The stream.** The [Seoul Lantern Festival](https://www.google.com/search?tbm=isch&q=%EC%84%9C%EC%9A%B8%EB%B9%9B%EC%B4%88%EB%A1%B1%EC%B6%95%EC%A0%9C%20%EC%B2%AD%EA%B3%84%EC%B2%9C) (서울빛초롱축제) fills Cheonggyecheon with light sculptures every evening from 6 to 11 pm, **11 December to 31 January**, free. Take the subway to **Gwanghwamun** (line 5) or **City Hall** (lines 1 and 2). Next door, the [Gwanghwamun Market](https://www.google.com/search?tbm=isch&q=%EA%B4%91%ED%99%94%EB%AC%B8%EB%A7%88%EC%BC%93%20%EC%82%B0%ED%83%80%EB%A7%88%EC%9D%84) fills the square from 11 December to 10 January.",
+          "**Myeong-dong.** The whole front of the **Shinsegae** department store plays a Christmas film every evening from 17:00 to midnight until 31 January, and the lit trees outside **Myeongdong Cathedral** are five minutes away. Get off at **Hoehyeon** (line 4) or **Myeongdong** (line 4).",
+          "**The river.** A [Christmas market by the Han River](https://www.google.com/search?tbm=isch&q=%ED%95%9C%EA%B0%95%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EB%A7%88%EC%BC%93%20%EB%9A%9D%EC%84%AC) opens in **Ttukseom Hangang Park** for four days only, **24 to 27 December**. It's on subway line 7.",
+          "**A garden of lights.** Out in Gapyeong, the **Garden of Morning Calm** wraps its trees and whole hillsides in coloured lights from **4 December to 14 March**, open every day, ₩11,000 for an adult. Couples go for the afternoon and stay until dark.",
         ],
       },
       {
@@ -688,7 +910,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "The lanterns stretch from Cheonggye Plaza down to Samil Bridge, so you can walk the whole stream in one evening.",
+        text: "The lanterns stretch about 1.2 km from Cheonggye Plaza down to Samil Bridge, so you can walk the whole stream in one evening.",
       },
       {
         type: 'img',
@@ -700,7 +922,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "My [Garden of Morning Calm post](https://koreatravelpath.com/blog/2026-11-20-1713/) has the bus and the hours. The [Christmas markets post](https://koreatravelpath.com/blog/2026-11-13-1755/) has the markets, and the Myeong-dong film has [its own post](https://koreatravelpath.com/blog/2026-11-07-0709/).",
+        text: "For the garden, take the ITX train to **Cheongpyeong** and then bus 30-6. {red:The last bus back from the garden leaves at 20:00.} My [Garden of Morning Calm post](https://koreatravelpath.com/blog/2026-11-20-1713/) has the timetable. The [Christmas markets post](https://koreatravelpath.com/blog/2026-11-13-1755/) has the markets, and the Myeong-dong film has [its own post](https://koreatravelpath.com/blog/2026-11-07-0709/).",
       },
       {
         type: 'img',
@@ -717,6 +939,10 @@ export const posts: Post[] = [
         text: "On the 24th itself every lit street is full of couples, which is half the fun. If you'd rather see the lights in peace, **go on a weekday before Christmas**, and on the day, start early in the evening.",
       },
       {
+        type: 'p',
+        text: "For something to do with your hands, the [ice rink on Seoul Plaza](https://www.google.com/search?tbm=isch&q=%EC%84%9C%EC%9A%B8%EA%B4%91%EC%9E%A5%20%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%8A%B8%EC%9E%A5) opens on **18 December**, right by City Hall Station. On Christmas Eve it stays open until 1 am.",
+      },
+      {
         type: 'img',
         src: 'christmas-myeongdong-cathedral-trees.jpg',
         alt: 'A row of lit Christmas trees with coloured baubles along a red-brick wall at night',
@@ -724,10 +950,14 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:Christmas_trees_of_Myeongdong_Cathedral_20231223.jpg',
         credit: { author: 'Nat4Eben', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
       },
+      {
+        type: 'p',
+        text: "Koreans just say **Merry Christmas** (메리 크리스마스), the English words in Korean letters. Seoul often drops below zero after dark in December, so wear more than you think. My [December clothes post](https://koreatravelpath.com/blog/2026-11-11-1728/) has the list.",
+      },
       { type: 'route', cityId: 'seoul', pathId: 'seoul-station-myeongdong', text: 'Myeong-dong, the department store film and the cathedral, on our evening walk' },
       {
         type: 'p',
-        text: "If you're in Seoul on 24 December with someone you like, just walk under the lights. That's Christmas the Korean way. On your own, the lights on the stream are just as pretty, and restaurants are easier to get the next day.",
+        text: "If you're in Seoul on 24 December with someone you like, just walk under the lights. On your own, the lights on the stream are just as pretty, and restaurants are easier to get the next day.",
       },
     ],
   },
@@ -735,8 +965,8 @@ export const posts: Post[] = [
     id: '2026-11-25-2051',
     title: 'Why Koreans eat red bean porridge on the winter solstice (dongji)',
     description:
-      'What dongji, the winter solstice, means in Korea: red porridge that keeps bad spirits away, a rice ball for every year of your age, and free bowls in Seoul.',
-    teaser: 'On the longest night, the ghosts hate red.',
+      'Dongji, the winter solstice, is 22 December 2026 in Korea. Why people eat red bean porridge (patjuk), the rice balls by age, and where to try it in Seoul.',
+    teaser: 'A bowl of red porridge for the longest night.',
     icon: 'steaming_bowl',
     date: '2026-11-25',
     updated: '2026-12-03',
@@ -752,26 +982,26 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "On 22 December this year, Korea has its longest night. The day is called **동지** (dongji), the winter solstice, and it has its own food: **팥죽** (patjuk), a thick, dark red porridge of red beans and rice.",
+        text: "On Tuesday 22 December this year, Korea has its longest night. The day is called **dongji** (동지), the winter solstice, and it has its own food: **patjuk** (팥죽), a thick, dark red porridge of red beans and rice.",
       },
       {
         type: 'p',
-        text: "Its old name is **작은 설** (jageun seol), the little New Year. From here on the days get longer again, so people treated it as the moment the year turns.",
+        text: "Its old name is **jageun seol** (작은 설), the little New Year. From here on the days get longer again, so people treated it as the moment the year turns. It was the second biggest day of the year after the real New Year.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'ghost', text: 'Why red' },
+      {
+        type: 'p',
+        text: "The longest night was when bad spirits were strongest, and they were believed to **hate the colour red**. Red stood for the sun. So families cooked a big pot, offered a bowl to their ancestors and splashed porridge on the gate and the walls to keep bad luck out.",
+      },
+      {
+        type: 'p',
+        text: "Floating in it are **saealsim** (새알심), chewy rice balls named after bird eggs. Some families give everyone as many as their age. People say you only turn a year older once you've had your dongji porridge. New Year's [rice cake soup](https://koreatravelpath.com/blog/2026-11-28-1730/) has the same saying.",
       },
       { type: 'ad', slot: 'inArticle' },
-      { type: 'space' },
-      { type: 'h', icon: 'ghost', text: "Why red" },
       {
         type: 'p',
-        text: "The longest night was when bad spirits were strongest, and they were believed to **hate the colour red**. So families cooked a big pot, offered a bowl to their ancestors and splashed porridge around the house to keep bad luck out.",
-      },
-      {
-        type: 'p',
-        text: "Floating in it are **새알심** (saealsim), chewy rice balls named after bird eggs. Some families give everyone as many as their age. People say you only turn a year older once you've had your dongji porridge. New Year's rice cake soup has the same saying.",
-      },
-      {
-        type: 'p',
-        text: "Last year was a **애동지** (aedongji), a 'baby dongji', because the day fell early in the lunar month. Porridge then was thought to be bad luck for children, so people made red bean rice cake, [팥시루떡](https://www.google.com/search?tbm=isch&q=%ED%8C%A5%EC%8B%9C%EB%A3%A8%EB%96%A1) (pat-sirutteok), instead. This year it falls mid-month, so the porridge is back.",
+        text: "Last year was an **aedongji** (애동지), a 'baby dongji', because the day fell early in the lunar month. Porridge then was thought to be bad luck for children, so people made red bean rice cake, [pat-sirutteok](https://www.google.com/search?tbm=isch&q=%ED%8C%A5%EC%8B%9C%EB%A3%A8%EB%96%A1) (팥시루떡), instead. This year dongji falls on the 14th day of the lunar month, mid-month, so the porridge is back.",
       },
       {
         type: 'img',
@@ -782,6 +1012,20 @@ export const posts: Post[] = [
         credit: { author: 'taylorandayumi', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/', via: 'Wikimedia Commons' },
       },
       { type: 'space' },
+      { type: 'h', icon: 'calendar', text: 'Calendars, socks and sharing' },
+      {
+        type: 'p',
+        text: "Dongji had other customs too. The royal observatory used to hand out next year's almanac on this day, so a new calendar was a dongji gift. Some Seoul venues still give out free calendars for the coming year.",
+      },
+      {
+        type: 'p',
+        text: "Another old custom, **dongji heonmal** (동지헌말), was to sew new traditional socks for the older people in the family and wish them a long, healthy life.",
+      },
+      {
+        type: 'p',
+        text: "And the porridge was shared. A family that couldn't make any got a bowl from the neighbours, quietly, so nobody felt embarrassed.",
+      },
+      { type: 'space' },
       { type: 'h', icon: 'red_paper_lantern', text: 'Free bowls in Seoul' },
       {
         type: 'p',
@@ -790,14 +1034,18 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          "**Unhyeongung** (운현궁), a royal house near Anguk Station: on dongji itself, **400 bowls of porridge** from 11:30 until they ran out, plus traditional games and a 2026 calendar poster.",
-          "**National Folk Museum** (국립민속박물관, Gungnip Minsok Bangmulgwan) inside Gyeongbokgung: a dongji ceremony anyone could bow at, a mask dance and talisman stamps. In porridge years it has handed out up to 1,000 bowls.",
-          "**Namsangol Hanok Village** (남산골한옥마을, Namsangol Hanok Maeul): a Saturday before the day, with talisman making, red bean tea, rice cakes and free desk calendars.",
+          "**Unhyeongung** (운현궁), a royal house near Anguk Station: on dongji itself, **400 bowls of porridge** from 11:30 until they ran out, plus traditional games and a calendar poster for the new year.",
+          "**National Folk Museum** (국립민속박물관) inside Gyeongbokgung: a dongji ceremony anyone could bow at, a mask dance and talisman stamps. In porridge years it has handed out up to 1,000 bowls.",
+          "**Namsangol Hanok Village** (남산골한옥마을): a Saturday before the day, with talisman making, red bean tea, rice cakes and free desk calendars.",
         ],
       },
       {
         type: 'p',
-        text: "The calendars are a dongji custom too: the royal observatory used to hand out next year's almanac on this day. The 2026 programmes aren't out yet, so check the venues on Naver Map in mid-December. Any other winter day, porridge shops sell the sweeter [단팥죽](https://www.google.com/search?tbm=isch&q=%EB%8B%A8%ED%8C%A5%EC%A3%BD) (danpatjuk).",
+        text: "This year's programmes aren't out yet, so check the venues on Naver Map in mid-December. On any other winter day, porridge shops and traditional tea houses in Insadong and Samcheong-dong sell the sweeter [danpatjuk](https://www.google.com/search?tbm=isch&q=%EB%8B%A8%ED%8C%A5%EC%A3%BD) (단팥죽). Supermarkets sell ready-made patjuk in pouches too.",
+      },
+      {
+        type: 'p',
+        text: "Patjuk itself is not very sweet. People add a pinch of salt or a spoon of sugar at the table, whichever they like. I like mine with the chewy rice cake balls inside. They are my favourite part.",
       },
       { type: 'route', cityId: 'seoul', pathId: 'seoul-palaces', text: 'The National Folk Museum and the royal palaces around it, on our map' },
       {
@@ -808,14 +1056,14 @@ export const posts: Post[] = [
   },
   {
     id: '2026-11-25-2027',
-    title: "Korea's first sunrise of the year: what it means and where to watch it",
+    title: "Korea's first sunrise of the year: what it means and where to watch it in 2027",
     description:
-      "Why Koreans get up in the dark on 1 January to watch the first sunrise, what they wish for, and where to see it without a car: Seoul, Jeongdongjin, Busan, Jeju.",
+      "Why Koreans watch the first sunrise on 1 January, 2027 sunrise times in Seoul, Jeongdongjin, Busan and Jeju, how to get there without a car and what to wear.",
     teaser: 'The real New Year party starts at 7:30 in the morning.',
     icon: 'sunrise',
     date: '2026-11-25',
     updated: '2026-12-03',
-    keywords: ['FirstSunrise', 'Haedoji', 'KoreanNewYear', 'NewYearInKorea', 'Jeongdongjin', 'Haeundae', 'SeongsanIlchulbong', 'KoreaInWinter', 'KoreaTravel'],
+    keywords: ['FirstSunrise', 'Haedoji', 'KoreanNewYear', 'NewYearInKorea', 'Jeongdongjin', 'Haeundae', 'SeongsanIlchulbong', 'SeoulSunrise', 'KoreaInWinter', 'KoreaTravel'],
     body: [
       {
         type: 'img',
@@ -831,22 +1079,30 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "This is **해돋이** (haedoji), the first sunrise of the year. Going out to greet it is called **해맞이** (haemaji), and for many people it's as much a part of New Year as the midnight countdown.",
+        text: "This is **haedoji** (해돋이), the first sunrise of the year. Going out to greet it is called **haemaji** (해맞이), and for many people it's as much a part of New Year as the midnight countdown.",
+      },
+      {
+        type: 'p',
+        text: "On 1 January 2027 the sun comes up at about **7:47** in Seoul and between about 7:30 and 7:40 on the east and south coasts. Be in your spot by 7 am, earlier at the big beaches.",
       },
       {
         type: 'p',
         text: "The first sunrise I remember best was on **Jirisan** (지리산), in the army. We had to climb the mountain to see it.",
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'sunrise', text: 'Why the first sunrise' },
       {
         type: 'p',
-        text: "You make a **wish** (소원, sowon) as the sun comes up over the edge. Festivals hand out paper slips to write it on, and plenty of people go as a couple or with family.",
+        text: "You make a **wish**, a **sowon** (소원), as the sun comes up over the edge. Festivals hand out paper slips to write it on, and plenty of people go as a couple or with family.",
       },
       {
         type: 'p',
-        text: "Then everyone goes home for a bowl of [떡국](https://www.google.com/search?tbm=isch&q=%EB%96%A1%EA%B5%AD) (tteokguk), rice cake soup. The old saying goes that you only turn a year older once you've eaten it.",
+        text: "Most wishes are plain ones: good health for yourself and your family, a new job, an easier year for money.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      {
+        type: 'p',
+        text: "Then everyone goes home for a bowl of [tteokguk](https://www.google.com/search?tbm=isch&q=%EB%96%A1%EA%B5%AD) (떡국), rice cake soup. The old saying goes that you only turn a year older once you've eaten it. My [Korean age post](https://koreatravelpath.com/blog/2026-11-28-1730/) explains that one.",
       },
       {
         type: 'img',
@@ -859,12 +1115,26 @@ export const posts: Post[] = [
       { type: 'space' },
       { type: 'h', icon: 'train', text: 'Where to watch it without a car' },
       {
+        type: 'table',
+        head: ['Place', 'Sunrise, 1 Jan', 'Getting there'],
+        rows: [
+          ['Seoul hills', 'about 7:47', 'subway, first trains before 6 am'],
+          ['Jeongdongjin, Gangneung', 'about 7:39', 'KTX from Seoul, about 2 hours'],
+          ['Haeundae, Busan', 'about 7:32', 'Busan subway Line 2, Haeundae Station'],
+          ['Seongsan Ilchulbong, Jeju', 'about 7:36', 'bus or taxi from Jeju City'],
+        ],
+      },
+      {
+        type: 'p',
+        text: "The times are for sea level. On a hill you see the sun a little earlier.",
+      },
+      {
         type: 'list',
         items: [
-          "**Seoul**: the sun rose at 7:47 last year. Hills like **Achasan** (아차산) and **Haneul Park** (하늘공원, Haneul Gongwon) had free district festivals last year with music and wishes, and a Han River bridge works too.",
-          "**Jeongdongjin** (정동진), Gangneung: a little station right on the beach, about two hours from Seoul by KTX. The sun came up around 7:39 last year, a few minutes before Seoul.",
+          "**Seoul**: hills like **Achasan** (아차산), near Achasan and Gwangnaru stations on Line 5, and **Haneul Park** (하늘공원, Haneul Gongwon), near World Cup Stadium Station on Line 6, had free district festivals last year with music and wish slips. Naksan Park and Namsan were packed too, and a Han River bridge works as well.",
+          "**Jeongdongjin** (정동진), Gangneung: a little station right on the beach. Gangneung holds sunrise events there and at Gyeongpo and Jumunjin on 31 December and 1 January. Last year KTX seats from Seoul for 31 December were nearly sold out, so book an east-coast train as soon as you can. The cliff path there was {red:closed during the sunrise hours} last year.",
           "**Haeundae** (해운대), Busan: the biggest crowd. News reports expected more than 100,000 people on the beach last year.",
-          "**Seongsan Ilchulbong** (성산일출봉), Jeju: the 'sunrise peak'. Last year's festival ran from 31 December into New Year's morning, and the places for the summit sunrise filled up early.",
+          "**Seongsan Ilchulbong** (성산일출봉), Jeju: the 'sunrise peak'. Last year's festival ran from 31 December into New Year's morning, and only 500 people could climb to the top at dawn, with passes booked online from 22 December, first come, first served. Without one, **Gwangchigi Beach** (광치기해변) below the peak shows the peak and the sun together.",
         ],
       },
       {
@@ -876,13 +1146,28 @@ export const posts: Post[] = [
         credit: { author: 'Sukkim1996', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
       },
       { type: 'route', cityId: 'gangwon-do', pathId: 'gangneung', text: "Jeongdongjin's sunrise station and 30 more Gangneung places on our map" },
+      { type: 'space' },
+      { type: 'h', icon: 'gloves', text: 'What to bring for the cold' },
       {
         type: 'p',
-        text: "Dress for minus ten: New Year's mornings here can be that cold. Get there an hour early, bring something hot to drink, and book an east-coast train for 31 December as soon as you can. This year's sunrise times should be close to last year's.",
+        text: "Dress for minus ten. Last New Year's morning Seoul fell to about minus 10 °C, and the wind on the coast makes it feel colder. You stand still for an hour, so wear more than you would for a walk.",
+      },
+      {
+        type: 'list',
+        items: [
+          'A long down coat, a hat, gloves and a scarf.',
+          'Heat packs, **hatpaek** (핫팩), from any convenience store. Put one in each pocket.',
+          'Something hot to drink in a flask.',
+          'A small light for a dark hill path, and shoes with grip.',
+        ],
       },
       {
         type: 'p',
-        text: "If you're in Korea on 1 January, set an alarm. A Seoul hill is enough, but the sea is better.",
+        text: "Get there an hour early. On the coast people start arriving about two hours before sunrise. My [December clothes post](https://koreatravelpath.com/blog/2026-11-11-1728/) has more on layers.",
+      },
+      {
+        type: 'p',
+        text: "If you're in Korea on 1 January, set an alarm. A Seoul hill is enough, but the sea is better. If you stay up for the [Bosingak bell](https://koreatravelpath.com/blog/2026-11-27-1652/) at midnight, it will be a short night.",
       },
     ],
   },
@@ -890,12 +1175,12 @@ export const posts: Post[] = [
     id: '2026-11-24-1702',
     title: 'Lovely Runner filming locations: the blue gate, the bridge and the pond',
     description:
-      "Where Lovely Runner was filmed: Sol's house and the blue gate in Suwon, the confession at Hwahongmun, the bike ride by the pond and a stream in Seoul.",
+      "Lovely Runner filming locations in Suwon and Seoul: Sol's house, the blue gate, Hwahongmun, the pond and a stream, with the bus, subway and best time to go.",
     teaser: 'A family still lives behind the blue gate.',
     icon: 'umbrella_with_rain_drops',
     date: '2026-11-24',
     updated: '2026-12-03',
-    keywords: ['LovelyRunner', 'LovelyRunnerFilmingLocations', 'KDrama', 'Suwon', 'Hwaseong', 'Haenggungdong', 'ByeonWooSeok', 'KoreaTravel'],
+    keywords: ['LovelyRunner', 'LovelyRunnerFilmingLocations', 'KDrama', 'Suwon', 'Hwaseong', 'Haenggungdong', 'Hwahongmun', 'Seongbukcheon', 'ByeonWooSeok', 'KoreaTravel'],
     body: [
       {
         type: 'p',
@@ -927,13 +1212,13 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "The painted walls where Sol pins Sun-jae to the wall on the way to school are five minutes away, in the mural village.",
+        text: "The painted walls where Sol pins Sun-jae to the wall on the way to school are five minutes away, in the mural village. The café streets around them, called **Haengridan-gil** (행리단길), were used for filming too, so the whole area feels like the drama.",
       },
       { type: 'space' },
-      { type: 'h', icon: 'blue_heart', text: 'The gate, and a stream in Seoul' },
+      { type: 'h', icon: 'blue_heart', text: 'The gate and the pond' },
       {
         type: 'p',
-        text: "Ten minutes on is **Hwahongmun** (화홍문), the water gate in the old fortress wall where Sun-jae finally confesses. Right beside it, a pavilion looks down on a small pond, and at night it glows just like it does on screen.",
+        text: "Ten minutes on is **Hwahongmun** (화홍문), the water gate in the old fortress wall. Sun-jae finally confesses on the small footbridge over the stream just below it.",
       },
       {
         type: 'img',
@@ -945,12 +1230,40 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
+        text: "Right beside it, the pavilion **Banghwasuryujeong** (방화수류정) looks down on a small pond, **Yongyeon** (용연). This is where Sun-jae teaches Sol to ride a bike. At night the pavilion glows just like it does on screen.",
+      },
+      {
+        type: 'p',
+        text: "The fortress wall, the gate and the pond are free and open all year, day and night. You only pay if you go into the palace, Hwaseong Haenggung, in the middle of the old town.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'water_wave', text: 'Where it begins, in Seoul' },
+      {
+        type: 'p',
         text: "The scene where it all begins is in Seoul. Sol slips while reaching for Sun-jae's watch in [Seongbukcheon](https://www.google.com/search?tbm=isch&q=%EC%84%B1%EB%B6%81%EC%B2%9C%20%EC%84%A0%EC%9E%AC%20%EC%97%85%EA%B3%A0%20%ED%8A%80%EC%96%B4) (성북천), a small stream five minutes from Sungshin Women's University Station on line 4. It's a calm neighbourhood stream, far quieter than Cheonggyecheon.",
+      },
+      {
+        type: 'p',
+        text: "Take exit 2 and walk down to the water by the Seongbuk-gu Office. There are wooden decks, benches and stepping stones on both banks, and you can follow the path along the stream for as long as you like.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'bus', text: 'Getting to Suwon, and when to go' },
+      {
+        type: 'p',
+        text: "The easiest way from Seoul is the red express bus **7770** from **Sadang Station** (line 4), exit 4. Get off at the Jangan Park stop by **Janganmun**, the big north gate. From there Hwahongmun is a short walk east along the wall, and the lanes of Haenggung-dong are just to the south.",
+      },
+      {
+        type: 'p',
+        text: "From Gangnam, bus **3000** goes to Suwon too. Or take the subway (line 1 or the Suin-Bundang line) to **Suwon Station**. Cross through the underpass and take city bus 60, 660, 7 or 7-2 to the same Jangan Park stop.",
+      },
+      {
+        type: 'p',
+        text: "Go on a weekday if you can, and come in the afternoon. In December it's dark soon after five, so you don't have to wait long for the lights at the pond.",
       },
       { type: 'route', cityId: 'gyeonggi-do', pathId: 'hwaseong', text: 'All six Suwon filming spots on our fortress walk map' },
       {
         type: 'p',
-        text: 'Go to Suwon on a weekday afternoon, walk the wall, and stay until the lights come on at the pond.',
+        text: 'Walk the wall, see the blue gate from the lane, and stay until the lights come on at the pond.',
       },
     ],
   },
@@ -958,16 +1271,20 @@ export const posts: Post[] = [
     id: '2026-11-23-1651',
     title: 'Jeju Olle trail in winter: which route to walk',
     description:
-      'Walking the Jeju Olle trail in winter? Take the south coast routes, warmer and less windy, past ripe tangerines. Plus ferries, the 5 pm rule and safety calls.',
+      'Jeju Olle trail in winter: walk routes 5, 6 and 7 on the warmer, calmer south coast. Daylight, weather, buses to the start, the Olle passport and what to pack.',
     teaser: 'The island has two winters.',
     icon: 'tangerine',
     date: '2026-11-23',
     updated: '2026-12-03',
-    keywords: ['JejuOlle', 'JejuOlleTrail', 'OlleTrail', 'Jeju', 'Seogwipo', 'Tangerine', 'KoreaWinter', 'KoreaTravel'],
+    keywords: ['JejuOlle', 'JejuOlleTrail', 'OlleTrail', 'JejuInWinter', 'Jeju', 'Seogwipo', 'Tangerine', 'KoreaWinter', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "Jeju has two winters. The cold **northwest wind** comes in from Siberia and hits the north side first, where Jeju City and the airport are. Hallasan stands in its way, so the south coast around **Seogwipo** stays a couple of degrees warmer, and Jeju City gets strong wind on about five times as many days.",
+        text: "For a winter walk on the **Olle trail** (제주올레, Jeju Olle), take **routes 5, 6 and 7** on the south coast around **Seogwipo**. I've been to Jeju twice, and these three are the routes I loved.",
+      },
+      {
+        type: 'p',
+        text: "The reason is that Jeju has two winters. The cold **northwest wind** comes in from Siberia and hits the north side first, where Jeju City and the airport are. Hallasan stands in its way, so the south coast stays a couple of degrees warmer, and Jeju City gets strong wind on about five times as many days.",
       },
       {
         type: 'img',
@@ -979,18 +1296,26 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "So if you're walking the **Olle trail** (제주올레, Jeju Olle) between December and February, walk the south.",
+        text: "So if you're walking between December and February, walk the south.",
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'tangerine', text: 'South coast, orange trees' },
       {
-        type: 'p',
-        text: "Routes **5, 6 and 7** follow the Seogwipo coast. From mid-November to the end of December, the orchards beside the path are full of **gamgyul** (감귤), Jeju's tangerines, behind low black stone walls. Picking farms stay open into January.",
+        type: 'table',
+        head: ['Route', 'From and to', 'Length'],
+        rows: [
+          ['5', 'Namwon Port to Soesokkak', '13.4 km, 4 to 5 hours'],
+          ['6', 'Soesokkak to the Olle Tourist Center', '10.1 km, 3 to 4 hours'],
+          ['7', 'Olle Tourist Center to Seogwipo Bus Terminal', '12.9 km, 3 to 4 hours'],
+        ],
       },
       {
         type: 'p',
-        text: "Route 6 is the gentle one and ends at the market in town. Route 7 is the cliff route, and route 5 passes the old camellia grove at Wimi. I loved all three, even in fog and drizzle.",
+        text: "From mid-November to the end of December, the orchards beside the path are full of **gamgyul** (감귤), Jeju's tangerines, behind low black stone walls. Picking farms stay open into January.",
+      },
+      {
+        type: 'p',
+        text: "Route 6 is the gentle one and ends at the market in town. Route 7 is the cliff route, and route 5 passes the old [camellia grove at Wimi](https://koreatravelpath.com/blog/2026-11-21-1750/), which flowers in winter. I walked them in fog and drizzle and still loved all three. The deck paths are really well made, and the views are unforgettable.",
       },
       {
         type: 'img',
@@ -1002,19 +1327,48 @@ export const posts: Post[] = [
       },
       { type: 'route', cityId: 'jeju', pathId: 'jeju-olle-trail', text: 'Olle routes 5, 6 and 7 on one map, one colour per route, with the stamp boxes' },
       { type: 'space' },
-      { type: 'h', icon: 'ferry', text: 'Keep a spare day' },
+      { type: 'h', icon: 'sunrise', text: 'Weather and daylight' },
+      {
+        type: 'p',
+        text: "In January Seogwipo averages about 11 °C in the afternoon and 4 °C in the early morning. Jeju City is cooler by day, about 9 °C, with more wind and more rainy days. Snow rarely settles on the coast, but Hallasan above you is often white.",
+      },
+      {
+        type: 'p',
+        text: "The days are short. In December and January the sun rises around 7:20 to 7:40 and sets around 17:30 to 17:50, so you have about ten hours of light. The Olle office asks walkers to **finish by 5 pm in winter** (6 pm in summer). If you walk alone, it suggests starting at 9 am, when you are most likely to meet other walkers.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'bus', text: 'Getting to the start' },
+      {
+        type: 'p',
+        text: "Stay in Seogwipo and walk one route a day. Buses from Jeju Airport to Seogwipo take a little over an hour. For route 5, bus **201** stops at **Namwon Port** (남원포구입구, Namwonpogu ipgu), about 30 minutes east of Seogwipo. Route 6 starts at Soesokkak, where route 5 ends, a short taxi ride from town.",
+      },
+      {
+        type: 'p',
+        text: "Route 7 starts at the **Olle Tourist Center** in Seogwipo, a short walk from the market, and ends at the bus terminal with buses back to Jeju City and the airport. Naver Map works in English and shows the bus times.",
+      },
+      {
+        type: 'p',
+        text: "The official info desks at Namwon Port (08:30 to 17:00) and the Tourist Center (08:30 to 17:30) close for lunch from 12:00 to 13:00, and {red:on the day of Seollal and Chuseok}.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'passport_control', text: 'Passport, safety and your bag' },
+      {
+        type: 'p',
+        text: "The [Olle passport](https://www.google.com/search?tbm=isch&q=%EC%A0%9C%EC%A3%BC%EC%98%AC%EB%A0%88%20%ED%8C%A8%EC%8A%A4%ED%8F%AC%ED%8A%B8) costs **₩20,000**, printed or in the Olle Pass app. You buy it at the airport, the Tourist Center or an info desk, and stamp it at the start, middle and end of each route. Follow the blue and orange ribbons and the little blue horse signs called [ganse](https://www.google.com/search?tbm=isch&q=%EC%A0%9C%EC%A3%BC%EC%98%AC%EB%A0%88%20%EA%B0%84%EC%84%B8) (간세).",
+      },
       {
         type: 'list',
         items: [
           "⛴️ Udo, Gapado and Chuja-do are Olle routes too, but their **ferries stop in high wind**, and winter has plenty of it. The last boat back from Udo goes around 17:00 from November to February.",
-          "🌬️ Route 17 on the north coast ends near the airport. Save it for a calm day.",
-          "⏰ The Olle office asks walkers to **finish by 5 pm in winter** (6 pm in summer). Start in the morning.",
-          "📞 Walking alone? Tell the **Jeju Olle call centre** your route before you set off, and they'll ring you every hour to check you're fine (weekdays 08:00 to 18:30, weekends 09:00 to 18:00).",
+          "🌬️ Route 17 on the north coast runs past the airport into Jeju City. Save it for a calm day.",
+          "📞 Walking alone? Tell the **Jeju Olle call centre** (064-762-2190) your route before you set off, and they'll ring you every hour to check you're fine (weekdays 08:00 to 18:30, weekends 09:00 to 18:00).",
+          "🎒 Pack a windproof jacket, a rain layer, gloves, water and a snack. There are few shops between the villages, and wet rock and decks get slippery.",
         ],
       },
       {
         type: 'p',
-        text: "In winter, walk the south coast. Tangerines on one side, the sea on the other, and be back before it gets dark.",
+        text: "In winter, walk the south coast, with tangerines on one side and the sea on the other, and be back before it gets dark.",
       },
     ],
   },
@@ -1022,16 +1376,20 @@ export const posts: Post[] = [
     id: '2026-11-22-1755',
     title: 'Reply 1988: the Netflix K-drama that brings the old days back',
     description:
-      'Our Netflix pick for old Korea: Reply 1988. Coal briquettes by the gate, side dishes passed next door and mums chatting on the alley bench.',
+      'Is Reply 1988 on Netflix, and is it about time travel? What the K-drama is about, what it brings back, and how to visit the real Ssangmun-dong by subway.',
     teaser: 'Before the apartments, there was the alley.',
     icon: 'houses',
     date: '2026-11-22',
     updated: '2026-12-03',
-    keywords: ['Reply1988', 'Kdrama', 'KdramaOnNetflix', 'OldSeoul', 'Korea1980s', 'Ssangmundong', 'Hyeri', 'ParkBogum', 'KdramaRecommendation', 'KoreaTravel'],
+    keywords: ['Reply1988', 'Reply1988Netflix', 'Kdrama', 'KdramaOnNetflix', 'OldSeoul', 'Korea1980s', 'Ssangmundong', 'Hyeri', 'ParkBogum', 'KdramaRecommendation', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "If a Korean friend tells you to watch just one drama, there's a good chance it's **Reply 1988**, **응답하라 1988** (eungdap-hara 1988). Koreans shorten it to **응팔** (eung-pal).",
+        text: "If a Korean friend tells you to watch just one drama, there's a good chance it's **Reply 1988** (응답하라 1988). Koreans shorten it to **eung-pal** (응팔).",
+      },
+      {
+        type: 'p',
+        text: "Is it on Netflix? In many countries, yes, the US and the UK among them, but not in every country, so search for it in your own Netflix app. Is it about time travel? No. Nobody jumps through time. It's a family drama set in 1988, with a few short scenes of the grown-up Deok-sun looking back.",
       },
       {
         type: 'img',
@@ -1047,7 +1405,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "I watched every episode, and it brought so much back: the songs from the 대학가요제 (daehak gayoje), the university song festival on TV, the singers and dance groups everyone loved, even the snacks and the TV ads.",
+        text: "I watched every episode, and it brought so much back: the songs from the daehak gayoje (대학가요제), the university song festival on TV, the singers and dance groups everyone loved, even the snacks and the TV ads.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
@@ -1055,10 +1413,10 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          "🔥 **Coal briquettes**, [연탄](https://www.google.com/search?tbm=isch&q=%EC%97%B0%ED%83%84%20%EA%B3%A8%EB%AA%A9) (yeontan): round grey blocks full of holes that heated the house. The burnt-out ones piled up white beside the gate.",
+          "🔥 **Coal briquettes**, [yeontan](https://www.google.com/search?tbm=isch&q=%EC%97%B0%ED%83%84%20%EA%B3%A8%EB%AA%A9) (연탄): round grey blocks full of holes that heated the house. The burnt-out ones piled up white beside the gate.",
           "🍲 **Side dishes next door**: whoever made too much sent a bowl to the neighbours, and the bowl never came back empty.",
-          "🪑 **The alley bench**, **평상** (pyeongsang): a low wooden platform where the mums sat in the evening, trimming vegetables and talking about their husbands and their in-laws.",
-          "📻 **Late-night radio**: teenagers in their rooms with **별이 빛나는 밤에** (byeori binnaneun bame), \"On a Starry Night\", the music show hosted by the singer Lee Moon-sae.",
+          "🪑 **The alley bench**, **pyeongsang** (평상): a low wooden platform where the mums sat in the evening, trimming vegetables and talking about their husbands and their in-laws.",
+          "📻 **Late-night radio**: teenagers in their rooms with **byeori binnaneun bame** (별이 빛나는 밤에), \"On a Starry Night\", the music show hosted by the singer Lee Moon-sae.",
         ],
       },
       {
@@ -1076,31 +1434,54 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          "📺 It's on **Netflix** in many countries: 20 episodes of about an hour and a half each.",
+          "📺 There are **20 episodes**, and each one runs about an hour and a half, some closer to two hours. One a night is plenty.",
           "🤫 It hides who Deok-sun (played by **Hyeri**) marries until the very last episode, and Korea split into two camps over it. Don't google it.",
-          "📍 The alley was mostly a set. **Ssangmun Station** (line 4) is real, though, and the small lanes behind exit 2 still have that low, cosy feel.",
+          "🎵 The soundtrack sings old Korean songs again. **sonyeo** (소녀), \"Girl\", is Lee Moon-sae's song in a new voice by Oh Hyuk, and **geokjeong marayo geudae** (걱정말아요 그대), \"Don't Worry\", is sung by Lee Juck.",
+          "⏳ If you were hoping for time travel, that's **Lovely Runner**, a different drama: see [where it was filmed](https://koreatravelpath.com/blog/2026-11-24-1702/).",
         ],
       },
       {
         type: 'p',
-        text: "Watch it for the alley, not the plot. I think it's the closest you can get to old Seoul on a screen.",
+        text: "I think it's the closest you can get to old Seoul on a screen. Watch it for the alley and the families more than the plot.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'metro', text: 'Visiting Ssangmun-dong' },
+      {
+        type: 'p',
+        text: "The alley itself was a set. It was built on an old army site in **Uijeongbu**, a city just north of Seoul, and torn down after the drama ended. Some scenes were shot in other places too: the lane where Deok-sun runs home in episode 2 is a mural village in Incheon.",
+      },
+      {
+        type: 'p',
+        text: "The real Ssangmun-dong is still there, and easy to reach. Take **line 4** to **Ssangmun Station**. From Myeongdong it's about half an hour on the same line, with no change.",
+      },
+      {
+        type: 'p',
+        text: "The small lanes behind exit 2, which locals now call [Ssangridan-gil](https://www.google.com/search?tbm=isch&q=%EC%8C%8D%EB%A6%AC%EB%8B%A8%EA%B8%B8) (쌍리단길), still have that low, cosy feel. Near the entrance it's like an old market lane, with fried snacks, [tteokbokki](https://www.google.com/search?tbm=isch&q=%EB%96%A1%EB%B3%B6%EC%9D%B4) (떡볶이) and [odeng](https://koreatravelpath.com/blog/2026-12-03-1740/) skewers, and further in there are small new cafés and restaurants.",
+      },
+      {
+        type: 'p',
+        text: "Ssangmun-dong is also the home town of **Dooly**, the baby dinosaur from a cartoon many Koreans grew up with, and there's a Dooly Museum in the neighbourhood. People live in these lanes, so walk slowly and keep your voice down.",
       },
     ],
   },
   {
     id: '2026-11-21-1750',
-    title: "Camellias on Jeju: Korea's winter flower",
+    title: "Camellia season on Jeju: Korea's winter flower",
     description:
-      'Camellias flower in Korea all winter: pink ones from November, red ones until spring. What the flower means, and where to see them on Jeju.',
+      'Camellia season on Jeju runs from late November to March: pink camellias first, red ones in January and February. Where to see them, entry fees and buses.',
     teaser: 'The flower that blooms three times.',
     icon: 'love_letter',
     date: '2026-11-21',
     updated: '2026-12-03',
-    keywords: ['Camellia', 'Dongbaek', 'Jeju', 'CamelliaHill', 'KoreaWinter', 'WinterFlowers', 'WhenTheCamelliaBlooms', 'KoreaTravel'],
+    keywords: ['Camellia', 'CamelliaSeason', 'Dongbaek', 'Jeju', 'CamelliaHill', 'KoreaWinter', 'WinterFlowers', 'WhenTheCamelliaBlooms', 'KoreaTravel'],
     body: [
       {
         type: 'p',
         text: "Korea's winter flower is the camellia, **dongbaekkkot** (동백꽃). It opens when almost nothing else does, red against dark green leaves, sometimes with snow on them.",
+      },
+      {
+        type: 'p',
+        text: 'On Jeju the season runs from **late November to March**. The pink ones peak from mid-December into January, and the native red ones from mid-January into early February.',
       },
       {
         type: 'photo',
@@ -1122,14 +1503,17 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Its flower meaning is **\"I love you more than anyone\"**. If the name sounds familiar, you may know the K-drama [When the Camellia Blooms](https://www.google.com/search?tbm=isch&q=%EB%8F%99%EB%B0%B1%EA%BD%83%20%ED%95%84%20%EB%AC%B4%EB%A0%B5) (동백꽃 필 무렵). The heroine is called Dong-baek, and her bar is called Camellia.",
+        text: "Its flower meaning is **\"I love you more than anyone\"**. If the name sounds familiar, you may know the K-drama [When the Camellia Blooms](https://www.google.com/search?tbm=isch&q=%EB%8F%99%EB%B0%B1%EA%BD%83%20%ED%95%84%20%EB%AC%B4%EB%A0%B5) (동백꽃 필 무렵, Dongbaekkkot pil muryeop). The heroine is called Dong-baek, and her bar is called Camellia.",
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'snowflake', text: 'Pink first, red later' },
       {
         type: 'p',
-        text: "There are two kinds. The pink **aegi-dongbaek** (애기동백), \"baby camellia\", opens first, from **November to January**, and drops its petals one at a time. The native red **dongbaek** (동백) comes later and stays through winter into early spring. That's the one that falls whole, and by February the ground under the old trees turns red.",
+        text: "There are two kinds. The pink **aegi-dongbaek** (애기동백), \"baby camellia\", opens first, from **November to January**, and drops its petals one at a time. Most of the big paid gardens are full of it. In early December you may still find many buds, so mid-December is safer.",
+      },
+      {
+        type: 'p',
+        text: "The native red **dongbaek** (동백) comes later and stays through winter into early spring. That's the one that falls whole, and by February the ground under the old trees turns red. The red trees grow mostly in villages and old groves, and many of those are free to walk through.",
       },
       {
         type: 'img',
@@ -1139,14 +1523,21 @@ export const posts: Post[] = [
         href: 'https://www.flickr.com/photos/59899594@N00/5253866724/',
         credit: { author: 'golbenge', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Flickr' },
       },
+      {
+        type: 'p',
+        text: "For centuries Koreans also pressed the seeds into **dongbaek-gireum** (동백기름), camellia oil, and combed it through their hair.",
+      },
+      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
-      { type: 'h', icon: 'round_pushpin', text: "Where to see it on Jeju" },
+      { type: 'h', icon: 'round_pushpin', text: 'Where to see it on Jeju' },
       {
         type: 'list',
         items: [
-          "🏞️ [Camellia Hill](https://www.google.com/search?tbm=isch&q=%EC%B9%B4%EB%A9%9C%EB%A6%AC%EC%95%84%ED%9E%90%20%EB%8F%99%EB%B0%B1) (카멜리아힐): about **6,000 trees of 500 kinds**, so something is always in flower. Its camellia festival began on 20 November.",
-          "🌳 [Wimi dongbaek grove](https://www.google.com/search?tbm=isch&q=%EC%9C%84%EB%AF%B8%20%EB%8F%99%EB%B0%B1%EB%82%98%EB%AC%B4%EA%B5%B0%EB%9D%BD) (위미 동백나무군락): a village woman, Hyun Maeng-chun, saved for years to buy bare land and planted camellia seeds there as a wall against the sea wind. More than 500 of her trees still stand.",
-          "🌿 [Dongbaek Forest](https://www.google.com/search?tbm=isch&q=%EB%8F%99%EB%B0%B1%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8) (동백포레스트): round, clipped pink trees, best from late December into January. Go in the morning.",
+          "🏞️ [Camellia Hill](https://www.google.com/search?tbm=isch&q=%EC%B9%B4%EB%A9%9C%EB%A6%AC%EC%95%84%ED%9E%90%20%EB%8F%99%EB%B0%B1) (카멜리아힐): about **6,000 trees of 500 kinds**, so something is always in flower. Its camellia festival began on 20 November. Adults **₩12,000**, open every day 08:30 to 18:00 from November to February, last tickets at 17:00.",
+          "🌳 [Wimi dongbaek grove](https://www.google.com/search?tbm=isch&q=%EC%9C%84%EB%AF%B8%20%EB%8F%99%EB%B0%B1%EB%82%98%EB%AC%B4%EA%B5%B0%EB%9D%BD) (위미 동백나무군락): a village woman, Hyun Maeng-chun, saved for years to buy bare land and planted camellia seeds there as a wall against the sea wind. More than 500 of her trees still stand. It's an open village lane, **free**, at its best from mid-January.",
+          "🌿 [Dongbaek Forest](https://www.google.com/search?tbm=isch&q=%EB%8F%99%EB%B0%B1%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8) (동백포레스트): round, clipped pink trees, best from late December into January. Go in the morning. Adults **₩7,000**, open from 09:00 until about 17:00.",
+          "🌸 [Jeju Dongbaek Arboretum](https://www.google.com/search?tbm=isch&q=%EC%A0%9C%EC%A3%BC%EB%8F%99%EB%B0%B1%EC%88%98%EB%AA%A9%EC%9B%90) (제주동백수목원): big ball-shaped pink trees near Wimi. Adults **₩8,000**. {red:Closed from late March to mid-November.}",
+          "🌺 [Hueree](https://www.google.com/search?tbm=isch&q=%ED%9C%B4%EC%95%A0%EB%A6%AC%20%EB%8F%99%EB%B0%B1) (휴애리): a garden park whose camellia festival last winter ran from mid-November to the end of January. Adults **₩13,000**, 09:00 to 18:00, last entry 16:30.",
           "🌊 In Busan, **Dongbaek Island** at Haeundae is named after the flower. Its camellias start in December and peak in mid-January.",
         ],
       },
@@ -1158,9 +1549,23 @@ export const posts: Post[] = [
         href: 'https://www.flickr.com/photos/59899594@N00/5253866948/',
         credit: { author: 'golbenge', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Flickr' },
       },
+      { type: 'space' },
+      { type: 'h', icon: 'bus', text: 'Getting there, and photo manners' },
       {
         type: 'p',
-        text: "One more thing: for centuries Koreans pressed the seeds into **dongbaek-gireum** (동백기름), camellia oil, and combed it through their hair.",
+        text: "Bus **201** runs along the east and south coast from Jeju Bus Terminal to Seogwipo. Get off at the **Dongbaek Sumogwon (동백수목원)** stop for the arboretum and the Wimi grove. The grove is on [Olle route 5](https://koreatravelpath.com/blog/2026-11-23-1651/), one of the routes I loved on Jeju.",
+      },
+      {
+        type: 'p',
+        text: "I walked Olle route 5 on one of my two Jeju trips, in fog and a light drizzle. Along the stone walls in Wimi there were dark green camellia hedges, and a few red flowers lay whole on the wet path. I stopped to take photos more than I walked that day.",
+      },
+      {
+        type: 'p',
+        text: "Dongbaek Forest and Hueree are far from the bus stops, so take a taxi from Seogwipo. Camellia Hill is about 15 minutes by taxi from Jungmun. To the driver, say **Kamelliahil ga juseyo (카멜리아힐 가 주세요)**, to Camellia Hill please.",
+      },
+      {
+        type: 'p',
+        text: "Part of the Wimi grove is private land, and the lanes run past people's homes. Stay out of the walled yards, and don't pick the flowers or shake the branches to make them fall. At the busy photo spots, take your photo and let the next person in. Mornings are quieter.",
       },
       {
         type: 'p',
@@ -1173,16 +1578,24 @@ export const posts: Post[] = [
     id: '2026-11-20-1713',
     title: 'Garden of Morning Calm lights: worth the trip from Seoul without a car?',
     description:
-      'The Garden of Morning Calm lighting festival runs from 4 December to 14 March. What you see, the ticket price, and the train and bus there and back from Seoul.',
+      'Garden of Morning Calm lights, 4 Dec 2026 to 14 Mar 2027: hours, the ₩11,000 ticket, and the train and bus 30-6 from Seoul without a car, plus the last bus.',
     teaser: 'The last bus leaves before the garden closes.',
     icon: 'sparkles',
     date: '2026-11-20',
     updated: '2026-12-03',
-    keywords: ['GardenOfMorningCalm', 'LightingFestival', 'Gapyeong', 'KoreaWinter', 'WinterLights', 'DayTripFromSeoul', 'NamiIsland', 'KoreaTravel'],
+    keywords: ['GardenOfMorningCalm', 'LightingFestival', 'Gapyeong', 'KoreaWinter', 'WinterLights', 'DayTripFromSeoul', 'NamiIsland', 'Cheongpyeong', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "Every winter the **Garden of Morning Calm**, 아침고요수목원 (Achim Goyo Sumogwon), wraps its trees, hedges and whole hillsides in lights. This is the photo of Korean winter you've probably seen already. It's in a mountain valley in Gapyeong, about two hours east of central Seoul by train and bus.",
+        text: "Every winter the **Garden of Morning Calm** (아침고요수목원) wraps its trees, hedges and whole hillsides in lights. This is the photo of Korean winter you've probably seen already. It's in a mountain valley in Gapyeong, about two hours east of central Seoul by train and bus.",
+      },
+      {
+        type: 'p',
+        text: "I went there with my ex-girlfriend. You see couples everywhere, because it's a popular date place in winter. Walking slowly under the lights in the cold air, holding hands, was really nice, and we took a lot of photos.",
+      },
+      {
+        type: 'p',
+        text: "Is it worth the trip without a car? I think yes, if you make it the end of a Gapyeong day. The train and one local bus get you there easily. The only hard part is the last bus back.",
       },
       {
         type: 'img',
@@ -1194,18 +1607,17 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "The lights are called **오색별빛정원전** (osaek byeolbit jeongwonjeon), the garden of five-coloured starlight. They're on from **4 December to 14 March**.",
+        text: "The lights are called **osaek byeolbit jeongwonjeon** (오색별빛정원전), the garden of five-coloured starlight. This winter they're on from **4 December 2026 to 14 March 2027**, every day.",
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'sparkles', text: 'Is it worth the trip?' },
       {
         type: 'p',
-        text: "I think it's worth it if you make it the end of a Gapyeong day. Two hours each way is a lot for one evening walk. With Nami Island in the afternoon and the garden at dusk, it's a full day out.",
+        text: "Two hours each way is a lot for one evening walk. With [Nami Island](https://koreatravelpath.com/blog/2026-10-30-0845/) in the afternoon and the garden at dusk, it's a full day out. I went to Nami Island in autumn for the maples, and there are animals you can feed there.",
       },
       {
         type: 'p',
-        text: 'Get there before sunset. You see the garden in daylight first, then the lights come on at dusk and the valley goes blue and purple around you.',
+        text: 'Get there before sunset. You see the garden in daylight first, then the lights come on at 17:00 and the valley goes blue and purple around you.',
       },
       {
         type: 'img',
@@ -1217,22 +1629,46 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "A ticket is **₩11,000** for adults and you buy it at the gate. There is no booking, so nothing sells out. Dress warmer than you would in Seoul: it's a valley in the hills and you're outside the whole time.",
+        text: "Dress warmer than you would in Seoul. It's a valley in the hills and you're outside the whole time. At Christmas I used to walk around with my best friend just for the lights and the atmosphere. If you want lights in the city instead, see [where Seoul lights up for Christmas](https://koreatravelpath.com/blog/2026-11-26-1750/).",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'ticket', text: 'Tickets and hours' },
+      {
+        type: 'table',
+        head: ['Ticket', 'Price'],
+        rows: [
+          ['Adult', '₩11,000'],
+          ['Teenager', '₩8,500'],
+          ['Child (36 months to primary school)', '₩7,500'],
+          ['65 and over, with ID', '₩9,000'],
+        ],
+      },
+      {
+        type: 'p',
+        text: "You buy the ticket at the gate. There is no booking, so nothing sells out. At the window, say **eoreun du jang juseyo (어른 두 장 주세요)**, two adult tickets please.",
+      },
+      {
+        type: 'p',
+        text: "During the lights the garden is open 10:00 to 21:00, and until 23:00 on Saturdays. Last entry is an hour before closing. Once you walk out you can't go back in, and there is no refund when it rains. Pets and drones are not allowed.",
       },
       { type: 'space' },
       { type: 'h', icon: 'bus', text: 'Without a car' },
       {
         type: 'list',
         items: [
-          '🚆 ITX-Cheongchun train from **Yongsan** or **Cheongnyangni** to **Cheongpyeong Station**. The Gyeongchun subway line stops there too.',
-          '🚌 City bus **30-6** from the station to the garden, which is the last stop. A taxi takes about 20 minutes.',
-          '⏰ During the lights the garden is open 10:00 to 21:00, and until 23:00 on Saturdays. Last entry is an hour before closing.',
-          '{red:The last bus back leaves the garden at 20:00}, on Saturdays too. After that you need a taxi.',
+          '🚆 ITX-Cheongchun train from **Yongsan** or **Cheongnyangni** to **Cheongpyeong Station**, about 35 minutes from Cheongnyangni. Not every train stops there, so check the times in the Korail app. The slower Gyeongchun Line subway stops there too.',
+          '🚌 City bus **30-6** from Cheongpyeong bus terminal, via the station, to the garden, which is the last stop. Late afternoon buses leave the terminal at 16:00, 17:20 and 17:50. A taxi takes about 20 minutes.',
+          '⏰ Buses back leave the garden at 18:00, 18:30, 18:50 and 20:00. {red:The last bus back leaves the garden at 20:00}, on Saturdays too. After that you need a taxi.',
         ],
       },
       {
         type: 'p',
-        text: "There is also the Gapyeong city tour bus, ₩8,000 for a day pass, {red:not running on Wednesdays}. It's handy for getting between the sights, but its last bus leaves the garden at 18:25 in December and January, about an hour after dark. I'd ride it there and take the 30-6 back.",
+        text: "For a taxi, say **Achim Goyo Sumogwon ga juseyo (아침고요수목원 가 주세요)**, to the Garden of Morning Calm please. Hailing one can be hard, so read about [the taxi app for foreigners](https://koreatravelpath.com/blog/kakao-t-for-foreigners/) first.",
+      },
+      {
+        type: 'p',
+        text: "There is also the Gapyeong city tour bus, ₩8,000 for a day pass, {red:not running on Wednesdays}. It's handy for getting between the sights, but its last bus leaves the garden at 18:25 in December and January, about an hour after dark. I'd ride it there and take the 30-6 back. Some tour companies also run evening shuttle buses from central Seoul during the lights, usually with the garden ticket extra.",
       },
       {
         type: 'img',
@@ -1244,7 +1680,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "It's worth it as the last stop of a Gapyeong day. Go on a weekday, arrive around four, and check the bus times at the stop before you walk in.",
+        text: "Go on a weekday, arrive around four, and check the bus times at the stop before you walk in.",
       },
       { type: 'route', cityId: 'gyeonggi-do', pathId: 'gapyeong', text: 'Gapyeong day trip: Nami Island, the gardens and the lake cafés' },
     ],
@@ -1253,16 +1689,20 @@ export const posts: Post[] = [
     id: '2026-11-20-0617',
     title: 'How to fold the jjimjilbang lamb towel (and why Koreans crack eggs on their heads)',
     description:
-      'The sheep towel, the egg cracked on a friend’s forehead and the cold sikhye: the jjimjilbang you know from K-dramas, and how to fold the towel yourself.',
+      'How to fold the jjimjilbang lamb towel in four steps, why Koreans crack baked eggs on their heads, and what a first visit costs and how it works.',
     teaser: 'Lose at rock-paper-scissors, wear the egg.',
     icon: 'ewe',
     date: '2026-11-20',
     updated: '2026-12-03',
-    keywords: ['Jjimjilbang', 'SheepTowel', 'Yangmeori', 'KoreanSauna', 'KDrama', 'Sikhye', 'KoreaWinter', 'KoreaTravel'],
+    keywords: ['Jjimjilbang', 'SheepTowel', 'Yangmeori', 'KoreanSauna', 'KoreanSpa', 'KDrama', 'Sikhye', 'KoreaWinter', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "If you've watched K-dramas, you've seen it: someone in a jjimjilbang T-shirt on a heated floor, a towel on their head shaped like two little sheep ears. That's the [양머리](https://www.google.com/search?tbm=isch&q=%EC%B0%9C%EC%A7%88%EB%B0%A9%20%EC%96%91%EB%A8%B8%EB%A6%AC) (yangmeori), the lamb towel, and it lives in the **찜질방 (jjimjilbang)**, the Korean bathhouse.",
+        text: "If you've watched K-dramas, you've seen it: someone in a jjimjilbang T-shirt on a heated floor, a towel on their head shaped like two little sheep ears. That's the [yangmeori](https://www.google.com/search?tbm=isch&q=%EC%B0%9C%EC%A7%88%EB%B0%A9%20%EC%96%91%EB%A8%B8%EB%A6%AC) (양머리), the lamb towel, and it lives in the **jjimjilbang** (찜질방), the Korean bathhouse.",
+      },
+      {
+        type: 'p',
+        text: 'The eggs on foreheads are a game. Two friends play rock-paper-scissors, and the loser gets a baked egg cracked on their head. You can fold the towel yourself in a minute, and the steps are below.',
       },
       {
         type: 'img',
@@ -1289,7 +1729,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "It isn't a rule, just fun, and it makes every photo better.",
+        text: "It isn't a rule, just fun, and it makes every photo better. If the rolls keep coming loose, roll them tighter and push the towel down a little over your ears.",
       },
       {
         type: 'img',
@@ -1304,7 +1744,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'egg', text: 'Eggs, on your head' },
       {
         type: 'p',
-        text: "The snack is [맥반석 계란](https://www.google.com/search?tbm=isch&q=%EB%A7%A5%EB%B0%98%EC%84%9D%20%EA%B3%84%EB%9E%80) (maekbanseok gyeran), eggs baked slowly in the hot rooms until the shells turn brown. There's also a game: play rock-paper-scissors, and the loser gets an egg cracked on their forehead.",
+        text: 'The snack is [maekbanseok gyeran](https://www.google.com/search?tbm=isch&q=%EB%A7%A5%EB%B0%98%EC%84%9D%20%EA%B3%84%EB%9E%80) (맥반석 계란), eggs baked slowly in the hot rooms until the shells turn brown. You buy them at the snack bar, and that is where the rock-paper-scissors starts.',
       },
       {
         type: 'img',
@@ -1316,15 +1756,15 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "These eggs are harder than boiled ones, so go gently.",
+        text: 'These eggs are harder than boiled ones, so go gently. A tap is enough to crack the shell, and everyone laughs anyway.',
       },
       {
         type: 'p',
-        text: "Wash it down with an ice-cold [식혜](https://www.google.com/search?tbm=isch&q=%EC%B0%9C%EC%A7%88%EB%B0%A9%20%EC%8B%9D%ED%98%9C) (sikhye), a sweet rice drink with soft grains of rice floating in it. Egg, sikhye and lamb towel are the classic set.",
+        text: 'Wash it down with an ice-cold [sikhye](https://www.google.com/search?tbm=isch&q=%EC%B0%9C%EC%A7%88%EB%B0%A9%20%EC%8B%9D%ED%98%9C) (식혜), a sweet rice drink with soft grains of rice floating in it. Egg, sikhye and lamb towel are the classic set.',
       },
       {
         type: 'p',
-        text: "That's my favourite part too. After the hot rooms, a cold sikhye is the best.",
+        text: "That's my favourite part. I go to a jjimjilbang often, mostly in winter when my body feels stiff. I sit in the hot room until my back loosens and I can't take the heat any more. Then I walk out and buy a cold sikhye. After the hot rooms, a cold sikhye is the best.",
       },
       {
         type: 'img',
@@ -1336,7 +1776,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Even BTS did the full set. Jimin and Jungkook spent a sauna day with Choo Sung-hoon, sikhye and all:",
+        text: 'Even BTS did the full set. Jimin and Jungkook spent a sauna day with Choo Sung-hoon, sikhye and all:',
       },
       {
         type: 'video',
@@ -1344,34 +1784,62 @@ export const posts: Post[] = [
         title: 'BTS Jungkook and Jimin at the sauna with Choo Sung-hoon',
         caption: 'Choo Sung-hoon’s own channel.',
       },
+      { type: 'space' },
+      { type: 'h', icon: 'door', text: 'Your first visit' },
       {
         type: 'p',
-        text: "How the baths, the hot rooms and the old stone kilns work is in [my Korean sauna post](https://koreatravelpath.com/blog/korean-sauna-stone-oven-for-humans/). Bring a friend.",
+        text: 'Entry in Seoul usually costs about ₩10,000 to ₩16,000, a little more in the evening. Most big jjimjilbang are open 24 hours and the ticket covers as long as you stay, so some travellers sleep there on the warm floor. A few charge extra for the night, so ask at the desk.',
+      },
+      {
+        type: 'p',
+        text: 'Shoes go in a small locker by the door. At the desk you get a key on a wristband, a T-shirt and shorts, and the small towels you need for the sheep ears.',
+      },
+      {
+        type: 'p',
+        text: 'The baths are split by gender and everyone is nude there. Look for **yeotang** (여탕) for women and **namtang** (남탕) for men, and shower before you get in the water. The hot rooms, the snack bar and the sleeping floor are shared, and everyone wears the clothes from the desk.',
+      },
+      {
+        type: 'p',
+        text: "You won't be the only visitor from abroad. At one big spa in Busan's Centum City, almost half the guests last year came from other countries.",
+      },
+      {
+        type: 'table',
+        head: ['Korean', 'Meaning'],
+        rows: [
+          ['eoreun han myeong-iyo (어른 한 명이요)', 'one adult, please'],
+          ['gyeran du gae juseyo (계란 두 개 주세요)', 'two eggs, please'],
+          ['sikhye han jan juseyo (식혜 한 잔 주세요)', 'one sikhye, please'],
+          ['yeotang (여탕) / namtang (남탕)', "women's bath / men's bath"],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'How the baths, the hot rooms and the old stone kilns work is in [my Korean sauna post](https://koreatravelpath.com/blog/korean-sauna-stone-oven-for-humans/). For the cold walk there and back, see [what to wear in Seoul in December](https://koreatravelpath.com/blog/2026-11-11-1728/). It is more fun with a friend.',
       },
     ],
   },
   {
     id: '2026-11-19-1639',
-    title: 'Strawberry season in Korea: when it is, where to eat them',
+    title: 'Strawberry season in Korea: when it is, where to pick and eat them',
     description:
-      'Strawberry season in Korea runs from about December to April, in winter. Where to eat them in Seongsu, Seoul: rice cakes, bagels and bakeries on our map.',
+      'Strawberry season in Korea runs from about December to April. Main kinds, this winter\'s prices, picking farms by subway, hotel buffets and Seongsu bakeries.',
     teaser: 'Here they ripen in the snow.',
     icon: 'strawberry',
     date: '2026-11-19',
     updated: '2026-12-03',
-    keywords: ['KoreanStrawberry', 'StrawberrySeason', 'Seongsu', 'SeongsuCafe', 'SeoulBakery', 'Chapssaltteok', 'KoreaWinter', 'KoreaTravel'],
+    keywords: ['KoreanStrawberry', 'StrawberrySeason', 'StrawberryPicking', 'Seolhyang', 'StrawberryBuffet', 'Seongsu', 'SeoulBakery', 'KoreaWinter', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "In Korea, strawberries are a winter fruit. They ripen in warm greenhouses from about December to April, so while Europe waits for June, Seoul eats them with snow outside. The big, soft, very sweet one you'll see everywhere is [설향](https://www.google.com/search?tbm=isch&q=%EC%84%A4%ED%96%A5%20%EB%94%B8%EA%B8%B0) (seolhyang).",
+        text: "Strawberry season in Korea is in winter. The berries grow in warm greenhouses. The first ones reach the shops in late November, and the main season runs from about **December to April**. Picking farms often stay open into May. So in Seoul you eat fresh strawberries with snow outside.",
       },
       {
         type: 'p',
-        text: "Once the berries are in, strawberry desserts pop up all over town, from towers of [딸기빙수](https://www.google.com/search?tbm=isch&q=%EB%94%B8%EA%B8%B0%EB%B9%99%EC%88%98) (ttalgi-bingsu), strawberry shaved ice, to strawberry cream sandwiches in the convenience stores. I would spend that day in **Seongsu**, the old warehouse quarter. The lanes on my map there are full of bakeries.",
+        text: "In season, strawberry desserts pop up all over town, from towers of [ttalgi-bingsu](https://www.google.com/search?tbm=isch&q=%EB%94%B8%EA%B8%B0%EB%B9%99%EC%88%98) (딸기빙수), strawberry shaved ice, to strawberry cream sandwiches in the convenience stores.",
       },
       {
         type: 'p',
-        text: "I love strawberries, but in Korea they're really expensive. I love bingsu too, as long as it's not too sweet.",
+        text: "I love strawberries, but in Korea they're really expensive. I just buy mine at the market. What I like most are the strawberry desserts in winter, and bingsu too, as long as it's not too sweet.",
       },
       {
         type: 'img',
@@ -1382,25 +1850,74 @@ export const posts: Post[] = [
         credit: { author: 'Wei-Te Wong', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/' },
       },
       { type: 'space' },
-      { type: 'h', icon: 'strawberry', text: 'Where the berries go' },
+      { type: 'h', icon: 'money_bag', text: 'Which berry, and what it costs' },
       {
         type: 'p',
-        text: "**Hanjeongseon** on Yeonmujang-gil makes [찹쌀떡](https://www.google.com/search?tbm=isch&q=%ED%95%9C%EC%A0%95%EC%84%A0%20%EC%B0%B9%EC%8C%80%EB%96%A1) (chapssal-tteok), soft rice-cake balls with fruit inside. The one to try is the [쑥 생딸기](https://www.google.com/search?tbm=isch&q=%ED%95%9C%EC%A0%95%EC%84%A0%20%EC%91%A5%20%EC%83%9D%EB%94%B8%EA%B8%B0) (ssuk saeng-ttalgi): a whole fresh strawberry in green mugwort dough. You taste the herb first, then the juice, and the berry is too big for one bite. The flavours change with the fruit.",
+        text: "The big, soft, very sweet one that most Koreans eat is [seolhyang](https://www.google.com/search?tbm=isch&q=%EC%84%A4%ED%96%A5%20%EB%94%B8%EA%B8%B0) (설향). Others to know:",
+      },
+      {
+        type: 'list',
+        items: [
+          '[geumsil](https://www.google.com/search?tbm=isch&q=%EA%B8%88%EC%8B%A4%20%EB%94%B8%EA%B8%B0) (금실): smaller and pointed, firm, with a smell a bit like peach. Bakers like it.',
+          '[jukhyang](https://www.google.com/search?tbm=isch&q=%EC%A3%BD%ED%96%A5%20%EB%94%B8%EA%B8%B0) (죽향): one of the sweetest, with a honey smell. It comes from about late January, often in department stores.',
+          '[kingseuberi](https://www.google.com/search?tbm=isch&q=%ED%82%B9%EC%8A%A4%EB%B2%A0%EB%A6%AC%20%EB%94%B8%EA%B8%B0) (킹스베리), King\'s Berry: very big, 30 to 50 g for one berry.',
+        ],
       },
       {
         type: 'p',
-        text: "**Hearts Bakery** fills a bagel with fresh strawberries, strawberry cream and pistachio cream with crunchy kadaif, the [딸기 두바이 베이글](https://www.google.com/search?tbm=isch&q=%ED%95%98%EC%B8%A0%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC%20%EB%94%B8%EA%B8%B0%EB%91%90%EB%B0%94%EC%9D%B4%EB%B2%A0%EC%9D%B4%EA%B8%80) (ttalgi dubai beigeul). It is very sweet. Share it.",
+        text: "This winter started expensive. On 24 November the average shop price in Korea was about ₩32,900 a kilo, almost a fifth less than a week before. That's roughly ₩16,000 for a 500 g punnet. Prices usually rise again before Christmas, when bakeries buy for cakes, and fall from mid-January.",
       },
       {
         type: 'p',
-        text: "At **Etre Bake House** people queue for the salt bread and financiers. Have them with a strawberry latte.",
+        text: "Supermarkets and market stalls are the cheapest. Department stores sell the rarer, bigger kinds, usually for a lot more. At a stall you can say **ttalgi han paek juseyo (딸기 한 팩 주세요)**: one punnet of strawberries, please.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'metro', text: 'Picking your own, by subway' },
+      {
+        type: 'p',
+        text: "Strawberry picking, **ttalgi ttagi cheheom (딸기 따기 체험)**, is a winter day out. You get a small box, pick in a warm greenhouse and take home about 500 g. It usually costs ₩18,000 to ₩22,000 per adult. I haven't tried it myself yet, but it looks like a fun winter day with friends.",
+      },
+      {
+        type: 'p',
+        text: "Many farms are in **Namyangju** and **Yangpyeong**, east of Seoul. The easiest to reach are around **Ungilsan station** on the Gyeongui-Jungang subway line, about an hour from central Seoul; some are a walk from the station. You book on Naver for a set time, and many farms are {red:closed on Mondays}. Without Korean, an English-guided day tour is easier.",
+      },
+      {
+        type: 'p',
+        text: "**Nonsan**, a big strawberry-growing town, holds a World Strawberry Industry Expo from **26 February to 21 March 2027**. Trains from Yongsan stop at Nonsan station.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
-      { type: 'h', icon: 'croissant', text: 'Bread in between' },
+      { type: 'h', icon: 'shortcake', text: 'Hotel buffets, bingsu and cake' },
       {
         type: 'p',
-        text: "**Onion** is a bakery café in an old factory building, with raw concrete walls. The bread everyone carries out is the [팡도르](https://www.google.com/search?tbm=isch&q=%EC%96%B4%EB%8B%88%EC%96%B8%20%ED%8C%A1%EB%8F%84%EB%A5%B4) (pangdoreu), a tall golden loaf covered in powdered sugar. There's a queue at weekends.",
+        text: "Every winter the big Seoul hotels run a [ttalgi bwipe](https://www.google.com/search?tbm=isch&q=%ED%98%B8%ED%85%94%20%EB%94%B8%EA%B8%B0%EB%B7%94%ED%8E%98) (딸기뷔페), a strawberry buffet, from December into spring. Koreans call it **ttalbwi (딸뷔)** for short. You get cakes, tarts and fresh berries, plus a few hot dishes. This December two of them charge up to ₩165,000 for an adult, and they still fill up, so book early.",
+      },
+      {
+        type: 'p',
+        text: "At a chain café, a fresh strawberry bingsu usually costs about ₩11,000 to ₩16,000. Hotels charge far more: last winter one Seoul hotel's strawberry bowl went over ₩100,000.",
+      },
+      {
+        type: 'p',
+        text: "The Korean Christmas cake is strawberry too, the **ttalgi saengkeurim keikeu (딸기 생크림 케이크)**. More in [my Christmas cake post](https://koreatravelpath.com/blog/2026-12-02-1831/).",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'croissant', text: 'A strawberry day in Seongsu' },
+      {
+        type: 'p',
+        text: "For a strawberry day in Seoul, I would go to **Seongsu**, the old warehouse quarter. The lanes on my map there are full of bakeries.",
+      },
+      {
+        type: 'p',
+        text: "**Hanjeongseon** on Yeonmujang-gil makes [chapssal-tteok](https://www.google.com/search?tbm=isch&q=%ED%95%9C%EC%A0%95%EC%84%A0%20%EC%B0%B9%EC%8C%80%EB%96%A1) (찹쌀떡), soft rice-cake balls with fruit inside. The one to try is the [ssuk saeng-ttalgi](https://www.google.com/search?tbm=isch&q=%ED%95%9C%EC%A0%95%EC%84%A0%20%EC%91%A5%20%EC%83%9D%EB%94%B8%EA%B8%B0) (쑥 생딸기): a whole fresh strawberry in green mugwort dough. You taste the herb first, then the juice, and the berry is too big for one bite. The flavours change with the fruit.",
+      },
+      {
+        type: 'p',
+        text: "**Hearts Bakery** fills a bagel with fresh strawberries, strawberry cream and pistachio cream with crunchy kadaif, the [ttalgi dubai beigeul](https://www.google.com/search?tbm=isch&q=%ED%95%98%EC%B8%A0%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC%20%EB%94%B8%EA%B8%B0%EB%91%90%EB%B0%94%EC%9D%B4%EB%B2%A0%EC%9D%B4%EA%B8%80) (딸기 두바이 베이글). It is very sweet. Share it. At **Etre Bake House** people queue for the salt bread and financiers. Have them with a strawberry latte.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      {
+        type: 'p',
+        text: "**Onion** is a bakery café in an old factory building, with raw concrete walls. The bread everyone carries out is the [pangdoreu](https://www.google.com/search?tbm=isch&q=%EC%96%B4%EB%8B%88%EC%96%B8%20%ED%8C%A1%EB%8F%84%EB%A5%B4) (팡도르), a tall golden loaf covered in powdered sugar. There's a queue at weekends.",
       },
       {
         type: 'img',
@@ -1430,20 +1947,24 @@ export const posts: Post[] = [
     id: '2026-11-18-1652',
     title: 'Where to see snow in Korea without hiking up a mountain',
     description:
-      'Snowy Seoraksan by cable car, frost trees on Balwangsan, a white birch forest and the Goblin fir path: easy places to see real snow in Korea by train and bus.',
+      'Easy places to see deep snow in Korea: Seoraksan and Balwangsan by cable car, a birch forest, the Goblin fir path. Best months, forecasts, trains and buses.',
     teaser: 'The cable car does the climbing.',
     icon: 'snowflake',
     date: '2026-11-18',
     updated: '2026-12-03',
-    keywords: ['KoreaWinter', 'SnowInKorea', 'Gangwon', 'Seoraksan', 'Balwangsan', 'WondaeriBirchForest', 'Goblin', 'KoreaTravel'],
+    keywords: ['KoreaWinter', 'SnowInKorea', 'Gangwon', 'Seoraksan', 'Balwangsan', 'WondaeriBirchForest', 'Goblin', 'SnowForecast', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "Snow in Seoul is mostly a few wet flakes that are gone by lunch. For the deep kind that squeaks under your boots, you go east to **Gangwon-do**, the mountain province. I think January and February are the best months for it.",
+        text: "Snow in Seoul is mostly a few wet flakes that are gone by lunch. For the deep kind that squeaks under your boots, you go east to **Gangwon-do**, the mountain province.",
       },
       {
         type: 'p',
-        text: "And you don't have to climb anything. Cable cars and flat forest paths take you there.",
+        text: "Still, a snowy mountain is always pretty to me, even **Bukhansan** right in Seoul. When it turns white on a winter morning, I just stop and look at it for a while.",
+      },
+      {
+        type: 'p',
+        text: "And you don't have to climb anything. The easiest places are **Seoraksan** and **Balwangsan**, where a cable car takes you up, and two flat walks: the birch forest in Inje and the fir path at Woljeongsa temple.",
       },
       {
         type: 'img',
@@ -1454,10 +1975,30 @@ export const posts: Post[] = [
         credit: { author: 'Fred Ojardias', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/', via: 'Flickr' },
       },
       { type: 'space' },
+      { type: 'h', icon: 'calendar', text: 'When the snow is deepest' },
+      {
+        type: 'p',
+        text: 'I think **January and February** are the best months. The weather records agree. Daegwallyeong, the high pass in Pyeongchang where Balwangsan stands, is one of the snowiest places in Korea, and its average January temperature is about 7 °C below zero.',
+      },
+      {
+        type: 'table',
+        head: ['Days with snow, average', 'Daegwallyeong (Balwangsan)', 'Sokcho (below Seoraksan)'],
+        rows: [
+          ['December', '11', '2'],
+          ['January', '13', '5'],
+          ['February', '12', '5'],
+          ['March', '12', '4'],
+        ],
+      },
+      {
+        type: 'p',
+        text: "The highlands get snow from December right through March. Sokcho on the coast gets much less, so look for it on the Seoraksan peaks. {red:The Wondae-ri birch forest closes from 2 March to 30 April} every year, so go before March.",
+      },
+      { type: 'space' },
       { type: 'h', icon: 'mountain', text: 'Up by cable car' },
       {
         type: 'p',
-        text: "At **Seoraksan** a cable car takes about five minutes up to the bare rock of Gwongeumseong. Snowy peaks on one side, the **East Sea** on the other. It stops in strong wind, so go up in the morning.",
+        text: "At **Seoraksan** a cable car takes about five minutes up to the bare rock of Gwongeumseong. Snowy peaks on one side, the **East Sea** on the other. It stops in strong wind, so go up in the morning. The express bus from Seoul to Sokcho takes about 2 hours 20 minutes, and city bus 7 or 7-1 goes on to the park entrance.",
       },
       {
         type: 'img',
@@ -1469,22 +2010,26 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "At **Balwangsan**, above the Olympic ski slopes of Pyeongchang, a longer ride of about 20 minutes takes you to the top, almost 1,500 m up. On cold mornings the trees there are covered in [상고대](https://www.google.com/search?tbm=isch&q=%EB%B0%9C%EC%99%95%EC%82%B0%20%EC%83%81%EA%B3%A0%EB%8C%80) (sanggodae). That isn't snow. Freezing fog sticks to every twig and turns the whole forest white, and it melts as soon as the sun reaches it. So take the first cable car.",
+        text: "At **Balwangsan**, above the Olympic ski slopes of Pyeongchang, a longer ride of about 20 minutes takes you to the top, almost 1,500 m up. On cold mornings the trees there are covered in [sanggodae](https://www.google.com/search?tbm=isch&q=%EB%B0%9C%EC%99%95%EC%82%B0%20%EC%83%81%EA%B3%A0%EB%8C%80) (상고대). That isn't snow. Freezing fog sticks to every twig and turns the whole forest white, and it melts as soon as the sun reaches it. So take the first cable car.",
+      },
+      {
+        type: 'p',
+        text: 'The KTX from Seoul Station to **Jinbu (Odaesan)** takes about 1 hour 40 minutes, then a taxi to Mona Yongpyong, where the cable car starts. I always take the fastest train to save time, and here that is the KTX.',
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'evergreen_tree', text: 'Walks that stay flat' },
       {
         type: 'p',
-        text: "In Inje, the [Wondae-ri birch forest](https://www.google.com/search?tbm=isch&q=%EC%9D%B8%EC%A0%9C%20%EC%9B%90%EB%8C%80%EB%A6%AC%20%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4%EC%88%B2%20%EA%B2%A8%EC%9A%B8) is about 690,000 white trunks standing in white snow. A wide forest road climbs to it in about an hour. {red:It is closed on Mondays and Tuesdays}, and in winter the last entry is at 2 pm.",
+        text: "In Inje, the [Wondae-ri birch forest](https://www.google.com/search?tbm=isch&q=%EC%9D%B8%EC%A0%9C%20%EC%9B%90%EB%8C%80%EB%A6%AC%20%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4%EC%88%B2%20%EA%B2%A8%EC%9A%B8) is about 690,000 white trunks standing in white snow. A wide forest road climbs to it in about an hour. {red:It is closed on Mondays and Tuesdays}, and in winter the last entry is at 2 pm. Buses run from Seoul to Inje, and a taxi from the Inje bus terminal takes about 20 minutes.",
       },
       {
         type: 'p',
-        text: "Near Jinbu (Odaesan) KTX station, the [fir path to Woljeongsa](https://www.google.com/search?tbm=isch&q=%EC%9B%94%EC%A0%95%EC%82%AC%20%EC%A0%84%EB%82%98%EB%AC%B4%EC%88%B2%EA%B8%B8%20%EB%88%88) temple is about 1 km of flat earth under tall old trees. It's where Kim Shin and Eun-tak confess their love in **Goblin**, and with snow on the branches it looks just like the drama.",
+        text: "Near Jinbu (Odaesan) KTX station, the [fir path to Woljeongsa](https://www.google.com/search?tbm=isch&q=%EC%9B%94%EC%A0%95%EC%82%AC%20%EC%A0%84%EB%82%98%EB%AC%B4%EC%88%B2%EA%B8%B8%20%EB%88%88) temple is about 1 km of flat earth under tall old trees. It's where Kim Shin and Eun-tak confess their love in **Goblin**, and with snow on the branches it looks just like the drama. A bus goes there from the Jinbu bus terminal, or take a taxi from the station.",
       },
       {
         type: 'p',
-        text: "Then end the day in warm water. **Seorak Waterpia** in Sokcho has outdoor hot-spring pools facing the ridges you rode up that morning.",
+        text: "Then end the day in warm water. **Seorak Waterpia** in Sokcho has outdoor hot-spring pools facing the ridges you rode up that morning. Back in Seoul, a [jjimjilbang](https://koreatravelpath.com/blog/2026-11-20-0617/) does the same job. I go often in winter, when my body feels stiff from the cold.",
       },
       {
         type: 'route',
@@ -1492,9 +2037,19 @@ export const posts: Post[] = [
         pathId: 'winter-trekking',
         text: 'Our winter map: Seoraksan, Balwangsan, the birch forest and the Goblin fir path',
       },
+      { type: 'space' },
+      { type: 'h', icon: 'gloves', text: 'Forecast and icy paths' },
       {
         type: 'p',
-        text: "Pack gloves and a warm hat. You don't need hiking boots.",
+        text: "The Korea Meteorological Administration has [an English forecast page](https://www.weather.go.kr/neng/forecast/short-term.do), and its severe weather page lists heavy snow warnings. In Korean a heavy snow advisory is **daeseol juuibo (대설주의보)**. The government's **Emergency Ready App** sends disaster alerts in English, heavy snow included. Check the cable car website the day before too, because strong wind stops it.",
+      },
+      {
+        type: 'p',
+        text: "Paths get slippery where people have pressed the snow flat, so wear shoes with a deep tread. For more grip, Koreans slip small spikes called [aijen](https://www.google.com/search?tbm=isch&q=%EB%8B%A4%EC%9D%B4%EC%86%8C%20%EB%8F%84%EC%8B%9C%ED%98%95%20%EC%95%84%EC%9D%B4%EC%A0%A0) (아이젠) over their shoes. This winter Daiso sells a city pair for ₩3,000. The packet says they are not for mountain hiking, but they are fine on a flat icy path.",
+      },
+      {
+        type: 'p',
+        text: "Wear layers, and pack gloves and a warm hat. You don't need hiking boots. For the rest of the bag, see [what to wear in Seoul in December](https://koreatravelpath.com/blog/2026-11-11-1728/).",
       },
     ],
   },
@@ -1502,24 +2057,20 @@ export const posts: Post[] = [
     id: '2026-11-17-1720',
     title: 'What the first snow means in Korea: a date with no time and no place',
     description:
-      'In Korea, couples promise to meet on the day of the first snow. Why it feels like first love, the nail-dye wish, a king\'s snow prank and the drama song.',
+      'What the first snow means in Korea: the date with no time, why seeing it together means love, the nail-dye wish, the Goblin song and how to say it in Korean.',
     teaser: 'You call when the flakes come.',
     icon: 'snowflake',
     date: '2026-11-17',
     updated: '2026-12-03',
-    keywords: ['FirstSnow', 'KoreanRomance', 'KoreanCulture', 'KDrama', 'Goblin', 'Chimaek', 'SeoulWinter', 'LifeInKorea'],
+    keywords: ['FirstSnow', 'FirstSnowMeaning', 'KoreanRomance', 'KoreanCulture', 'LearnKorean', 'KDrama', 'Goblin', 'SeoulWinter'],
     body: [
       {
         type: 'p',
-        text: 'In Korea you can make a date with no time and no place. **첫눈 오면 만나자 (cheonnun omyeon mannaja)**: "let\'s meet when the first snow falls." When the flakes come, you call, and you go.',
+        text: 'In Korea you can make a date with no time and no place. **cheonnun omyeon mannaja (첫눈 오면 만나자)**: "let\'s meet when the first snow falls." When the flakes come, you call, and you go.',
       },
       {
         type: 'p',
         text: "I have my own first-snow story. On a first-snow night, I once told someone I liked how I felt.",
-      },
-      {
-        type: 'p',
-        text: 'The first snow is **첫눈 (cheonnun)**, and its 첫 (cheot) is the same "first" as in **첫사랑 (cheotsarang)**, first love. People say a first-snow promise has to be kept, and that whoever you are with when it falls is someone who matters.',
       },
       {
         type: 'img',
@@ -1534,12 +2085,25 @@ export const posts: Post[] = [
         text: "This year it came early. Seoul's official first snow fell on the morning of **8 November**, twelve days before the usual date. It counts as soon as the observer at the weather station in Jongno sees flakes, and this time the flakes didn't settle. Lots of people missed it. I think if you didn't see it, your promise is still waiting.",
       },
       { type: 'space' },
-      { type: 'h', icon: 'sparkles', text: 'A wish on your nails' },
+      { type: 'h', icon: 'red_heart', text: 'Seeing it with someone' },
       {
         type: 'p',
-        text: "In summer, girls dye their nails orange-red with crushed [봉숭아](https://www.google.com/search?tbm=isch&q=%EB%B4%89%EC%88%AD%EC%95%84%20%EB%AC%BC%EB%93%A4%EC%9D%B4%EA%B8%B0) (bongsunga) petals, garden balsam. If the colour is still on your nails when the first snow falls, your first love comes true. But nails grow, so it's not easy.",
+        text: 'The first snow is **cheonnun (첫눈)**, and its cheot (첫) is the same "first" as in **cheotsarang (첫사랑)**, first love. So the first snow feels a bit like first love.',
+      },
+      {
+        type: 'p',
+        text: 'People say a first-snow promise has to be kept. Many also say that if you see the first snow with the person you love, your love comes true. So whoever you are with when it falls is someone who matters.',
+      },
+      {
+        type: 'p',
+        text: 'That is why phones get busy the moment it starts. People send a photo of the window, or one short message, to the person they are thinking of. Getting one from someone you like is a nice feeling.',
       },
       { type: 'ad', slot: 'inArticle' },
+      { type: 'h', icon: 'sparkles', text: 'A wish on your nails, a prank from a king' },
+      {
+        type: 'p',
+        text: "In summer, girls dye their nails orange-red with crushed [bongsunga](https://www.google.com/search?tbm=isch&q=%EB%B4%89%EC%88%AD%EC%95%84%20%EB%AC%BC%EB%93%A4%EC%9D%B4%EA%B8%B0) (봉숭아) petals, garden balsam. If the colour is still on your nails when the first snow falls, your first love comes true. But nails grow, so it's not easy.",
+      },
       {
         type: 'p',
         text: 'Kings played with the first snow too. The Joseon royal records tell how the retired king **Taejong** packed fresh first snow into a parcel, called it medicine and had it sent to his older brother. It was an old game. If the snow parcel fooled you, you owed the sender a treat. If you caught the messenger first, the sender owed you one.',
@@ -1548,11 +2112,11 @@ export const posts: Post[] = [
       { type: 'h', icon: 'poultry_leg', text: 'Chicken, beer and a love song' },
       {
         type: 'p',
-        text: 'Dramas made it even more romantic. In **My Love from the Star**, the heroine says snowy days call for [치맥](https://www.google.com/search?tbm=isch&q=%EC%B9%98%EB%A7%A5) (chimaek), chicken and beer, and fried-chicken orders jumped in China after the episode aired.',
+        text: 'Dramas made it even more romantic. In **My Love from the Star**, the heroine says snowy days call for [chimaek](https://www.google.com/search?tbm=isch&q=%EC%B9%98%EB%A7%A5) (치맥), chicken and beer, and fried-chicken orders jumped in China after the episode aired.',
       },
       {
         type: 'p',
-        text: '**Goblin** gave Korea its first-snow song: Ailee\'s **첫눈처럼 너에게 가겠다 (cheonnuncheoreom neoege gagetda)**, "I will go to you like the first snow". Save it for the next time the forecast shows a snowflake.',
+        text: '**Goblin** gave Korea its first-snow song: Ailee\'s **cheonnuncheoreom neoege gagetda (첫눈처럼 너에게 가겠다)**, "I will go to you like the first snow". The title is a promise: I will come to you the way the first snow comes. Save it for the next time the forecast shows a snowflake.',
       },
       {
         type: 'video',
@@ -1560,9 +2124,26 @@ export const posts: Post[] = [
         title: 'Ailee, "I will go to you like the first snow", Goblin OST, official audio',
         caption: 'Official audio from the Goblin soundtrack. Video: STONE MUSIC on YouTube.',
       },
+      { type: 'space' },
+      { type: 'h', icon: 'speech_balloon', text: 'How to say it in Korean' },
+      {
+        type: 'table',
+        head: ['Korean', 'Meaning'],
+        rows: [
+          ['nun (눈)', 'snow (the same word also means eye)'],
+          ['cheonnun (첫눈)', 'the first snow'],
+          ['cheonnun wasseo (첫눈 왔어!)', 'the first snow is here! (to a friend)'],
+          ['hambangnun (함박눈)', 'big, soft flakes'],
+          ['jinnunkkaebi (진눈깨비)', 'sleet, half snow and half rain'],
+        ],
+      },
       {
         type: 'p',
-        text: 'If real snow falls while you are in Seoul, take one photo and send it to someone. In Korea, they will know what you mean.',
+        text: '**cheonnun wasseo (첫눈 왔어)** is the message everyone sends. You can send it to a friend, your mum or a crush.',
+      },
+      {
+        type: 'p',
+        text: 'If real snow falls while you are in Seoul, take one photo and send it to someone. In Korea, they will know what you mean. For where to find snow without a hike, see [my snow post](https://koreatravelpath.com/blog/2026-11-18-1652/), and for what to pack, [what to wear in Seoul in December](https://koreatravelpath.com/blog/2026-11-11-1728/).',
       },
     ],
   },
@@ -1570,26 +2151,26 @@ export const posts: Post[] = [
     id: '2026-11-16-1634',
     title: 'Saju cafés in Seoul: your future, read from the hour you were born',
     description:
-      'Saju cafés in Hongdae and Jongno read your fortune from your birth date and hour. What a reading is like, the couples question, and the robot that draws your face.',
-    teaser: 'Bring your birth hour. And your crush\'s.',
+      'What saju is, how a saju café reading works in Hongdae and Jongno, what it costs, what to bring and say, and the robot that reads your face.',
+    teaser: "Bring your birth hour. And your crush's.",
     icon: 'crystal_ball',
     date: '2026-11-16',
     updated: '2026-12-03',
-    keywords: ['Saju', 'SajuCafe', 'KoreanFortuneTelling', 'Hongdae', 'Jongno', 'SeoulCafe', 'KoreanCulture', 'KoreaTravel'],
+    keywords: ['Saju', 'SajuCafe', 'KoreanFortuneTelling', 'Gunghap', 'Hongdae', 'Jongno', 'SeoulCafe', 'KoreanCulture', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: 'Before a new job, a wedding or a new year, many Koreans go and have their **사주 (saju)** read. Saju means "four pillars": the year, month, day and hour you were born. A reader turns them into eight characters, your **팔자 (palja)**, and reads your life from those.',
+        text: 'Saju is Korean fortune telling, read from the date and hour you were born. Before a new job, a wedding or a new year, many Koreans go and have their **saju** (사주) read. Saju means "four pillars": the year, month, day and hour you were born. A reader turns them into eight characters, your **palja** (팔자), and reads your life from those.',
       },
       {
         type: 'p',
-        text: 'It is in everyday speech, too. When someone has an easy life, Koreans say **팔자 좋다 (palja jota)**: their eight characters are good. Surveys say about four in ten Korean adults have paid for a reading at least once.',
+        text: 'It is in everyday speech, too. When someone has an easy life, Koreans say **palja jota** (팔자 좋다): their eight characters are good. Surveys say about four in ten Korean adults have paid for a reading at least once.',
       },
       {
         type: 'img',
         src: 'saju-tents-night.jpg',
         alt: 'A row of lit fortune-telling tents on a Seoul pavement at night, signs reading saju, gunghap and tarot',
-        caption: 'Street tents at night: 사주 (saju), 궁합 (gunghap) and 타로 (tarot) on every sign.',
+        caption: 'Street tents at night: saju (사주), gunghap (궁합) and tarot (타로) on every sign.',
         href: 'https://www.flickr.com/photos/9190330@N06/6319787850',
         credit: { author: 'theaucitron', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Flickr' },
       },
@@ -1598,7 +2179,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'hot_beverage', text: 'Your future, with coffee' },
       {
         type: 'p',
-        text: 'The readings have moved into cafés. **Hongdae** has a whole [타로 거리](https://www.google.com/search?tbm=isch&q=%ED%99%8D%EB%8C%80%20%ED%83%80%EB%A1%9C%EA%B1%B0%EB%A6%AC) (taro geori), tarot street, lined with small saju and tarot cafés, and **Jongno** and Insadong have their own.',
+        text: 'The readings have moved into cafés. **Hongdae** has a whole [taro geori](https://www.google.com/search?tbm=isch&q=%ED%99%8D%EB%8C%80%20%ED%83%80%EB%A1%9C%EA%B1%B0%EB%A6%AC) (타로 거리), tarot street, lined with small saju and tarot cafés, and **Jongno** and Insadong have their own.',
       },
       {
         type: 'img',
@@ -1614,47 +2195,79 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "I haven't tried a saju café myself. I watch readings on YouTube, though, and it's fun to see what people get told.",
+        text: "I haven't tried a saju café myself. I watch readings on YouTube, though, usually late at night when I should be sleeping. It's fun to see what people get told, and how their faces change when the reader says something true.",
       },
       {
         type: 'p',
-        text: 'The favourite question is **궁합 (gunghap)**: how well two people match. Couples come in together, and some people check a blind date\'s birth date before they even meet. Look for an "English OK" sign on the door.',
+        text: 'The favourite question is **gunghap** (궁합): how well two people match. Couples come in together, and some people check a blind date\'s birth date before they even meet. Look for an "English OK" sign on the door.',
       },
       { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'calendar', text: 'What to bring and what to say' },
+      {
+        type: 'p',
+        text: 'The reader will ask if your birthday is solar or lunar. Most of us only know the normal calendar date, so say **yangnyeok** (양력), solar. The lunar one is **eumnyeok** (음력).',
+      },
+      {
+        type: 'p',
+        text: 'The birth hour matters because saju splits the day into twelve two-hour blocks, each named after one of the twelve zodiac animals. The hour gives the last two of your eight characters. If you don\'t know it, say so. The reader can still work with the other six, and you can ask your mum by message while you wait.',
+      },
+      {
+        type: 'table',
+        head: ['Korean', 'Meaning'],
+        rows: [
+          ['saju bogo sipeoyo (사주 보고 싶어요)', 'I would like a saju reading'],
+          ['gunghap bwa juseyo (궁합 봐 주세요)', 'please read how we match'],
+          ['yeongeo doeseyo (영어 되세요)?', 'do you speak English?'],
+          ['eolmayeyo (얼마예요)?', 'how much is it?'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'The busiest time is around the new year, when people want a **sinnyeon unse** (신년운세), a reading for the year ahead. Korean New Year, Seollal, falls on 7 February in 2027, so January is full of them.',
+      },
       { type: 'space' },
       { type: 'h', icon: 'robot', text: 'The robot will see you now' },
       {
         type: 'p',
-        text: 'The newest readers are machines. On Hongdae\'s tarot street, AI kiosks draw your cards and print the reading on a slip for about ₩3,000 to ₩5,000. Their owners say foreign visitors like them because there is no language to struggle with.',
+        text: "The newest readers are machines. On Hongdae's tarot street, AI kiosks draw your cards and print the reading on a slip for about ₩3,000 to ₩5,000. Their owners say foreign visitors like them because there is no language to struggle with.",
       },
       {
         type: 'p',
-        text: 'A café in Jongno goes further. An AI shaman reads your saju for ₩7,000 and prints you a lucky charm card. Then a [robot](https://www.google.com/search?tbm=isch&q=AI%20%EA%B4%80%EC%83%81%20%EB%A1%9C%EB%B4%87) looks you in the eye, reads your face, which Koreans call **관상 (gwansang)**, and draws your portrait while it talks, for ₩8,000. There is a queue at weekends.',
+        text: 'A café in Jongno goes further. An AI shaman reads your saju for ₩7,000 and prints you a lucky charm card. Then a [robot](https://www.google.com/search?tbm=isch&q=AI%20%EA%B4%80%EC%83%81%20%EB%A1%9C%EB%B4%87) looks you in the eye, reads your face, which Koreans call **gwansang** (관상), and draws your portrait while it talks, for ₩8,000. There is a queue at weekends.',
       },
       {
         type: 'p',
         text: "I wouldn't plan my life on it. But a reading with a friend, a printed charm and a robot portrait make a fun, very Korean hour. I think it's a better souvenir than another keyring.",
       },
+      {
+        type: 'p',
+        text: 'Korea counts birthdays in its own way in other places too. [Korean age explained](https://koreatravelpath.com/blog/2026-11-28-1730/) is about the rice cake soup that makes you a year older, and [the first sunrise post](https://koreatravelpath.com/blog/2026-11-25-2027/) says where to watch the new year begin.',
+      },
     ],
   },
   {
     id: '2026-11-15-1720',
-    title: 'Roasted sweet potatoes: the snack Korea cannot stop buying this month',
+    title: 'Roasted sweet potatoes: the snack Korea cannot stop buying this winter',
     description:
-      'Roasted sweet potato (gun-goguma) is the snack of the Korean winter, and sales are jumping. What it tastes like, what Koreans eat it with, and where to find one.',
+      'Roasted sweet potato (gun-goguma) is the snack of the Korean winter. What it tastes like, the two kinds, what to eat it with, where to buy one and what to say.',
     teaser: 'Chewy skin, a creamy middle and a bowl of cold radish water.',
     icon: 'roasted_sweet_potato',
     date: '2026-11-15',
     updated: '2026-12-03',
-    keywords: ['GunGoguma', 'RoastedSweetPotato', 'KoreanStreetFood', 'KoreanWinter', 'KoreanFood', 'KoreaInNovember', 'KoreaTravel'],
+    keywords: ['GunGoguma', 'RoastedSweetPotato', 'KoreanStreetFood', 'KoreanWinter', 'KoreanFood', 'WinterInKorea', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: 'Walk past a Korean convenience store this month and you may smell it before you see it: a hot, sugary, slightly burnt smell. That is **군고구마 (gun-goguma)**, a roasted sweet potato, and it is the snack of the cold season.',
+        text: 'Walk past a Korean convenience store in winter and you may smell it before you see it: a hot, sugary, slightly burnt smell. That is **gun-goguma** (군고구마), a roasted sweet potato, and it is the snack of the cold season.',
       },
       {
         type: 'p',
-        text: 'Seven-Eleven says its roasted sweet potato sales were up 248% in the two weeks to 3 November, compared with the month before. Its delivery sales were nine times last year\'s.',
+        text: "You can buy one at a street cart or at the counter of most convenience stores, usually for ₩2,000 to ₩3,000. It's cheap, warm and filling.",
+      },
+      {
+        type: 'p',
+        text: 'This autumn Korea went for it early. Seven-Eleven says its roasted sweet potato sales were up 248% in the two weeks to 3 November, compared with the month before. Its delivery sales were nine times last year\'s.',
       },
       {
         type: 'img',
@@ -1680,12 +2293,26 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'You will hear about two kinds. **밤고구마 (bam-goguma)**, the chestnut sweet potato, is drier and firmer. **호박고구마 (hobak-goguma)**, the pumpkin sweet potato, is yellow, moist and softer.',
+        text: 'You will hear about two kinds. **Bam-goguma** (밤고구마), the chestnut sweet potato, is drier and firmer. **Hobak-goguma** (호박고구마), the pumpkin sweet potato, is yellow, moist and softer.',
       },
-      { type: 'ad', slot: 'inArticle' },
       {
         type: 'p',
-        text: "The classic partner is cold [동치미](https://www.google.com/search?tbm=isch&q=%EB%8F%99%EC%B9%98%EB%AF%B8) (dongchimi), radish-water kimchi. A hot sweet bite, then a sip of cold, sharp broth. I think it's the best snack pairing in Korea.",
+        text: "You peel the skin back with your fingers as you go, like a banana. Many people eat the skin too. It's the chewy, caramel part near the skin that I like most.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'ice_cube', text: 'What to eat it with' },
+      {
+        type: 'p',
+        text: "The classic partner is cold [dongchimi](https://www.google.com/search?tbm=isch&q=%EB%8F%99%EC%B9%98%EB%AF%B8) (동치미), radish-water kimchi. A hot sweet bite, then a sip of cold, sharp broth. I think it's the best snack pairing in Korea.",
+      },
+      {
+        type: 'p',
+        text: "At home, many Koreans put a piece of ordinary cabbage kimchi on top of each bite. Sweet and sour together sounds strange, but it works. A glass of cold milk is the other favourite, and kids love that one.",
+      },
+      {
+        type: 'p',
+        text: "In a [jjimjilbang](https://koreatravelpath.com/blog/2026-11-20-0617/), the Korean sauna, the snack bar sells baked eggs and often baked sweet potatoes too. I go often in winter, and after the hot room I like a cold cup of sweet rice drink, **sikhye** (식혜). A warm sweet potato goes well with it.",
       },
       { type: 'space' },
       { type: 'h', icon: 'convenience_store', text: 'Where to find one' },
@@ -1695,15 +2322,19 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Everyone likes roasted sweet potatoes. When I was younger, I saw sellers like this on so many streets.",
+        text: "Two of the chains sell them all year, and the others start in autumn. Seven-Eleven's one is ₩2,200 this season, and from December it switches to a softer, sweeter kind that has been stored for about three months. Look for the warm box near the counter.",
       },
       {
         type: 'p',
-        text: 'Look for the smoke first. A cart sold them for ₩2,000–3,000 in central Seoul in 2021, and sweet potatoes have got dearer since.',
+        text: "Everyone likes roasted sweet potatoes. When I was younger, I saw sellers like this on so many streets. My friends and I used to share one paper bag on the way home.",
       },
       {
         type: 'p',
-        text: "It's cheap, warm and filling. Buy one on a cold evening and eat it outside.",
+        text: "For a street cart, look for the smoke first. Many carts sell roasted chestnuts, [gunbam](https://www.google.com/search?tbm=isch&q=%EA%B5%B0%EB%B0%A4) (군밤), from the same fire. A cart sold sweet potatoes for ₩2,000 to ₩3,000 in central Seoul in 2021, and sweet potatoes have got dearer since.",
+      },
+      {
+        type: 'p',
+        text: "To order, say **gun-goguma hana juseyo** (군고구마 하나 주세요), one roasted sweet potato please. Buy one on a cold evening and eat it outside.",
       },
     ],
   },
@@ -1711,16 +2342,16 @@ export const posts: Post[] = [
     id: '2026-11-14-1814',
     title: 'Kimjang: the weekend Korea makes a whole winter of kimchi',
     description:
-      "It's kimjang season. Across Korea, families salt cabbages and make a winter's worth of kimchi together. What it is, what you'll see, and where to try it.",
+      'What kimjang is, when the kimchi-making season runs from Seoul to Jeju, what you eat that day, and where you can make kimchi yourself in Seoul.',
     teaser: 'Pink rubber gloves, a mountain of cabbage, the whole family on the floor.',
     icon: 'leafy_green',
     date: '2026-11-14',
     updated: '2026-12-03',
-    keywords: ['Kimjang', 'Kimchi', 'KoreanFood', 'KoreaInNovember', 'MuseumKimchikan', 'Insadong', 'KoreanCulture'],
+    keywords: ['Kimjang', 'Kimchi', 'KimchiMaking', 'KoreanFood', 'KoreaInNovember', 'KoreaInDecember', 'MuseumKimchikan', 'Insadong', 'KoreanCulture'],
     body: [
       {
         type: 'p',
-        text: "If you're in Korea in late November and a market is stacked high with cabbages, it isn't a sale. It's **김장 (gimjang)**, kimjang, the weekend a family makes its whole winter of kimchi in one go.",
+        text: "Kimjang is the day a Korean family makes its whole winter of kimchi in one go. If you're in Korea in late November or early December and a market is stacked high with cabbages, it isn't a sale. It's **gimjang** (김장), usually spelled kimjang.",
       },
       {
         type: 'img',
@@ -1734,15 +2365,19 @@ export const posts: Post[] = [
       { type: 'h', icon: 'gloves', text: 'What actually happens' },
       {
         type: 'p',
-        text: 'The cabbages are cut in half and salted overnight. Next day everyone sits on the floor around a plastic sheet in **pink rubber gloves** and rubs the red paste between every leaf: chilli powder, garlic, radish and [새우젓](https://www.google.com/search?tbm=isch&q=%EC%83%88%EC%9A%B0%EC%A0%93) (saeujeot), tiny salted shrimp.',
+        text: 'The cabbages are cut in half and salted overnight. Next day everyone sits on the floor around a plastic sheet in **pink rubber gloves** and rubs the red paste between every leaf: chilli powder, garlic, radish and [saeujeot](https://www.google.com/search?tbm=isch&q=%EC%83%88%EC%9A%B0%EC%A0%93) (새우젓), tiny salted shrimp.',
       },
       {
         type: 'p',
-        text: "The finished kimchi goes into jars or, in a lot of homes, a [김치냉장고](https://www.google.com/search?tbm=isch&q=%EA%B9%80%EC%B9%98%EB%83%89%EC%9E%A5%EA%B3%A0) (gimchi naengjanggo), a second fridge just for kimchi. UNESCO lists kimjang as intangible heritage. Everyone in the family turns up to help.",
+        text: 'The finished kimchi goes into jars or, in a lot of homes, a [gimchi naengjanggo](https://www.google.com/search?tbm=isch&q=%EA%B9%80%EC%B9%98%EB%83%89%EC%9E%A5%EA%B3%A0) (김치냉장고), a second fridge just for kimchi. UNESCO lists kimjang as intangible heritage. Everyone in the family turns up to help, and some of the kimchi goes to neighbours.',
       },
       {
         type: 'p',
-        text: "I make kimchi at home myself, and it tastes a bit different every time. For me the speed of fermenting matters most. I like it a little over-fermented, and not too salty.",
+        text: 'The reward comes at lunch. Someone boils a big piece of pork, and you wrap slices of it in the fresh, still-crunchy kimchi. That is [bossam](https://www.google.com/search?tbm=isch&q=%EA%B9%80%EC%9E%A5%20%EB%B3%B4%EC%8C%88) (보쌈), the meal everyone waits for on kimjang day.',
+      },
+      {
+        type: 'p',
+        text: "I make kimchi at home myself, and it tastes a bit different every time. For me the speed of fermenting matters most. Too warm and it turns sour in a few days. I like it a little over-fermented, and not too salty.",
       },
       { type: 'ad', slot: 'inArticle' },
       {
@@ -1753,62 +2388,97 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:%EA%B9%80%EC%B9%98_%EA%B9%80%EC%9E%A5_Making_kimchi_IMG_2919.jpg',
         credit: { author: 'Anattadairy', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/' },
       },
+      { type: 'space' },
+      { type: 'h', icon: 'calendar', text: 'When kimjang season is' },
       {
         type: 'p',
-        text: "This year the cabbages are cheaper than last year, but salted shrimp went up by more than 30%, so the shrimp is this season's big complaint.",
+        text: 'Kimjang follows the cold, so it moves south as winter comes. The old rule is to start when the daily low drops below zero and the day stays under about 4 °C on average.',
+      },
+      {
+        type: 'p',
+        text: 'In Seoul that is usually around the end of November. Inland in the southwest it is early to mid December, and on the south coast and Jeju it can run until late December. So if you come in early December, families in the south are still at it.',
+      },
+      {
+        type: 'p',
+        text: "This season the cabbages were cheaper than last year, but salted shrimp went up by more than 30%, so the shrimp was the big complaint. In Seoul the next season will most likely fall around the end of November again.",
       },
       { type: 'space' },
       { type: 'h', icon: 'house_with_garden', text: 'Can you join in?' },
       {
         type: 'p',
-        text: "Families don't usually invite strangers, but you can make your own whole-cabbage kimchi at **Museum Kimchikan** in Insadong, the kimchi museum. Booking sites sell the class with museum entry for about ₩29,000, and you take your kimchi home. The museum is open 10:00–18:00, {red:closed on Mondays}.",
+        text: "Families don't usually invite strangers, but you can make your own whole-cabbage kimchi at **Museum Kimchikan** in Insadong, the kimchi museum. Booking sites sell the class with museum entry for about ₩29,000, and you take your kimchi home.",
       },
       {
         type: 'p',
-        text: "Or just walk through a market this week. You'll see the cabbage stacks and the tubs of red paste everywhere.",
+        text: 'The museum is open 10:00 to 18:00, {red:closed on Mondays, 1 January, the Seollal and Chuseok holidays and Christmas Day}. On **Kimchi Day**, 22 November, entry is free.',
       },
       {
         type: 'p',
-        text: "If a Korean friend says they're doing kimjang this weekend, say yes. You'll go home with a box of kimchi.",
+        text: "Or just walk through a market in kimjang weeks. You'll see the cabbage stacks and the tubs of red paste everywhere. If a Korean friend says they're doing kimjang this weekend, say yes. You'll go home with a box of kimchi.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'speech_balloon', text: 'Kimchi words you will hear' },
+      {
+        type: 'table',
+        head: ['Korean', 'Meaning'],
+        rows: [
+          ['baechu kimchi (배추김치)', 'the classic cabbage kimchi'],
+          ['kkakdugi (깍두기)', 'cubed radish kimchi'],
+          ['geotjeori (겉절이)', 'fresh kimchi, eaten the same day'],
+          ['sin kimchi (신김치)', 'sour, well-fermented kimchi'],
+          ['mugeunji (묵은지)', 'kimchi aged for many months'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'My kind is somewhere near **sin kimchi** (신김치). Sour kimchi is also the one people cook with, in **kimchi jjigae** (김치찌개), kimchi stew, and in fried rice.',
+      },
+      {
+        type: 'p',
+        text: 'For more winter food, see [Korean fish-cake skewers at a street cart](https://koreatravelpath.com/blog/2026-12-03-1740/) and [roasted sweet potatoes](https://koreatravelpath.com/blog/2026-11-15-1720/).',
       },
     ],
   },
   {
     id: '2026-11-14-0011',
-    title: 'The AI-sung song at No. 1 in Korea: "Did you become the adult you dreamed of?"',
+    title: 'Melon chart No. 1: the AI-sung Korean ballad that beat the K-pop idols',
     description:
-      "A song with an AI voice just went to No. 1 on Melon, Korea's biggest music chart. What it's about, who made it, and why people in their 30s and 40s love it.",
+      '"Did you become the adult you dreamed of?" by MEOMURU, the AI-sung ballad at No. 1 on Melon: how Korean charts work, how to listen abroad, and the covers.',
     teaser: 'The voice was made by AI, the words by a person.',
     icon: 'musical_note',
     date: '2026-11-14',
     updated: '2026-12-03',
-    keywords: ['AIMusic', 'KoreanMusic', 'MelonChart', 'Meomuru', 'Suno', 'KoreanBallad', 'LifeInKorea'],
+    keywords: ['KPop', 'KoreanMusic', 'MelonChart', 'KoreanCharts', 'KoreanBallad', 'AIMusic', 'Meomuru', 'KoreanCulture'],
     body: [
       {
         type: 'p',
-        text: "On Friday afternoon, 13 November, a song whose singer doesn't exist went to No. 1 on **Melon**, Korea's biggest music chart. It's called **꿈꾸던 어른이 되었나요? (kkumkkudeon eoreuni doeeonnayo)**, \"Did you become the adult you dreamed of?\", and it's the first song made with AI to top that chart.",
+        text: "On Friday afternoon, 13 November, a song whose singer doesn't exist went to No. 1 on **Melon**, Korea's biggest music chart. It's called **kkumkkudeon eoreuni doeeonnayo?** (꿈꾸던 어른이 되었나요?), \"Did you become the adult you dreamed of?\", and it's the first song made with AI to top that chart.",
+      },
+      {
+        type: 'p',
+        text: 'It stayed there. When I checked the chart on 3 December, it was still No. 1, above ILLIT and RESCENE.',
       },
       {
         type: 'video',
         id: 'xC8qdrj3Pjk',
-        title: 'Meomuru, "Did you become the adult you dreamed of?", lyric video',
-        caption: 'The whole song, with the Korean lyrics on screen. Video: 태초의 고막 (taechoui gomak) on YouTube.',
+        title: 'MEOMURU, "Did you become the adult you dreamed of?", lyric video',
+        caption: 'The whole song, with the Korean lyrics on screen. Video: taechoui gomak (태초의 고막) on YouTube.',
       },
       { type: 'space' },
       { type: 'h', icon: 'microphone', text: 'So who is singing?' },
       {
         type: 'p',
-        text: 'Nobody, in the usual sense. The artist goes by **머무르 (meomureu)**, "to stay a while", and wrote the lyrics and steered the production. The voice was made with **Suno**, an AI music app, and AI helped with the melody too.',
+        text: 'Nobody, in the usual sense. The artist goes by **MEOMURU** (머무르), "to stay a while". Behind the name is a small songwriting and production team who wrote the lyrics and steered the production. The voice was made with **Suno**, an AI music app, and AI helped with the melody too.',
       },
       {
         type: 'p',
-        text: "It came out in June with no big launch and climbed slowly by word of mouth, until this week it passed the new K-pop idol songs.",
+        text: 'It came out on 23 June with no big launch. People used it as background music in their social media clips, it reached No. 1 on YouTube\'s daily music video chart in Korea on 2 September, and it kept climbing on Melon until it passed the new K-pop idol songs.',
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'h', icon: 'sparkles', text: 'Why it hits at 35' },
       {
         type: 'p',
-        text: "It's a rock ballad about the grown-up you pictured as a kid and the one you actually turned into: busy, worried, a little worn out. Two thirds of its listeners on Melon are in their 30s and 40s.",
+        text: "It's a rock ballad about the grown-up you pictured as a kid and the one you actually turned into: busy, worried, a little worn out. Two thirds of its listeners on Melon are in their 30s and 40s, with people in their 30s the biggest group.",
       },
       {
         type: 'p',
@@ -1818,9 +2488,37 @@ export const posts: Post[] = [
         type: 'p',
         text: "Could you tell the voice is AI? I don't think I could. Korean music apps don't mark AI songs, so many listeners only found out from the news. Some kept playing it anyway. Others say a machine has no business singing about growing up.",
       },
+      { type: 'space' },
+      { type: 'h', icon: 'star', text: 'How Korean music charts work' },
+      {
+        type: 'p',
+        text: "Korea has its own music apps. Melon is the biggest, and the others you'll hear about are **Genie**, **FLO**, **Bugs** and **VIBE**. Each app has its own chart, and Melon's is the one Korean music news quotes most.",
+      },
+      {
+        type: 'p',
+        text: "Melon's **Top 100** changes every hour. It mixes plays from the last 24 hours with plays from the last hour, half and half, and one listener playing a song again and again counts only once an hour. So a big fandom streaming all night can't hold No. 1 alone. A song needs lots of ordinary listeners.",
+      },
+      {
+        type: 'p',
+        text: "The official national chart is the weekly **Circle Chart**, which adds up the Korean apps together with Spotify and Apple Music. On 14 November, on a chart that combines several apps, the AI song was No. 2.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'globe_showing_europe_africa', text: 'Listening from abroad, and the covers' },
+      {
+        type: 'p',
+        text: "Melon itself is hard to use outside Korea, because signing up usually needs a Korean phone number. You don't need it for this song. The [official video](https://youtu.be/GxChUrrY4bc) is on MEOMURU's own YouTube channel, and on Apple Music the song is listed in English as **The Adult I Dreamed Of**. Search that title or the name MEOMURU in your music app.",
+      },
       {
         type: 'p',
         text: 'Real singers are joining in. The singer **Kwon In-ha** posted [a cover](https://youtu.be/WR0WOzeAA2E) on YouTube, so you can play the human version right after the AI one and pick your favourite.',
+      },
+      {
+        type: 'p',
+        text: 'The singer **Jang Han-byul** shared the chorus on Instagram and then a full cover on YouTube, and lots of people sing it in their own videos, in English too. If you liked the AI voice, try one of the human ones. I like hearing a person breathe between the lines.',
+      },
+      {
+        type: 'p',
+        text: "For a K-pop film you can follow through real Seoul streets, see [KPop Demon Hunters in Seoul](https://koreatravelpath.com/blog/2026-11-05-0437/).",
       },
     ],
   },
@@ -1828,16 +2526,26 @@ export const posts: Post[] = [
     id: '2026-11-13-1755',
     title: 'Seoul Christmas markets 2026: the one with a four-hour queue, and three without',
     description:
-      "This December Seoul has a Victorian street in Jamsil, a 1980s New York inside a mall and a market in front of a palace. Which ones are worth your evening.",
+      "Seoul Christmas markets 2026: dates, hours, booking and stations for Lotte Town in Jamsil, The Hyundai Seoul's New York village and Gwanghwamun Market.",
     teaser: 'One of them is a 1980s New York. Inside a mall.',
     icon: 'christmas_tree',
     date: '2026-11-13',
     updated: '2026-12-03',
-    keywords: ['SeoulChristmas', 'ChristmasMarket', 'Gwanghwamun', 'LotteWorldTower', 'TheHyundaiSeoul', 'SeoulInDecember', 'KoreaTravel'],
+    keywords: ['SeoulChristmasMarket', 'ChristmasMarket', 'LotteTownChristmasMarket', 'TheHyundaiSeoul', 'Gwanghwamun', 'SeoulChristmas', 'SeoulInDecember', 'KoreaTravel'],
     body: [
       {
         type: 'p',
         text: "This December, Seoul has a Victorian English street, a 1980s New York inside a department store and a whole Christmas market in front of a palace. One of them makes people queue for four hours. I'd rather spend those four hours on the other three.",
+      },
+      {
+        type: 'table',
+        head: ['Market', 'Dates this season'],
+        rows: [
+          ['Lotte Town, Jamsil', '19 Nov to 3 Jan'],
+          ['The Hyundai Seoul, Yeouido', '10 Nov to 31 Dec'],
+          ['Gwanghwamun Market', '11 Dec to 10 Jan'],
+          ['Shinsegae light film, Myeong-dong', '6 Nov to 31 Jan'],
+        ],
       },
       {
         type: 'img',
@@ -1847,15 +2555,23 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:Nightview_of_the_Gwanghwamun_Square_2024.jpg',
         credit: { author: 'Seoul Tourism Organization', license: 'KOGL Type 1', licenseUrl: 'https://www.kogl.or.kr/info/licenseType1.do' },
       },
+      {
+        type: 'p',
+        text: "Christmas here was always about walking for me. I used to go around with my ex-girlfriend just to feel the atmosphere, from one set of lights to the next. Now there is hot food at the end of the walk.",
+      },
       { type: 'space' },
       { type: 'h', icon: 'hourglass_not_done', text: 'The four-hour one' },
       {
         type: 'p',
-        text: "**The Hyundai Seoul** in Yeouido built [New York in the 1980s](https://www.google.com/search?tbm=isch&q=%EB%8D%94%ED%98%84%EB%8C%80%20%EC%84%9C%EC%9A%B8%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%202026%20%EB%89%B4%EC%9A%95) on its fifth floor: thirteen red-brick buildings, yellow taxis, a news stand, and a chimney that really puffs steam. It's the Christmas all over Instagram right now.",
+        text: "**The Hyundai Seoul** in Yeouido built [New York in the 1980s](https://www.google.com/search?tbm=isch&q=%EB%8D%94%ED%98%84%EB%8C%80%20%EC%84%9C%EC%9A%B8%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%202026%20%EB%89%B4%EC%9A%95) on its fifth floor: thirteen red-brick buildings up to 10 m tall, yellow taxis, a hot dog cart, a news stand, and steam rising from the street. It's the Christmas all over Instagram right now.",
       },
       {
         type: 'p',
-        text: "The problem is the queue. The online booking crashed on day one, and last year people without a booking waited three to four hours. Here is the inside, no queue needed:",
+        text: "Entry is free, but the queue is the problem. The online booking crashed on day one, and last year people without a booking waited three to four hours. You book in the store's **The Hyundai Hi** app. The slots up to 9 December are gone, and the next round is announced on the store's Instagram. You can also join the waiting list on the spot in the same app. It runs until **31 December**, a short walk from **Yeouido Station** (lines 5 and 9).",
+      },
+      {
+        type: 'p',
+        text: "Here is the inside, no queue needed:",
       },
       {
         type: 'video',
@@ -1863,19 +2579,24 @@ export const posts: Post[] = [
         title: 'A 4K walk through The Hyundai Seoul Christmas Village 2026',
         caption: 'A walk through the 1980s New York street on the fifth floor, in 4K (video: The City TV on YouTube).',
       },
+      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'sparkles', text: "The three I'd pick" },
       {
         type: 'p',
-        text: "🇬🇧 **Lotte Town Christmas Market**, Jamsil. A Victorian English street on the lawn under Korea's tallest tower: red brick, a clock tower, a carousel, carols, and a light show around the mall after dark. **19 November to 3 January**. You book online, and the weekend Fast Passes go first, so pick a weekday.",
+        text: "🇬🇧 [Lotte Town Christmas Market](https://www.google.com/search?tbm=isch&q=%EB%A1%AF%EB%8D%B0%ED%83%80%EC%9A%B4%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EB%A7%88%EC%BC%93%20%EC%9E%A0%EC%8B%A4), Jamsil. A Victorian English street on the lawn under Korea's tallest tower: red brick, a clock tower, a red phone box, a carousel, carols, and a light show on the hour from 6 to 9 pm. **19 November to 3 January**, roughly 11:30 to 22:00. General entry is free, but you book a time online, and this year foreign visitors can book on **Klook**. The weekend Fast Passes go first, so pick a weekday. Take the subway to **Jamsil** (lines 2 and 8).",
       },
       {
         type: 'p',
-        text: "🏯 **Gwanghwamun Market**. Stalls and a giant tree on the square, with the palace gate glowing at the end of the avenue. No ticket, you only pay for what you eat. It's part of the city's winter festival (**4 December to 31 January**); listings put the market itself at **11 December to 10 January**, but the city hasn't confirmed the days yet.",
+        text: "🏯 **Gwanghwamun Market**. Stalls and a giant tree on the square, with the palace gate glowing at the end. No ticket needed. It is part of the city's winter festival and runs **11 December to 10 January**, from the south end of the square to Sejongno Park. The city hasn't posted the hours yet. Last year it opened at 17:30. Get off at **Gwanghwamun** (line 5). The lantern festival on the stream starts the same day, so you can do both.",
       },
       {
         type: 'p',
-        text: "🎬 **Shinsegae, Myeong-dong**. The whole front of the department store becomes a Christmas film every evening from 17:00 to midnight, until the end of January. I wrote about it [here](https://koreatravelpath.com/blog/2026-11-07-0709/).",
+        text: "If you're in Seoul before the 11th, there is a small winter market open now in the garden behind the **Sejong Center**, right by the square. It runs to 3 January, 11:00 to 21:00 every day, with a 5 m Santa, wool hats, [odeng](https://koreatravelpath.com/blog/2026-12-03-1740/) and hot wine.",
+      },
+      {
+        type: 'p',
+        text: "🎬 **Shinsegae, Myeong-dong**. The whole front of the department store becomes a Christmas film every evening from 17:00 to midnight, until the end of January. I saw last year's on my walk from Seoul Station to Myeong-dong. The 3D effect is really good, and it's a nice stop on the way. I wrote about it [here](https://koreatravelpath.com/blog/2026-11-07-0709/). The nearest stop is **Hoehyeon** (line 4).",
       },
       {
         type: 'route',
@@ -1883,30 +2604,44 @@ export const posts: Post[] = [
         pathId: 'seoul-station-myeongdong',
         text: 'Our walk from Seoul Station to the Myeong-dong lights',
       },
+      { type: 'space' },
+      { type: 'h', icon: 'round_pushpin', text: 'My plan for a December night' },
       {
         type: 'p',
-        text: "My plan for a December night: Lotte in the afternoon, Gwanghwamun at dusk, Myeong-dong at the end. Only one booking, and no four-hour queue. Wear more than you think, because Seoul goes below zero after dark.",
+        text: "Lotte in the afternoon, Gwanghwamun at dusk, Myeong-dong at the end. Only one booking, and no four-hour queue. Jamsil and Gwanghwamun are on opposite sides of the city, so leave time for the subway ride between them.",
+      },
+      {
+        type: 'p',
+        text: "Lotte has more than twenty food booths, and the Sejong Center market sells fish bread, hotteok and odeng. If you can't see a price, point and ask **igeo eolmayeyo** (이거 얼마예요), how much is this?",
+      },
+      {
+        type: 'p',
+        text: "On 24 and 25 December every market is at its busiest. A weekday evening in early or mid December is calmer, and Gwanghwamun and Lotte both carry on into January. One more market opens only for Christmas: a Han River one in **Ttukseom Hangang Park**, 24 to 27 December.",
+      },
+      {
+        type: 'p',
+        text: "Wear more than you think, because Seoul goes below zero after dark. My [December clothes post](https://koreatravelpath.com/blog/2026-11-11-1728/) has what to pack. For where to walk afterwards, see the [Christmas lights post](https://koreatravelpath.com/blog/2026-11-26-1750/).",
       },
     ],
   },
   {
     id: '2026-11-12-1825',
-    title: 'Is a hanok stay worth the price?',
+    title: 'Is a hanok stay worth the price? What a night costs in Seoul and Jeonju',
     description:
-      'A night in a hanok often costs more than a hotel, and your bed is a quilt on the floor. What you get for the money, what a night costs in Jeonju and Seoul, and what to check before you book.',
+      'Is a hanok stay worth it? What a night costs in Jeonju and Bukchon, sleeping on a heated floor, the Bukchon curfew, how to get there and what to check first.',
     teaser: 'You pay hotel money to sleep on the floor.',
     icon: 'house_with_garden',
     date: '2026-11-12',
     updated: '2026-12-03',
-    keywords: ['HanokStay', 'Bukchon', 'Jeonju', 'Ondol', 'KoreaTravel', 'SeoulTravel'],
+    keywords: ['HanokStay', 'HanokStaySeoul', 'Bukchon', 'Jeonju', 'JeonjuHanokVillage', 'Ondol', 'KoreaTravel', 'SeoulTravel'],
     body: [
       {
         type: 'p',
-        text: "A night in a **한옥 (hanok)**, a traditional Korean house, often costs more than a good hotel. You sleep on quilts on the floor, and the doors are made of paper. I'd still like to try it once.",
+        text: "A night in a **hanok** (한옥), a traditional Korean house, often costs more than a good hotel. You sleep on quilts on the floor, and the doors are made of paper. Is it worth it? For one night, I think yes. You pay for a warm floor and a quiet evening in an old neighbourhood, and you can't get either in a hotel.",
       },
       {
         type: 'p',
-        text: "I was born and grew up in Seoul, and I've never actually stayed in one. They're pricey.",
+        text: "I was born and grew up in Seoul, and I've never actually stayed in one. They're pricey. I'd still like to try it once.",
       },
       {
         type: 'img',
@@ -1920,11 +2655,15 @@ export const posts: Post[] = [
       { type: 'h', icon: 'sleeping_face', text: 'The warm floor' },
       {
         type: 'p',
-        text: "You lay the bedding out yourself: a **요 (yo)**, a padded mat, and an **이불 (ibul)**, a thick quilt. Under it is the **온돌 (ondol)**, the heated floor, so on a cold night you lie down on warmth. For many guests this is the best part.",
+        text: "You lay the bedding out yourself: a **yo** (요), a padded mat, and an **ibul** (이불), a thick quilt. Under it is the **ondol** (온돌), the heated floor, so on a cold night you lie down on warmth. For many guests this is the best part, and it's why I'd book one in winter.",
       },
       {
         type: 'p',
-        text: 'The doors are wooden frames covered in **한지 (hanji)**, mulberry paper. Morning light comes through it soft and early, so you wake up with the sun, like it or not.',
+        text: 'The doors are wooden frames covered in **hanji** (한지), mulberry paper. Morning light comes through it soft and early, so you wake up with the sun, like it or not.',
+      },
+      {
+        type: 'p',
+        text: "Take your shoes off before you step up onto the wooden floor. The room is your living room by day and your bedroom at night, so in the morning you fold the bedding and stack it in the corner again.",
       },
       {
         type: 'img',
@@ -1934,9 +2673,19 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_20150119_04_(16136482787).jpg',
         credit: { author: 'Korea.net / Korean Culture and Information Service (Jeon Han)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/' },
       },
+      { type: 'space' },
+      { type: 'h', icon: 'crescent_moon', text: 'Bukchon after five' },
       {
         type: 'p',
-        text: "Then comes the evening. In Bukchon the busiest lane closes to visitors at 17:00, and in Jeonju the day-trippers catch their buses home. The old lanes get quiet, and **you get to stay**.",
+        text: "Then comes the evening. When I walk around Bukchon in the afternoon, I'm tired within an hour. There are far too many people. I always wonder how quiet it gets once they've gone.",
+      },
+      {
+        type: 'p',
+        text: "The busiest lane, **Bukchon-ro 11-gil**, is a \"red zone\". Tourists may only walk there from 10:00 to 17:00, and {red:outside those hours a tourist visit can cost a ₩100,000 fine}. Guests staying in a house inside the zone are allowed in. Even as a guest, though, don't wander around taking photos after five. The fine is for sightseeing, and people live here.",
+      },
+      {
+        type: 'p',
+        text: "In **Jeonju** the day-trippers catch their buses home, and the lit lanes around Pungnammun get quiet too. Either way, the old lanes empty out and **you get to stay**.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'h', icon: 'money_bag', text: 'The price, honestly' },
@@ -1955,12 +2704,26 @@ export const posts: Post[] = [
         ],
       },
       {
+        type: 'p',
+        text: "To pick a good one, look for the **Korea Quality** (한국관광 품질인증) mark on the listing. The Korea Tourism Organization gives it to places that pass a check on the rooms, safety and cleanliness, and it is valid for three years.",
+      },
+      {
         type: 'img',
         src: 'hanok-stay-roofs.jpg',
         alt: 'Curved tiled hanok roofs in Bukchon with a snowy granite mountain behind',
         caption: 'Bukchon\'s roofs in January, with Bukhansan behind.',
         href: 'https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_20150119_06_(16321479692).jpg',
         credit: { author: 'Korea.net / Korean Culture and Information Service (Jeon Han)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/' },
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'train', text: 'Getting there' },
+      {
+        type: 'p',
+        text: "**Bukchon** is a short walk from **Anguk Station** (line 3), exit 2. With a big suitcase the hills are hard work, so a taxi to the door is worth it.",
+      },
+      {
+        type: 'p',
+        text: "For **Jeonju**, take the KTX from **Yongsan Station** to **Jeonju Station**: about 1 hour 40 minutes on the fastest trains, ₩34,400 one way. From the station a taxi or city bus takes you to the hanok village. Which train to pick is in my [Korean trains post](https://koreatravelpath.com/blog/2026-11-07-1245/).",
       },
       {
         type: 'route',
@@ -1976,7 +2739,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "I think it's worth it for one night. You pay for a warm floor and a quiet evening in an old neighbourhood. If the price is too much, pick Jeonju and a weekday.",
+        text: "Still not sure which Seoul village suits you? I compared them in [this post](https://koreatravelpath.com/blog/which-hanok-village-are-you/). If the price is too much, pick Jeonju and a weekday.",
       },
     ],
   },
@@ -1984,16 +2747,16 @@ export const posts: Post[] = [
     id: '2026-11-11-1728',
     title: 'What to wear in Seoul in December',
     description:
-      'Seoul in December is around 3 °C by day and below zero at night. What Koreans actually wear, the short or long puffer question, and the hot packs in every convenience store.',
+      'Seoul in December is about 4 °C by day and below zero at night, and windy. Down padding, layers, shoes for ice and convenience store hot packs.',
     teaser: 'Short puffer or long? Both, honestly.',
     icon: 'coat',
     date: '2026-11-11',
     updated: '2026-12-03',
-    keywords: ['SeoulWinter', 'WhatToWear', 'KoreaInDecember', 'KoreanFashion', 'Padding', 'SeoulTravel', 'KoreaTravel'],
+    keywords: ['SeoulWinter', 'WhatToWear', 'SeoulInDecember', 'KoreaInDecember', 'KoreanFashion', 'Padding', 'HotPack', 'SeoulTravel', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "Pack for real cold. Seoul in December is around **3 °C in the afternoon and below zero at night**, and the wind between the buildings makes it feel colder. It is a dry cold, so wear layers rather than one giant jacket.",
+        text: "Pack for real cold. On an average December day Seoul is about **4 °C in the afternoon and −3 °C at night**, and the wind between the buildings makes it feel colder. It is a dry cold, so wear layers rather than one giant jacket.",
       },
       {
         type: 'photo',
@@ -2002,10 +2765,28 @@ export const posts: Post[] = [
         caption: 'Our photo: Hongdae on a winter night. Count the padded coats.',
       },
       { type: 'space' },
+      { type: 'h', icon: 'snowflake', text: 'How cold it really gets' },
+      {
+        type: 'p',
+        text: "Korean weather apps show the **chegam ondo (체감온도)**, the \"feels like\" temperature. Dress for that number. Wind can push it far below the real one: early last December a windy morning in Seoul was forecast to feel like −12 °C, and in January it went below −20 °C.",
+      },
+      {
+        type: 'p',
+        text: "The cold comes in waves. When the morning low is expected to stay at −12 °C or below for two days, the weather office issues a **hanpa juuibo (한파주의보)**, a cold-wave advisory. Those are the days for your warmest coat.",
+      },
+      {
+        type: 'p',
+        text: "December has about six days with some snow on average, but in Seoul it rarely stays long. For deep snow you go east, see [where to see snow in Korea](https://koreatravelpath.com/blog/2026-11-18-1652/).",
+      },
+      { type: 'space' },
       { type: 'h', icon: 'coat', text: 'The puffer question' },
       {
         type: 'p',
-        text: "Every Korean owns a **패딩 (paeding)**, a padded down jacket. A few winters back the whole country wore the knee-length [롱패딩](https://www.google.com/search?tbm=isch&q=%EB%A1%B1%ED%8C%A8%EB%94%A9) (rong-paeding), and the streets were full of them.",
+        text: "Every Korean owns a **paeding (패딩)**, a padded down jacket. A few winters back the whole country wore the knee-length [rong-paeding](https://www.google.com/search?tbm=isch&q=%EB%A1%B1%ED%8C%A8%EB%94%A9) (롱패딩), and the streets were full of them.",
+      },
+      {
+        type: 'p',
+        text: "Now the short one, the **syot-paeding (숏패딩)**, is the fashion pick, some cropped above the waist. But when a real cold snap arrives, the long ones come straight back out. So a warm short puffer is fine for the city, and a long one on the coldest days is normal too. Nobody will look twice.",
       },
       {
         type: 'p',
@@ -2013,23 +2794,45 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Now the short one, the **숏패딩 (syot-paeding)**, is the fashion pick, some cropped above the waist. But when a real cold snap arrives, the long ones come straight back out. So take a warm short puffer for the city, and don't worry about a long one on the coldest days. Nobody will look twice.",
+        text: "On the label, **deok daun (덕다운)** is duck down and **guseu daun (구스다운)** is goose down, usually with a number like 80/20: down to feathers. That number alone doesn't tell you how warm it is. How much down is inside matters too.",
+      },
+      {
+        type: 'p',
+        text: "You can also buy one here without spending much. This winter the convenience store chain CU sells its own light padded jacket for ₩39,900, about half the price of Uniqlo's light one. Korean high-street brands such as SPAO, Topten and Musinsa Standard usually have light down jackets under ₩100,000.",
       },
       { type: 'ad', slot: 'inArticle' },
-      { type: 'h', icon: 'snowflake', text: 'What else to pack' },
+      { type: 'space' },
+      { type: 'h', icon: 'metro', text: 'Layers for warm trains and shops' },
+      {
+        type: 'p',
+        text: "Inside, Seoul is warm. Koreans wear **naebok (내복)**, thermal underwear, and clothes that are **gimo (기모)**, fleece-lined on the inside. Fleece-lined leggings, [gimo legingseu](https://www.google.com/search?tbm=isch&q=%EA%B8%B0%EB%AA%A8%20%EB%A0%88%EA%B9%85%EC%8A%A4) (기모 레깅스), are a winter basic. Convenience stores sell thermals, tights and gloves now too.",
+      },
       {
         type: 'dishes',
         items: [
           { icon: 'coat', text: 'Thin warm layers under the puffer: a thermal top and leggings. Subways, shops and cafés are heated, so you will be taking layers off all day.' },
           { icon: 'scarf', text: 'A big scarf, and gloves that work on a phone screen. You will be checking the map with cold fingers.' },
-          { icon: 'hiking_boot', text: 'Shoes with grip. Seoul is hilly, and the old lanes of Bukchon and Naksan get icy.' },
-          { icon: 'fire', text: '[핫팩](https://www.google.com/search?tbm=isch&q=%ED%95%AB%ED%8C%A9) (hat-paek), hot packs: little heat pouches from any convenience store. When a cold snap hits, Korean stores sell several times more than usual. One in each pocket.' },
           { icon: 'lotion_bottle', text: 'Hand cream and lip balm. The heated rooms dry everything out.' },
         ],
       },
+      { type: 'space' },
+      { type: 'h', icon: 'fire', text: 'Ice, hot packs and warm floors' },
       {
         type: 'p',
-        text: 'One more thing: Korean homes and hanok stays heat through the floor, the **온돌 (ondol)**. Take your shoes off, sit down, and the floor does the rest.',
+        text: "Wear shoes with grip. Seoul is hilly, and the old lanes of Bukchon and Naksan get icy. The city's own winter advice is sneakers or hiking boots with a wide sole, hands out of your pockets, and no phone while you walk on ice. Look out for **beullaek aiseu (블랙아이스)**, black ice, a thin layer you can't see.",
+      },
+      {
+        type: 'p',
+        text: "Then get a [hat-paek](https://www.google.com/search?tbm=isch&q=%ED%95%AB%ED%8C%A9) (핫팩), a hot pack: a little heat pouch from any convenience store or Daiso. At Daiso a pack of two pocket ones costs ₩1,000. When a cold snap hits, Korean stores sell several times more than usual. One in each pocket.",
+      },
+      {
+        type: 'p',
+        text: "The stick-on kind, **buchineun hatpaek (붙이는 핫팩)**, goes on your clothes, never on bare skin. Hot packs can reach 70 °C, and the Korea Consumer Agency warns about burns from them.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      {
+        type: 'p',
+        text: 'One more thing: Korean homes and hanok stays heat through the floor, the **ondol (온돌)**. Take your shoes off, sit down, and the floor does the rest.',
       },
       {
         type: 'route',
@@ -2039,7 +2842,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "A short puffer, thin layers, shoes with grip and a hot pack in each pocket. Dress like that and you'll be fine on a December night in Seoul.",
+        text: "If snow falls while you're here, read [what the first snow means in Korea](https://koreatravelpath.com/blog/2026-11-17-1720/) and send someone a photo.",
       },
     ],
   },
@@ -2047,7 +2850,7 @@ export const posts: Post[] = [
     id: '2026-11-11-0011',
     title: 'Bungeoppang season: Korean fish bread, from ₩1,000 to Dubai pistachio',
     description:
-      "Korea's winter fish bread is back on the street. What bungeoppang is, red bean or custard, why it costs ₩1,000 now, and the Dubai pistachio version.",
+      "Korea's winter fish bread is back on the street. What bungeoppang is, red bean or custard, what it costs, how to find a cart and what to say when you order.",
     teaser: 'Red bean or custard? Choose carefully.',
     icon: 'fish',
     date: '2026-11-11',
@@ -2056,7 +2859,7 @@ export const posts: Post[] = [
     body: [
       {
         type: 'p',
-        text: "When the first cold week comes, little carts appear on street corners in Korea, and the fish are back: **붕어빵 (bungeoppang)**, fish bread.",
+        text: "When the first cold week comes, little carts appear on street corners in Korea, and the fish are back: **bungeoppang** (붕어빵), fish bread.",
       },
       {
         type: 'img',
@@ -2072,21 +2875,20 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "It's a fish-shaped waffle, thin and crisp outside, hot and soft inside. There's no fish in it. The classic filling is sweet red bean paste, and the other one is custard.",
+        text: "It's a fish-shaped waffle, thin and crisp outside, hot and soft inside. There's no fish in it. The classic filling is sweet red bean paste, and the other one is custard. This season one usually costs ₩1,000 in Seoul.",
       },
       {
         type: 'p',
-        text: "This matters more than you'd think. Koreans are either **팥붕 (pat-bung)**, team red bean, or **슈붕 (syu-bung)**, team custard, and they will ask you.",
+        text: "The filling matters more than you'd think. Koreans are either **pat-bung** (팥붕), team red bean, or **syu-bung** (슈붕), team custard, and they will ask you.",
       },
       {
         type: 'p',
-        text: "I'm on the custard side, but red bean is fine too.",
+        text: "I'm on the custard side, but red bean is fine too. When the custard is still hot, it's so soft, and I always eat the first one too fast.",
       },
       {
         type: 'photo',
         src: 'bungeoppang-stall.jpg',
         alt: 'A steaming street stall with fish bread on a rack and a handwritten sign: custard cream or red bean',
-        caption: 'Our photo: the big choice, handwritten in three languages.',
       },
       { type: 'space' },
       { type: 'h', icon: 'money_bag', text: 'One fish, ₩1,000' },
@@ -2096,9 +2898,37 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "The carts are getting rarer, so people are happy to live near one. Koreans call it a **붕세권 (bung-segwon)**, a fish-bread neighbourhood. To find a cart, locals use the app **가슴속 3천원 (gaseumsok samcheonwon)**, '3,000 won in your heart', the cash you keep in your coat for exactly this.",
+        text: "The carts are getting rarer, so people are happy to live near one. Koreans call it a **bung-segwon** (붕세권), a fish-bread neighbourhood. To find a cart, locals use the app **gaseumsok samcheonwon** (가슴속 3천원), '3,000 won in your heart', the cash you keep in your coat for exactly this.",
+      },
+      {
+        type: 'p',
+        text: "When I was younger I saw these sellers on so many streets. Now I sometimes walk past the corner where a cart used to be, and it's just an empty corner.",
       },
       { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'speech_balloon', text: 'How to buy one' },
+      {
+        type: 'p',
+        text: "Carts usually come out when it gets cold and stay until early spring. Their hours change a lot, and a cart can close early when the batter runs out, so the app is useful.",
+      },
+      {
+        type: 'p',
+        text: "Carry cash. A few carts take a bank transfer, but that needs a Korean bank app. Then just say the filling and the number:",
+      },
+      {
+        type: 'table',
+        head: ['Say', 'Meaning'],
+        rows: [
+          ['syukeurim se gae juseyo (슈크림 세 개 주세요)', 'three custard, please'],
+          ['pat du gae juseyo (팥 두 개 주세요)', 'two red bean, please'],
+          ['banban juseyo (반반 주세요)', 'half and half, please'],
+          ['eolmayeyo? (얼마예요?)', 'how much is it?'],
+        ],
+      },
+      {
+        type: 'p',
+        text: "They come in a paper bag, hot. Eat the first one right there on the street. Koreans also argue about eating it head first or tail first.",
+      },
       {
         type: 'img',
         src: 'bungeoppang-pair.jpg',
@@ -2111,10 +2941,19 @@ export const posts: Post[] = [
           licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
         },
       },
-      { type: 'h', icon: 'fish', text: 'Then it went to Dubai' },
+      { type: 'space' },
+      { type: 'h', icon: 'sparkles', text: 'Cousins and new fillings' },
       {
         type: 'p',
-        text: "Last winter Korea was crazy about **Dubai chocolate**, and fish bread got a Dubai version too. The [두바이 붕어빵](https://www.google.com/search?tbm=isch&q=%EB%91%90%EB%B0%94%EC%9D%B4%20%EB%B6%95%EC%96%B4%EB%B9%B5) (dubai bungeoppang) swapped the beans for pistachio cream and crunchy kadaif pastry.",
+        text: "You will see a few relatives on the same street. [Ingeoppang](https://www.google.com/search?tbm=isch&q=%EC%9E%89%EC%96%B4%EB%B9%B5) (잉어빵), carp bread, is the same idea, usually with a thinner, crispier skin. [Gukhwappang](https://www.google.com/search?tbm=isch&q=%EA%B5%AD%ED%99%94%EB%B9%B5) (국화빵) is small and round like a chrysanthemum flower.",
+      },
+      {
+        type: 'p',
+        text: "Some carts now go beyond red bean and custard, with sweet potato, pizza or corn and cheese. The savoury ones are almost a small meal.",
+      },
+      {
+        type: 'p',
+        text: "Last winter Korea was crazy about **Dubai chocolate**, and fish bread got a Dubai version too. The [dubai bungeoppang](https://www.google.com/search?tbm=isch&q=%EB%91%90%EB%B0%94%EC%9D%B4%20%EB%B6%95%EC%96%B4%EB%B9%B5) (두바이 붕어빵) swapped the beans for pistachio cream and crunchy kadaif pastry.",
       },
       {
         type: 'p',
@@ -2122,7 +2961,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Buy it hot from a cart and eat it right there on the street. Carry some cash and try both fillings. Koreans also argue about eating it head first or tail first.",
+        text: "On a cold day I would buy both fillings and eat them walking. For another hot snack from the same kind of cart, see [hotteok](https://koreatravelpath.com/blog/2026-11-29-1627/).",
       },
     ],
   },
@@ -2130,22 +2969,22 @@ export const posts: Post[] = [
     id: '2026-11-10-0420',
     title: 'A whale on the ceiling: Media and Art by Incheon Airport',
     description:
-      "Two resorts beside Incheon Airport: Inspire's whale on a giant LED ceiling, Paradise City's art, spa and indoor funfair, and free shuttles from arrivals.",
+      "Inspire's free LED street and Paradise City's art, Cimer spa and Wonderbox, next to Incheon Airport: free shuttles, show times and prices for a layover.",
     teaser: 'And a gold pumpkin in the lobby next door.',
     icon: 'airplane',
     date: '2026-11-10',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'IncheonAirport', 'InspireResort', 'AuroraShow', 'ParadiseCity', 'Cimer', 'Yeongjongdo'],
+    keywords: ['IncheonAirportLayover', 'InspireResort', 'AuroraShow', 'ParadiseCity', 'Cimer', 'Wonderbox', 'Yeongjongdo', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "Most visitors only see the airport island, **영종도 (Yeongjong-do)**, from the plane window. Right beside the runways sit two big resorts with a whale on the ceiling, a spa and an indoor funfair, and both run **free shuttles** from the arrivals floor.",
+        text: "Most visitors only see the airport island, **Yeongjong-do** (영종도), from the plane window. Right beside the runways sit two big resorts with a whale on the ceiling, a spa and an indoor funfair, and both run **free shuttles** from the arrivals floor. On a long layover, or on your last day, you can see both.",
       },
       { type: 'space' },
       { type: 'h', icon: 'spouting_whale', text: 'Inspire: a whale on the ceiling' },
       {
         type: 'p',
-        text: "**Inspire** puts a hotel, a mall, an indoor water park and a concert arena under one roof. Its main street, **Aurora**, is 150 m long and 25 m high, and its ceiling and walls are one giant LED screen.",
+        text: "**Inspire** puts a hotel, a mall, an indoor water park and a concert arena under one roof. Its main street, **Aurora**, is 150 m long and 25 m high, and its ceiling and walls are one giant LED screen. Walking in is free, and the street is open from 8 am to midnight.",
       },
       {
         type: 'img',
@@ -2168,21 +3007,17 @@ export const posts: Post[] = [
         type: 'video',
         id: 'UTb4Mk1BAV8',
         title: 'Inspire resort whale show, full version',
-        caption: 'The whole whale show, filmed by a visitor on the YouTube channel 편식어른이 (Pyeonsik Eoreuni).',
+        caption: 'The whole whale show, filmed by a visitor on the YouTube channel Pyeonsik Eoreuni (편식어른이).',
       },
       {
         type: 'p',
-        text: 'Show times change with the seasons, so check the [Aurora schedule](https://www.inspireresorts.com/en/entertainment/attraction-venue/aurora) before you go.',
+        text: "This winter Aurora has turned into a [Santa Village](https://www.google.com/search?tbm=isch&q=%EC%9D%B8%EC%8A%A4%ED%8C%8C%EC%9D%B4%EC%96%B4%20%EC%98%A4%EB%A1%9C%EB%9D%BC%20%EC%82%B0%ED%83%80%EB%B9%8C%EB%A6%AC%EC%A7%80), with a Christmas show on the hour, and a big moving Christmas tree glows in the Rotunda. Santa himself comes from 23 to 27 December. Show times change with the seasons, so check the [Aurora schedule](https://www.inspireresorts.com/en/entertainment/attraction-venue/aurora) before you go.",
       },
       { type: 'ad', slot: 'inArticle' },
-      { type: 'h', icon: 'hot_springs', text: 'Paradise City: art and a spa' },
+      { type: 'h', icon: 'sparkles', text: 'Paradise City: art you can walk past' },
       {
         type: 'p',
-        text: "A few minutes from Terminal 1, **Paradise City** is the pick for art lovers. Thousands of artworks hang around the resort, and a gold **Yayoi Kusama** pumpkin, 2.5 m tall, sits in the hotel lobby.",
-      },
-      {
-        type: 'p',
-        text: "Getting there is fun too. Besides the free shuttle bus, the airport's **maglev train** now runs as a free tourist ride from Terminal 1 and stops at Paradise City station. It floats on magnets and runs Tuesday to Sunday, 10:00 to 17:00.",
+        text: "A few minutes from Terminal 1, **Paradise City** is the pick for art lovers. Thousands of artworks hang around the resort, and a gold **Yayoi Kusama** pumpkin, 2.5 m tall, sits in the hotel lobby. Damien Hirst's gold **Golden Legend** is in the lobby too.",
       },
       {
         type: 'img',
@@ -2194,7 +3029,13 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Then there is **씨메르 (Ssimereu)**, Cimer, an art spa that plays with Korea's **찜질방 (jjimjilbang)** bathhouse culture, with pools under a glass roof. Across the plaza, **Wonderbox** is an indoor funfair themed on the night, teacups included.",
+        text: "The gallery, **Paradise Art Space**, has a free hall at the entrance with a Jeff Koons statue with a blue glass ball. Its paid exhibition this winter is A.A. Murakami's **New Nature**, until 10 February, ₩7,000 for an adult. It's open 10:00 to 20:00.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'hot_springs', text: 'A spa and a funfair' },
+      {
+        type: 'p',
+        text: "Then there is **Cimer** (씨메르), an art spa that plays with Korea's **jjimjilbang** (찜질방) bathhouse culture, with pools under a glass roof. The full pass with the pools is ₩70,000 for an adult from December to February (₩60,000 the rest of the year), for six hours. The jjimjilbang floors alone are ₩40,000 for four hours. Swimsuits go on in the pool zone only, and you can't rent one, so pack yours.",
       },
       {
         type: 'img',
@@ -2205,6 +3046,14 @@ export const posts: Post[] = [
         credit: { author: 'Paradise City', license: 'press photo', licenseUrl: 'https://www.p-city.com/', via: 'Naver Map' },
       },
       {
+        type: 'p',
+        text: "I go to the jjimjilbang a lot in winter, especially when my body feels stiff. After a long sit on a plane that's exactly how it feels. My favourite part is coming out and drinking a cold [sikhye](https://www.google.com/search?tbm=isch&q=%EC%8B%9D%ED%98%9C) (식혜), a sweet rice drink. My [jjimjilbang post](https://koreatravelpath.com/blog/2026-11-20-0617/) explains the towel and the eggs.",
+      },
+      {
+        type: 'p',
+        text: "Across the plaza, **Wonderbox** is an indoor funfair themed on the night, teacups included. It's open 11:00 to 19:00, and a day pass is ₩28,000 for an adult.",
+      },
+      {
         type: 'img',
         src: 'resort-paradise-wonderbox.jpg',
         alt: 'Giant teacup rides under a striped red, yellow and purple tent ceiling with lights',
@@ -2212,9 +3061,19 @@ export const posts: Post[] = [
         href: 'https://m.place.naver.com/place/1176188623/photo',
         credit: { author: 'Paradise City', license: 'press photo', licenseUrl: 'https://www.p-city.com/', via: 'Naver Map' },
       },
+      { type: 'space' },
+      { type: 'h', icon: 'bus', text: 'Getting there from the airport' },
       {
         type: 'p',
-        text: "I'd go to Inspire for the whale and the screens, and to Paradise City for the art and a long soak. Both are a free bus ride from Terminal 1, so you can easily do the two in one day.",
+        text: "Both shuttles leave from the **first floor**, the arrivals level. The Inspire bus leaves Terminal 1 from stops **2C** and **14C** every 30 minutes and takes about 15 minutes. The Paradise City bus leaves Terminal 1 from stop **3C** every 20 minutes. From Terminal 2 both run less often, so check the times.",
+      },
+      {
+        type: 'p',
+        text: "Getting there is fun too. The airport's **maglev train** runs as a free tourist ride from Terminal 1 and stops at Paradise City station. It floats on magnets and runs Tuesday to Sunday, 10:00 to 17:00. {red:No trains on Mondays or on the Seollal and Chuseok holidays.}",
+      },
+      {
+        type: 'p',
+        text: "From Seoul Station the airport express train takes about 43 minutes to Terminal 1 (₩13,000), and the all-stop train about an hour (₩4,750).",
       },
       {
         type: 'route',
@@ -2224,24 +3083,28 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "If I had to pick just one, I'd go for the whale.",
+        text: "I'd go to Inspire for the whale and the screens, and to Paradise City for the art and a long soak. If I had to pick just one, I'd go for the whale.",
       },
     ],
   },
   {
     id: '2026-11-09-2255',
-    title: "Korean convenience store food in 2026: what's hot, and how to eat it there",
+    title: "Korean convenience store food in 2026: what to buy, and how to eat it there",
     description:
-      "The Korean convenience store snacks everyone is buying in 2026, from roasted sweet potatoes to K-pop bread, and how locals cook ramen and eat right in the store.",
+      "What to buy at a Korean convenience store in 2026, from roasted sweet potatoes to K-pop bread, how to cook ramen in the store, 1+1 deals and what to say.",
     teaser: 'A sweet potato, a K-pop bread and a ramen machine.',
     icon: 'convenience_store',
     date: '2026-11-09',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'KoreanConvenienceStore', 'KoreanSnacks', 'CU', 'GS25', 'HangangRamen', 'BananaMilk'],
+    keywords: ['KoreaTravel', 'KoreanConvenienceStore', 'KoreanSnacks', 'CU', 'GS25', 'HangangRamen', 'BananaMilk', 'KoreaTravelTips', 'KoreanFood'],
     body: [
       {
         type: 'p',
-        text: "Back home, the corner shop is where you grab milk on the way home. In Korea, the **편의점 (pyeonuijeom)**, convenience store, is a sightseeing stop. Between July and September, foreign shoppers spent about **two-thirds more** at the two biggest chains, CU and GS25, than a year before.",
+        text: "Back home, the corner shop is where you grab milk on the way home. In Korea, the **pyeonuijeom** (편의점), convenience store, is a sightseeing stop. Between July and September, foreign shoppers spent about **two-thirds more** at the two biggest chains, CU and GS25, than a year before.",
+      },
+      {
+        type: 'p',
+        text: "So what should you buy, and how does it work? In short: a hot snack from the counter, a banana milk, something from the 1+1 shelf, and a ramen you cook right there. Most stores are open all night, so it also works as a late dinner.",
       },
       {
         type: 'img',
@@ -2262,25 +3125,29 @@ export const posts: Post[] = [
         items: [
           {
             icon: 'roasted_sweet_potato',
-            text: "[군고구마](https://www.google.com/search?tbm=isch&q=%ED%8E%B8%EC%9D%98%EC%A0%90%20%EA%B5%B0%EA%B3%A0%EA%B5%AC%EB%A7%88) (gun-goguma), a roasted sweet potato from the little oven by the till. At CU it now outsells the steamed bun **three to one**, and foreign shoppers bought more than twice as many as last year.",
+            text: "[gun-goguma](https://www.google.com/search?tbm=isch&q=%ED%8E%B8%EC%9D%98%EC%A0%90%20%EA%B5%B0%EA%B3%A0%EA%B5%AC%EB%A7%88) (군고구마), a roasted sweet potato from the little oven by the till. At CU it now outsells the steamed bun **three to one**, and foreign shoppers bought more than twice as many as last year. I wrote a whole [post about them](https://koreatravelpath.com/blog/2026-11-15-1720/).",
           },
           {
             icon: 'bread',
-            text: "[리센느 빵](https://www.google.com/search?tbm=isch&q=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%B9%B5) (Rescene ppang) at CU: each bun hides one of 27 **photo cards** of the K-pop group RESCENE. More than two million sold, and fans trade the rare cards.",
+            text: "[Rescene ppang](https://www.google.com/search?tbm=isch&q=CU%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%B9%B5) (리센느 빵) at CU: each bun hides one of 27 **photo cards** of the K-pop group RESCENE. More than two million sold, and fans trade the rare cards.",
           },
           {
             icon: 'books',
-            text: "[민음사 빵](https://www.google.com/search?tbm=isch&q=GS25%20%EB%AF%BC%EC%9D%8C%EC%82%AC%20%EB%B9%B5) (Minumsa ppang) at GS25 came wrapped like a classic novel with a **bookmark** inside. It sold out to the very end and is already gone. Sniff.",
+            text: "[Minumsa ppang](https://www.google.com/search?tbm=isch&q=GS25%20%EB%AF%BC%EC%9D%8C%EC%82%AC%20%EB%B9%B5) (민음사 빵) at GS25 came wrapped like a classic novel with a **bookmark** inside. It sold out to the very end and is already gone. Sniff.",
           },
           {
             icon: 'cookie',
-            text: "[두쫀쿠](https://www.google.com/search?tbm=isch&q=%EB%91%90%EC%AB%80%EC%BF%A0) (dujjonku), the Dubai chewy cookie, is still in tourists' baskets at both chains.",
+            text: "[dujjonku](https://www.google.com/search?tbm=isch&q=%EB%91%90%EC%AB%80%EC%BF%A0) (두쫀쿠), the Dubai chewy cookie, is still in tourists' baskets at both chains.",
           },
           {
             icon: 'chocolate_bar',
-            text: "7-Eleven's [생초코파이 가토오쇼콜라](https://www.google.com/search?tbm=isch&q=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EC%83%9D%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4%20%EA%B0%80%ED%86%A0%EC%98%A4%EC%87%BC%EC%BD%9C%EB%9D%BC) (saeng chocopie gateau au chocolat), a chilled choco pie from Japan, here for this season only.",
+            text: "7-Eleven's [saeng chocopie gateau au chocolat](https://www.google.com/search?tbm=isch&q=%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90%20%EC%83%9D%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4%20%EA%B0%80%ED%86%A0%EC%98%A4%EC%87%BC%EC%BD%9C%EB%9D%BC) (생초코파이 가토오쇼콜라), a chilled choco pie from Japan, here for this season only.",
           },
         ],
+      },
+      {
+        type: 'p',
+        text: "Limited items sell out fast. The new and seasonal ones usually sit at the end of the aisle.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
@@ -2291,15 +3158,19 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "I used to go to Korean convenience stores a lot. There's so much instant food you can heat in their microwave, like dumplings and sausages, and the 도시락 (dosirak), the lunch boxes, are quite good.",
+        text: "I used to go to Korean convenience stores a lot. There's so much instant food you can heat in their microwave, like dumplings and sausages, and the [dosirak](https://www.google.com/search?tbm=isch&q=%ED%8E%B8%EC%9D%98%EC%A0%90%20%EB%8F%84%EC%8B%9C%EB%9D%BD) (도시락), the lunch boxes, are quite good. On cold evenings I often had a pack of dumplings and a sausage at the window counter, still in my coat, and it was enough.",
       },
       {
         type: 'p',
-        text: "Many stores, especially along the Han River, have a [라면 조리기](https://www.google.com/search?tbm=isch&q=%ED%8E%B8%EC%9D%98%EC%A0%90%20%EB%9D%BC%EB%A9%B4%20%EC%A1%B0%EB%A6%AC%EA%B8%B0) (ramyeon jorigi), a ramen machine. Buy a packet, put the noodles in the store's paper bowl, press the button, and it boils them for you. That's **한강라면 (Hangang ramyeon)**, the K-drama picnic. CU's ramen library in Hongdae stocks 255 kinds, and foreigners buy most of them.",
+        text: "Many stores, especially along the Han River, have a [ramyeon jorigi](https://www.google.com/search?tbm=isch&q=%ED%8E%B8%EC%9D%98%EC%A0%90%20%EB%9D%BC%EB%A9%B4%20%EC%A1%B0%EB%A6%AC%EA%B8%B0) (라면 조리기), a ramen machine. Buy a packet, put the noodles in the store's paper bowl, press the button, and it boils them for you. That's **Hangang ramyeon** (한강라면), the K-drama picnic. CU's ramen library in Hongdae stocks 255 kinds, and foreigners buy most of them.",
       },
       {
         type: 'p',
-        text: "Then there are the combos. [마크정식](https://www.google.com/search?tbm=isch&q=%EB%A7%88%ED%81%AC%EC%A0%95%EC%8B%9D) (Mark jeongsik) mixes cup tteokbokki with spaghetti cup noodles, a sausage and cheese, invented by a fan of GOT7's Mark. [뚱바 커피](https://www.google.com/search?tbm=isch&q=%EB%9A%B1%EB%B0%94%20%EC%BB%A4%ED%94%BC) (ttungba keopi) is banana milk poured over a pouch of hazelnut coffee in a cup of ice.",
+        text: "Then there are the combos. [Mark jeongsik](https://www.google.com/search?tbm=isch&q=%EB%A7%88%ED%81%AC%EC%A0%95%EC%8B%9D) (마크정식) mixes cup tteokbokki with spaghetti cup noodles, a sausage and cheese, invented by a fan of GOT7's Mark. [ttungba keopi](https://www.google.com/search?tbm=isch&q=%EB%9A%B1%EB%B0%94%20%EC%BB%A4%ED%94%BC) (뚱바 커피) is banana milk poured over a pouch of hazelnut coffee in a cup of ice.",
+      },
+      {
+        type: 'p',
+        text: "When you finish, clear your spot. Empty cups and wrappers go in the bins by the counter, and a cup stained red with ramen oil counts as general rubbish, not plastic.",
       },
       {
         type: 'img',
@@ -2314,34 +3185,58 @@ export const posts: Post[] = [
         },
       },
       { type: 'space' },
+      { type: 'h', icon: 'speech_balloon', text: 'Deals, bags and what to say' },
       {
         type: 'p',
-        text: "Skip a restaurant once. Get a hot sweet potato, a banana milk and a machine ramen, and eat at the window like Koreans do.",
+        text: "Look for the small tags on the shelf. **1+1** means buy one, get one free, and **2+1** means buy two, get a third free. They are mostly on drinks and snacks, and they usually change each month.",
       },
       {
         type: 'p',
-        text: 'What would go in your basket first?',
+        text: "Most convenience stores no longer hand out plain plastic bags. The cashier will ask if you want a bag, and it costs a little extra, so a tote in your backpack helps. You can also buy a **T-money** card at the till and top it up for the subway and bus. Bring won in cash for the top-up, because a foreign card often won't work for it.",
+      },
+      {
+        type: 'table',
+        head: ['What you hear or say', 'Meaning'],
+        rows: [
+          ['bongtu piryohaseyo? (봉투 필요하세요?)', 'Do you need a bag?'],
+          ['aniyo, gwaenchanayo (아니요, 괜찮아요)', 'No, thank you.'],
+          ['dewo deurilkkayo? (데워 드릴까요?)', 'Shall I heat it for you? (for a lunch box)'],
+          ['ne, dewo juseyo (네, 데워 주세요)', 'Yes, please heat it.'],
+          ['won peulleoseu won (원 플러스 원)', '1+1, buy one get one free'],
+        ],
+      },
+      {
+        type: 'p',
+        text: "Skip a restaurant once. Get a hot sweet potato, a banana milk and a machine ramen, and eat at the window like Koreans do. If you want more warm things to eat this winter, my [hotteok post](https://koreatravelpath.com/blog/2026-11-29-1627/) is a good next read.",
       },
     ],
   },
   {
     id: '2026-11-08-2329',
-    title: 'Our Blues: the Jeju drama that walks with you',
+    title: 'Our Blues on Jeju: the filming locations and the drama that walks with you',
     description:
-      'We kept thinking of the Netflix drama Our Blues on the Jeju Olle trail. Why this bittersweet, warm Jeju story stays with you after the last episode.',
+      'Where Our Blues was filmed on Jeju: the five-day market, Seongsan Port, Woljeong beach and Gapado, how to get there by bus, and why the drama stays with you.',
     teaser: 'Some shows you finish. This one came along on the trail.',
     icon: 'blue_heart',
     date: '2026-11-08',
     updated: '2026-12-03',
-    keywords: ['OurBlues', 'KDrama', 'Netflix', 'Jeju', 'JejuOlle', 'LeeByungHun', 'HanJiMin', 'KoreaTravel'],
+    keywords: ['OurBlues', 'OurBluesFilmingLocations', 'KDrama', 'Netflix', 'Jeju', 'JejuOlle', 'Gapado', 'Haenyeo', 'LeeByungHun', 'HanJiMin', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "The Jeju Olle trail runs with the sea on one side and black stone walls on the other. That is the island of **Our Blues** (우리들의 블루스, urideurui beulluseu).",
+        text: 'The Jeju Olle trail runs with the sea on one side and black stone walls on the other. That is the island of **Our Blues** (우리들의 블루스).',
       },
       {
         type: 'p',
         text: "It's a Netflix series set in a small fishing village on Jeju. There's no single hero. Every few episodes belong to someone new: a fishmonger, a beginner haenyeo diver, a man selling groceries from his truck, an old woman at the five-day market.",
+      },
+      {
+        type: 'p',
+        text: 'More than **80 percent** of it was filmed on Jeju, and most of the places are a bus ride away.',
+      },
+      {
+        type: 'p',
+        text: "I've been to Jeju twice. I walked Olle routes 5, 6 and 7 in fog and light drizzle, and the grey sea I saw there looked a lot like the sea in this show.",
       },
       { type: 'video', id: '1C7Nph5gFxQ', title: 'Our Blues | Official Trailer | Netflix', caption: 'The official trailer, from Netflix K-Content.' },
       { type: 'space' },
@@ -2352,38 +3247,59 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Korean has a word close to it: **짠하다** (jjanhada). It's the ache you feel for someone you love when life is being hard on them. You feel it in almost every episode.",
-      },
-      { type: 'ad', slot: 'inArticle' },
-      {
-        type: 'p',
-        text: "One story is about a son, played by **Lee Byung-hun**, who has blamed his mother all his life. I won't spoil it. Just keep tissues near you for the last episodes, and maybe a pot of [된장찌개](https://www.google.com/search?tbm=isch&q=%EB%90%9C%EC%9E%A5%EC%B0%8C%EA%B0%9C) (doenjang jjigae), soybean paste stew.",
+        text: "Korean has a word close to it: **jjanhada** (짠하다). It's the ache you feel for someone you love when life is being hard on them. You feel it in almost every episode.",
       },
       {
         type: 'p',
-        text: "Young-hee, the twin sister with Down syndrome, is played by **Jung Eun-hye**, a real painter with Down syndrome. Her scenes are the gentlest in the whole show.",
+        text: "One story is about a son, played by **Lee Byung-hun**, who has blamed his mother all his life. I won't spoil it. Just keep tissues near you for the last episodes, and maybe a pot of [doenjang jjigae](https://www.google.com/search?tbm=isch&q=%EB%90%9C%EC%9E%A5%EC%B0%8C%EA%B0%9C) (된장찌개), soybean paste stew.",
       },
       {
         type: 'p',
-        text: "The show ends on a simple line: we weren't born to be unhappy, **we were born to be happy**.",
+        text: "Young-hee, the twin sister with Down syndrome, is played by **Jung Eun-hye**, a real painter with Down syndrome. Her scenes are the gentlest in the whole show. The show ends on a simple line: we weren't born to be unhappy, **we were born to be happy**.",
       },
       {
         type: 'p',
         text: "I watched it too. Life is not easy, and the show doesn't pretend it is, but the people keep going forward anyway.",
       },
+      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', text: 'The women of the sea', icon: 'water_wave' },
       {
         type: 'p',
-        text: "The show also shows the life of the [해녀](https://www.google.com/search?tbm=isch&q=%EC%A0%9C%EC%A3%BC%20%ED%95%B4%EB%85%80) (haenyeo), Jeju's women divers. They dive for sea urchin, shellfish and seaweed with **no oxygen tank**, one held breath at a time.",
+        text: "The show also shows the life of the [haenyeo](https://www.google.com/search?tbm=isch&q=%EC%A0%9C%EC%A3%BC%20%ED%95%B4%EB%85%80) (해녀), Jeju's women divers. They dive for sea urchin, shellfish and seaweed with **no oxygen tank**, one held breath at a time.",
       },
       {
         type: 'p',
-        text: "Han Ji-min plays a beginner, a \"baby haenyeo\" at the bottom of the ranks, and Go Doo-shim one of the best divers in the village. The younger one calls the older women 삼춘 (samchun), Jeju's word for an elder neighbour. I like how the beginner finds her place among them.",
+        text: 'Han Ji-min plays a beginner, a "baby haenyeo" at the bottom of the ranks, and Go Doo-shim one of the best divers in the village. The younger one calls the older women **samchun** (삼춘), Jeju\'s word for an elder neighbour. I like how the beginner finds her place among them.',
       },
       {
         type: 'p',
-        text: "Listen for the **숨비소리** (sumbisori) when a diver comes up: a long whistle as she lets out the breath she held below. Their way of life is on the **UNESCO** list of intangible heritage.",
+        text: 'Listen for the **sumbisori** (숨비소리) when a diver comes up: a long whistle as she lets out the breath she held below. Their way of life is on the **UNESCO** list of intangible heritage.',
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Where it was filmed, and the bus there', icon: 'round_pushpin' },
+      {
+        type: 'table',
+        head: ['Place', 'In the show'],
+        rows: [
+          ['[Goseong Five-day Market](https://www.google.com/search?tbm=isch&q=%EC%84%B1%EC%82%B0%20%EA%B3%A0%EC%84%B1%EC%98%A4%EC%9D%BC%EC%8B%9C%EC%9E%A5) (고성오일시장), Seongsan', 'The market where the characters sell fish, ice and vegetables'],
+          ['**Seongsan Port** (성산포항)', 'The early-morning fish auction'],
+          ['[Woljeong-ri beach](https://www.google.com/search?tbm=isch&q=%EC%9B%94%EC%A0%95%EB%A6%AC%20%ED%95%B4%EB%B3%80) (월정리 해변)', "Young-ju and Hyun's secret dates"],
+          ['**Gapado** (가파도)', 'The trip of Young-ok and Jeong-jun, episodes 11 and 12'],
+          ['**Hallasan** (한라산)', 'The hike in the last episodes'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'The market, the port and Woljeong are all on the east coast. Bus **201** runs along that coast between Jeju Bus Terminal and Seogwipo and stops at Woljeong, Goseong-ri and Seongsan. Check the stop name in a map app before you get off.',
+      },
+      {
+        type: 'p',
+        text: 'The market is open only on days that end in **4 or 9** (the 4th, 9th, 14th and so on), from about **08:00 to 14:00**. Go early. The beach scenes in Woljeong were filmed in front of the Jeju stone-wall theme park.',
+      },
+      {
+        type: 'p',
+        text: "Gapado is on the other side of the island. Take a west-coast bus to Moseulpo, walk to **Unjin Port**, and the boat takes about ten minutes. {red:Boats stop in high wind}, so look at the weather first. A taxi app is the quick way back: see [Kakao T for foreigners](https://koreatravelpath.com/blog/kakao-t-for-foreigners/).",
       },
       { type: 'space' },
       { type: 'h', text: 'Watch it, then walk it', icon: 'hiking_boot' },
@@ -2400,22 +3316,27 @@ export const posts: Post[] = [
         text: "Watch it slowly, one person's story at a time. It's bittersweet and warm.",
       },
       { type: 'route', cityId: 'jeju', pathId: 'jeju-olle-trail', text: 'Jeju Olle Trail 5-6-7: cliffs, camellias and the Seogwipo market at the end of route 6' },
+      { type: 'route', cityId: 'jeju', pathId: 'jeju-olle-trail-10-gapado', text: 'Gapado and Olle route 10-1: the boat from Unjin Port and the barley island, green in April and May' },
     ],
   },
   {
     id: '2026-11-08-1956',
-    title: 'Hidden gems near Seoul Station',
+    title: 'Things to do near Seoul Station before your train',
     description:
-      'Two hours at Seoul Station? Walk the garden on an old overpass, see art in a spiral car-park ramp and the old station hall, then stroll into Myeong-dong.',
+      'Two hours at Seoul Station? Walk the garden on an old overpass, see the old station hall, leave your bag in a locker and stroll to Namdaemun and Myeong-dong.',
     teaser: 'Your train can wait. There is a garden on top of the road.',
     icon: 'train',
     date: '2026-11-08',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'SeoulStation', 'Seoullo7017', 'CultureStationSeoul284', 'DockingSeoul', 'SeoulLayover', 'ThingsToDoInSeoul'],
+    keywords: ['ThingsToDoNearSeoulStation', 'SeoulStation', 'Seoullo7017', 'CultureStationSeoul284', 'NamdaemunMarket', 'SeoulLayover', 'ThingsToDoInSeoul', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "Most people only see Seoul Station from the platform, with a coffee in one hand and a suitcase in the other. Next time, leave two hours before your train. The few streets around it have three things almost every tourist walks straight past.",
+        text: "Most people only see Seoul Station from the platform, with a coffee in one hand and a suitcase in the other. Next time, leave two hours before your train. Within a few minutes' walk you can stand in a garden above the traffic, see the old station hall and eat in a big old market. Almost every tourist walks straight past them.",
+      },
+      {
+        type: 'p',
+        text: "I always take the fastest train to save time, so I know the feeling of rushing in at the last minute. With two spare hours, it's a much nicer place.",
       },
       {
         type: 'img',
@@ -2425,22 +3346,30 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:Night_View_in_Seoullo_7017_01.jpg',
         credit: { author: '분당선M', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' },
       },
+      { type: 'space' },
+      { type: 'h', text: 'First, drop your bag', icon: 'round_pushpin' },
+      {
+        type: 'p',
+        text: "Seoul Station has subway lockers. A small one costs ₩2,200 for four hours on a weekday, a large one ₩4,400, and a little more at the weekend.",
+      },
+      {
+        type: 'p',
+        text: "For a whole day, there is a staffed luggage desk, **T-Luggage**, on the basement floor, on the passage from subway lines 1 and 4 to the airport train and the KTX. It's open 09:00 to 22:00 and can also send your bag to Incheon or Gimpo Airport the same day.",
+      },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', text: 'A garden on top of a road', icon: 'herb' },
       {
         type: 'p',
-        text: 'Right outside the station, an old car overpass has become [서울로7017](https://www.google.com/search?tbm=isch&q=%EC%84%9C%EC%9A%B8%EB%A1%9C7017) (Seoullo 7017), a garden walkway about **17 m above the traffic**. It runs for around a kilometre, with planters, small trees and benches the whole way, and buses and trains rolling underneath you.',
+        text: 'Right outside the station, an old car overpass has become [Seoullo 7017](https://www.google.com/search?tbm=isch&q=%EC%84%9C%EC%9A%B8%EB%A1%9C7017) (서울로7017), a garden walkway about **17 m above the traffic**. It runs for around a kilometre, with planters, small trees and benches the whole way, and buses and trains rolling underneath you.',
       },
       {
         type: 'p',
         text: "If you've walked New York's High Line, you'll get the idea, only this one starts at a train station. It's open 24 hours, and I think it's nicest after dark, when the deck lights up. There are lifts to the street, so you can bring your suitcase.",
       },
-      { type: 'space' },
-      { type: 'h', text: 'Art in a car-park ramp', icon: 'performing_arts' },
       {
         type: 'p',
-        text: 'Below the deck stands [문화역서울284](https://www.google.com/search?tbm=isch&q=%EB%AC%B8%ED%99%94%EC%97%AD%EC%84%9C%EC%9A%B8284) (Munhwayeok Seoul 284), the old red-brick station with the green dome. It is an exhibition hall now, and the old waiting hall alone is worth the detour. {red:It is closed on Mondays} and between shows.',
+        text: "Below the deck stands [Culture Station Seoul 284](https://www.google.com/search?tbm=isch&q=%EB%AC%B8%ED%99%94%EC%97%AD%EC%84%9C%EC%9A%B8284) (문화역서울284), the old red-brick station with the green dome. It is a free exhibition hall now, and the old waiting hall alone is worth the detour. It's open 10:00 to 18:00, to 19:00 on Wednesdays. {red:It is closed on Mondays} and between shows. Until 9 December an art and technology show, **Unfold X 2026**, is on every day, Mondays included.",
       },
       {
         type: 'img',
@@ -2452,11 +3381,25 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'Then the odd one: [Docking Seoul](https://www.google.com/search?tbm=isch&q=%EB%8F%84%ED%82%B9%EC%84%9C%EC%9A%B8) (도킹서울, doking seoul), the old spiral parking ramp at the north end of the station, now filled with **public art**. You walk in from the Seoullo deck or from the Lotte Mart rooftop. Entry is free, and it is {red:closed on Mondays} too.',
+        text: "If you read about **Docking Seoul** (도킹서울), the public art in the old spiral parking ramp: {red:it was taken down in 2025} when its two years were up. Don't go looking for it.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Walk on to Myeong-dong', icon: 'person_walking' },
+      {
+        type: 'p',
+        text: "The east end of Seoullo comes down near **Hoehyeon Station** (line 4). Next to it is [Namdaemun Market](https://www.google.com/search?tbm=isch&q=%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5) (남대문시장), the big old market with clothes, kitchen things and street food. Most shops open roughly 9 to 6, and {red:many close on Sundays}.",
       },
       {
         type: 'p',
-        text: "For a layover, I'd do Seoullo at sunset, the art ramp, then walk into Myeong-dong for street food and the [Shinsegae light show](https://koreatravelpath.com/blog/2026-11-07-0709/).",
+        text: "Keep walking and you reach **Myeong-dong**, about 20 minutes from the station on foot. In winter, stop at the **Shinsegae** department store on the way. I saw its Christmas light film last year. The 3D effect is really good, and it's right on the walk. It plays every evening from 17:00 to midnight until 31 January. More in [my post about it](https://koreatravelpath.com/blog/2026-11-07-0709/).",
+      },
+      {
+        type: 'p',
+        text: "Short on time? Grab a [dosirak](https://www.google.com/search?tbm=isch&q=%ED%8E%B8%EC%9D%98%EC%A0%90%20%EB%8F%84%EC%8B%9C%EB%9D%BD) (도시락), a lunch box, from a convenience store and eat it on a Seoullo bench. The quality is quite good, and I've eaten a lot of them.",
+      },
+      {
+        type: 'p',
+        text: "For a layover, I'd do Seoullo at sunset, the old station hall, then walk into Myeong-dong for street food and the light show. If you don't know which train to book home, my [Korean trains post](https://koreatravelpath.com/blog/2026-11-07-1245/) explains them.",
       },
       {
         type: 'route',
@@ -2468,18 +3411,22 @@ export const posts: Post[] = [
   },
   {
     id: '2026-11-07-2106',
-    title: 'Tourist trains: a heated floor, a wood stove and a tea ceremony',
+    title: "Korea's tourist trains: a heated floor, a stove, a tea ceremony and how to book",
     description:
-      'Korea has trains you ride for the ride: one with heated-floor rooms, one with a wood stove, one with a tea ceremony. Which still run and how to book.',
+      "Korea's slow tourist trains this winter: the Gold Train's heated-floor rooms, the V-Train gorge ride, the S-Train, the DMZ train, and how to book them.",
     teaser: 'Take your shoes off, this train has a heated floor.',
     icon: 'hot_springs',
     date: '2026-11-07',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'KoreaTrain', 'GoldTrain', 'VTrain', 'STrain', 'Ondol', 'Korail', 'ScenicTrain'],
+    keywords: ['KoreaTravel', 'KoreaTrain', 'KoreaTouristTrain', 'GoldTrain', 'VTrain', 'STrain', 'DMZTrain', 'Ondol', 'Korail', 'ScenicTrain'],
     body: [
       {
         type: 'p',
-        text: "Some Korean trains are not about arriving. I usually take the fastest train to save time, but these are the opposite: slow, a little silly, and they can sell out in minutes on a weekend.",
+        text: "Some Korean trains are not about arriving. I usually take the fastest train to save time, but these are the opposite: slow, a little silly, and on a weekend they can sell out in minutes.",
+      },
+      {
+        type: 'p',
+        text: 'Korail, the national rail company, runs them as **gwangwang yeolcha** (관광열차), tourist trains. You book them like any other train, on the Korail website or the **Korail+** app, and seats open about a month before the day. Four of them are worth knowing this winter.',
       },
       {
         type: 'img',
@@ -2489,16 +3436,15 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:West_Gold_Train_11_(16237733390).jpg',
         credit: { author: 'Korea.net (Republic of Korea)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/' },
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', text: 'The one with a heated floor', icon: 'house_with_garden' },
       {
         type: 'p',
-        text: 'The [서해금빛열차](https://www.google.com/search?tbm=isch&q=%EC%84%9C%ED%95%B4%EA%B8%88%EB%B9%9B%EC%97%B4%EC%B0%A8) (Seohae-geumbit-yeolcha), the West Sea Gold Train, runs from Yongsan to Iksan along the west coast (see the [route map](https://www.google.com/search?tbm=isch&q=%EC%84%9C%ED%95%B4%EA%B8%88%EB%B9%9B%EC%97%B4%EC%B0%A8%20%EB%85%B8%EC%84%A0%EB%8F%84)). Its best car has [온돌마루실](https://www.google.com/search?tbm=isch&q=%EC%84%9C%ED%95%B4%EA%B8%88%EB%B9%9B%EC%97%B4%EC%B0%A8%20%EC%98%A8%EB%8F%8C%EB%A7%88%EB%A3%A8%EC%8B%A4) (ondol-maru-sil): nine private rooms with a **온돌** (ondol), heated floor, where you take your shoes off and sit on the floor.',
+        text: 'The [West Sea Gold Train](https://www.google.com/search?tbm=isch&q=%EC%84%9C%ED%95%B4%EA%B8%88%EB%B9%9B%EC%97%B4%EC%B0%A8) (서해금빛열차) runs from Yongsan in Seoul to Iksan, past Onyang hot springs, Daecheon and Gunsan, in about three hours (see the [route map](https://www.google.com/search?tbm=isch&q=%EC%84%9C%ED%95%B4%EA%B8%88%EB%B9%9B%EC%97%B4%EC%B0%A8%20%EB%85%B8%EC%84%A0%EB%8F%84)). It runs once a day, {red:usually not on Tuesdays and Wednesdays}.',
       },
       {
         type: 'p',
-        text: 'Each room takes three to six people and costs an extra ₩30,000 to ₩40,000, depending on the source. The café car has a [foot bath](https://www.google.com/search?tbm=isch&q=%EC%84%9C%ED%95%B4%EA%B8%88%EB%B9%9B%EC%97%B4%EC%B0%A8%20%EC%A1%B1%EC%9A%95%EC%B9%B4%ED%8E%98), but reports differ on whether it is open now. The train runs only a few days a week.',
+        text: 'Its best car has [ondol maru sil](https://www.google.com/search?tbm=isch&q=%EC%84%9C%ED%95%B4%EA%B8%88%EB%B9%9B%EC%97%B4%EC%B0%A8%20%EC%98%A8%EB%8F%8C%EB%A7%88%EB%A3%A8%EC%8B%A4) (온돌마루실): nine private rooms with an **ondol** (온돌), a heated floor, where you take your shoes off and sit on the floor. A room takes three to six people and costs **₩40,000 extra** on top of your tickets.',
       },
       {
         type: 'img',
@@ -2509,6 +3455,10 @@ export const posts: Post[] = [
         credit: { author: 'Korea.net (Republic of Korea)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/' },
       },
       {
+        type: 'p',
+        text: 'The café car has a [foot bath](https://www.google.com/search?tbm=isch&q=%EC%84%9C%ED%95%B4%EA%B8%88%EB%B9%9B%EC%97%B4%EC%B0%A8%20%EC%A1%B1%EC%9A%95%EC%B9%B4%ED%8E%98), but reports differ on whether it is open now. The rooms go first on weekends, so try to book on the morning they open.',
+      },
+      {
         type: 'img',
         src: 'tourtrain-gold-train-corridor.jpg',
         alt: 'A narrow train corridor with a stepping-stone path on the floor and wooden room partitions on one side',
@@ -2516,15 +3466,24 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:West_Gold_Train_28_(15802633964).jpg',
         credit: { author: 'Korea.net (Republic of Korea)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/' },
       },
-      { type: 'space' },
-      { type: 'h', text: 'The slow, scenic ones', icon: 'mountain' },
       {
-        type: 'list',
-        items: [
-          '[V-Train](https://www.google.com/search?tbm=isch&q=V-Train%20Korail%20Buncheon%20Cheoram): three retro cars with a charcoal stove and big windows. It rolls through the mountain gorges between Cheoram (in Taebaek, Gangwon) and Buncheon (in Bonghwa, North Gyeongsang) in about 1 hour 10 minutes. See the [route map](https://www.google.com/search?tbm=isch&q=%EB%B0%B1%EB%91%90%EB%8C%80%EA%B0%84%ED%98%91%EA%B3%A1%EC%97%B4%EC%B0%A8%20%EB%85%B8%EC%84%A0%EB%8F%84) and [inside the train](https://www.google.com/search?tbm=isch&q=%EB%B0%B1%EB%91%90%EB%8C%80%EA%B0%84%ED%98%91%EA%B3%A1%EC%97%B4%EC%B0%A8%20%EB%82%B4%EB%B6%80). One guide says there is no air-conditioning and no toilet on board.',
-          '[S-Train](https://www.google.com/search?tbm=isch&q=S-Train%20Korail%20Namdo%20Sea%20train): **two routes**. One goes from Seoul to Yeosu on the Jeolla Line, through **Jeonju**, Namwon and Suncheon. The other runs along the south coast from Busan on the Gyeongjeon Line. Both are slow, with a turtle painted on the nose and a tea room where a traditional tea ceremony is held ([see inside](https://www.google.com/search?tbm=isch&q=%EB%82%A8%EB%8F%84%ED%95%B4%EC%96%91%EC%97%B4%EC%B0%A8%20%EB%82%B4%EB%B6%80%20%EB%8B%A4%EB%8F%84)). See the [route map](https://www.google.com/search?tbm=isch&q=%EB%82%A8%EB%8F%84%ED%95%B4%EC%96%91%EC%97%B4%EC%B0%A8%20%EB%85%B8%EC%84%A0%EB%8F%84).',
-          '[DMZ Train](https://www.google.com/search?tbm=isch&q=DMZ%20%ED%8F%89%ED%99%94%EC%9D%B4%EC%9D%8C%EC%97%B4%EC%B0%A8%20%EB%8F%84%EB%9D%BC%EC%82%B0): Seoul Station to Dorasan, only as part of an organised tour, on the second and fourth Friday of the month, reports say. It restarted in April 2026. See the [route map](https://www.google.com/search?tbm=isch&q=DMZ%20%ED%8F%89%ED%99%94%EC%9D%B4%EC%9D%8C%EC%97%B4%EC%B0%A8%20%EB%85%B8%EC%84%A0%EB%8F%84%20%EC%84%9C%EC%9A%B8%EC%97%AD%20%EB%8F%84%EB%9D%BC%EC%82%B0%EC%97%AD). [Check the dates and book](https://www.korailtravel.com/web/submain/subTrain.asp).',
-        ],
+        type: 'p',
+        text: "If I took one, it would be this train with my bestie, for the heated floor. A warm floor, snacks and fields going by sounds really nice to me.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', text: 'Through the mountain gorge', icon: 'mountain' },
+      {
+        type: 'p',
+        text: 'The [V-Train](https://www.google.com/search?tbm=isch&q=V-Train%20Korail%20Buncheon%20Cheoram) has three retro cars with a charcoal stove and big windows. It rolls slowly through the gorges between Cheoram (in Taebaek, Gangwon) and Buncheon (in Bonghwa, North Gyeongsang) in about 1 hour 10 minutes, and some trips start further back in Yeongju. See the [route map](https://www.google.com/search?tbm=isch&q=%EB%B0%B1%EB%91%90%EB%8C%80%EA%B0%84%ED%98%91%EA%B3%A1%EC%97%B4%EC%B0%A8%20%EB%85%B8%EC%84%A0%EB%8F%84) and [inside the train](https://www.google.com/search?tbm=isch&q=%EB%B0%B1%EB%91%90%EB%8C%80%EA%B0%84%ED%98%91%EA%B3%A1%EC%97%B4%EC%B0%A8%20%EB%82%B4%EB%B6%80).',
+      },
+      {
+        type: 'p',
+        text: 'The gorge part, Buncheon to Cheoram, is listed at about **₩8,400** one way. The train {red:skips a couple of weekdays}, and guides disagree on which ones, so look at the calendar before you plan the day. One guide says there is no air-conditioning and no toilet on board.',
+      },
+      {
+        type: 'p',
+        text: 'Winter is a nice time for it. Every winter **Buncheon** (분천) station turns into a Santa village, with Christmas shows for children. The last two seasons ran from about 20 December to mid-February and entry was free. This winter\'s dates are not out yet, and heavy snow can change the train times.',
       },
       {
         type: 'img',
@@ -2533,6 +3492,15 @@ export const posts: Post[] = [
         caption: 'The V-Train locomotive at a mountain station.',
         href: 'https://commons.wikimedia.org/wiki/File:Front_of_V-train.JPG',
         credit: { author: 'acrofan', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' },
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Tea on the south coast, a day at the DMZ', icon: 'teacup_without_handle' },
+      {
+        type: 'list',
+        items: [
+          '[S-Train](https://www.google.com/search?tbm=isch&q=S-Train%20Korail%20Namdo%20Sea%20train): **two routes**. One goes from Seoul to Yeosu on the Jeolla Line, through **Jeonju**, Namwon and Suncheon. The other runs along the south coast from Busan on the Gyeongjeon Line. Both are slow, with a turtle painted on the nose and a tea room where a traditional tea ceremony is held ([see inside](https://www.google.com/search?tbm=isch&q=%EB%82%A8%EB%8F%84%ED%95%B4%EC%96%91%EC%97%B4%EC%B0%A8%20%EB%82%B4%EB%B6%80%20%EB%8B%A4%EB%8F%84)). See the [route map](https://www.google.com/search?tbm=isch&q=%EB%82%A8%EB%8F%84%ED%95%B4%EC%96%91%EC%97%B4%EC%B0%A8%20%EB%85%B8%EC%84%A0%EB%8F%84). The days change by season, so check the calendar.',
+          '[DMZ Train](https://www.google.com/search?tbm=isch&q=DMZ%20%ED%8F%89%ED%99%94%EC%9D%B4%EC%9D%8C%EC%97%B4%EC%B0%A8%20%EB%8F%84%EB%9D%BC%EC%82%B0): Seoul Station to Dorasan, the northernmost station in South Korea, only as part of an organised day tour on Fridays. It came back in April 2026 after six and a half years. There is an ID check near the border, so **bring your passport**. On Korail Travel the Dorasan day tour starts at ₩47,600 this month. See the [route map](https://www.google.com/search?tbm=isch&q=DMZ%20%ED%8F%89%ED%99%94%EC%9D%B4%EC%9D%8C%EC%97%B4%EC%B0%A8%20%EB%85%B8%EC%84%A0%EB%8F%84%20%EC%84%9C%EC%9A%B8%EC%97%AD%20%EB%8F%84%EB%9D%BC%EC%82%B0%EC%97%AD). [Check the dates and book](https://www.korailtravel.com/web/submain/subTrain.asp).',
+        ],
       },
       {
         type: 'img',
@@ -2550,12 +3518,26 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'The O-Train, a mountain loop that older guides still list, stopped running in 2020.',
+        text: 'The O-Train, a mountain loop that older guides still list, {red:stopped running in 2020}.',
       },
+      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
+      { type: 'h', text: 'How to book from abroad', icon: 'ticket' },
       {
         type: 'p',
-        text: "Korail lists them all under **테마열차** (tema-yeolcha), theme trains, with a page for each. Book early. They can sell out within minutes on weekends and often skip Mondays or Tuesdays, so check the timetable before you book a hotel. If I took one, it would be the Gold Train with a friend, for the heated floor.",
+        text: "Korail's booking app is now called **Korail+**. It replaced KorailTalk on 3 August 2026 and has English among its seven languages. The Korail website has English pages too. Korail lists the tourist trains under **tema-yeolcha** (테마열차), theme trains, with a page for each.",
+      },
+      {
+        type: 'p',
+        text: 'Seats open about a month before the day, and weekend dates can go within minutes. The trains often skip Mondays or Tuesdays, so check the timetable before you book a hotel.',
+      },
+      {
+        type: 'p',
+        text: 'The DMZ train works differently. It is a tour package, not a plain ticket, so you book it on Korail Travel and cannot buy it at the station.',
+      },
+      {
+        type: 'p',
+        text: "For normal trips I will still take the fastest train. A slow train is something I would plan as a day out on its own, with snacks and a friend.",
       },
     ],
   },
@@ -2626,7 +3608,7 @@ export const posts: Post[] = [
       { type: 'h', text: 'Which seat to pick', icon: 'ticket' },
       {
         type: 'p',
-        text: 'Most KTX trains have two classes: **standard** and a roomier one. The older KTX and the KTX-Sancheon call it **first class**, [특실](https://www.google.com/search?tbm=isch&q=KTX%20%ED%8A%B9%EC%8B%A4) (teuk-sil). The newer KTX-Eum and KTX-Cheongryong call it **superior**, [우등실](https://www.google.com/search?tbm=isch&q=KTX%20%EC%9A%B0%EB%93%B1%EC%8B%A4) (udeung-sil).',
+        text: 'Most KTX trains have two classes: **standard** and a roomier one. The older KTX and the KTX-Sancheon call it **first class**, [teuk-sil](https://www.google.com/search?tbm=isch&q=KTX%20%ED%8A%B9%EC%8B%A4) (특실). The newer KTX-Eum and KTX-Cheongryong call it **superior**, [udeung-sil](https://www.google.com/search?tbm=isch&q=KTX%20%EC%9A%B0%EB%93%B1%EC%8B%A4) (우등실).',
       },
       {
         type: 'p',
@@ -2634,7 +3616,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'Travelling with friends or family? Look for the table seats, [가족석](https://www.google.com/search?tbm=isch&q=KTX%20%EA%B0%80%EC%A1%B1%EC%84%9D) (gajok-seok): four seats around a table, two facing forward and two backwards. Pick them on the seat map.',
+        text: 'Travelling with friends or family? Look for the table seats, [gajok-seok](https://www.google.com/search?tbm=isch&q=KTX%20%EA%B0%80%EC%A1%B1%EC%84%9D) (가족석): four seats around a table, two facing forward and two backwards. Pick them on the seat map.',
       },
       {
         type: 'p',
@@ -2666,18 +3648,22 @@ export const posts: Post[] = [
   },
   {
     id: '2026-11-07-0709',
-    title: "It's Finally Here!!! Shinsegae Christmas Media Facade 2026",
+    title: "Shinsegae's Christmas light show in Myeong-dong 2026: when to see it",
     description:
-      "Shinsegae's Myeong-dong store turns its outer wall into a Christmas screen from 6 November. What is on it, where to stand, and the video.",
+      "Shinsegae's Christmas film in Myeong-dong plays daily from 17:00 to midnight until 31 January 2027. What is on it, where to stand and the nearest station.",
     teaser: 'A bear, a balloon boat and a whole building.',
     icon: 'christmas_tree',
     date: '2026-11-07',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'Christmas', 'ShinsegaeSquare', 'Myeongdong', 'MediaFacade', 'SeoulChristmas', 'ChristmasInSeoul'],
+    keywords: ['ShinsegaeChristmas', 'ShinsegaeSquare', 'MediaFacade', 'Myeongdong', 'ChristmasInSeoul', 'SeoulChristmas', 'SeoulInDecember', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: 'The first big Christmas light show of the season is here. The **Shinsegae** main store in Myeong-dong turns its whole outer wall into a Christmas screen in the evenings, and it is free to watch.',
+        text: "The first big Christmas light show of the season is on. The **Shinsegae** main store in Myeong-dong turns its whole outer wall into a Christmas screen in the evenings, and it is free to watch from the street.",
+      },
+      {
+        type: 'p',
+        text: "This year's film started on 6 November and plays **every evening from 17:00 to midnight until 31 January 2027**.",
       },
       {
         type: 'video',
@@ -2685,27 +3671,71 @@ export const posts: Post[] = [
         title: "It's Finally Here!!! Shinsegae Christmas Media Facade 2026",
         caption: 'The 2026 Christmas film on the Shinsegae wall. Video: Seoul Walking Day on YouTube.',
       },
-      { type: 'h', text: 'What is on the wall', icon: 'christmas_tree' },
       {
         type: 'p',
-        text: 'A bear puts a Christmas wish letter on a **balloon boat**, travels along with it and helps finish the Christmas tree.',
+        text: "On Christmas I used to walk around with my bestie just to feel the atmosphere, and we went out to see the lights. Myeong-dong in December is a good place for that kind of evening.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'When to see it', icon: 'alarm_clock' },
+      {
+        type: 'p',
+        text: "The film is **3 minutes 40 seconds** long and plays again and again, so you never wait long. It starts at 17:00, when it is already dark in December, and runs until midnight. You don't need a ticket.",
       },
       {
         type: 'p',
-        text: "It is a little story, not just flashing lights, and that's why I like it as the first stop of the season.",
+        text: "Christmas is the busy time. On Christmas Day last year the crowd filled the pavement before the 17:00 start, and people walking past had to squeeze through the waiting crowd. Police and staff in bright vests were guiding people along the main shopping street of Myeong-dong that night.",
       },
+      {
+        type: 'p',
+        text: "I'd go on a weekday evening before Christmas, or in January, when the film is still on. For the 24th itself, my [Christmas couples post](https://koreatravelpath.com/blog/2026-11-26-1750/) has the other lit streets of Seoul.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', text: 'What is on the wall', icon: 'teddy_bear' },
+      {
+        type: 'p',
+        text: "A bear who looks after a post office loads letters full of Christmas wishes onto a **balloon boat**. He travels with them to an ice castle and helps finish the Christmas tree.",
+      },
+      {
+        type: 'p',
+        text: "The film uses a 3D trick, so the bear seems to jump out of the wall and waves seem to crash behind the glass. The music is Beethoven's Ninth, the Ode to Joy part, mixed with carols and played by a 60-piece orchestra recorded in Vienna.",
+      },
+      {
+        type: 'p',
+        text: "It is a little story with a start and an end, and that's why I like it as the first stop of the season.",
+      },
+      { type: 'space' },
       { type: 'h', text: 'Where to stand', icon: 'round_pushpin' },
       {
         type: 'p',
-        text: 'The viewing point is the plaza in front of the store, known as the **한국은행 분수대** (Hanguk Eunhaeng bunsudae), the Bank of Korea fountain. Take **Hoehyeon Station** (Line 4).',
+        text: "Take **Hoehyeon Station** (Line 4). Exit 7 is about 200 m from the store.",
       },
       {
         type: 'p',
-        text: '**Last season the show ran from 17:00 to midnight.** This year\'s hours were not announced yet, so check on the day.',
+        text: "Right in front of the store is the roundabout with the **Hanguk Eunhaeng bunsudae** (한국은행 분수대), the Bank of Korea fountain. For the whole wall at once, most people stand across the road outside the **Seoul Central Post Office**. From there the whole building fits in one phone photo. That is where the crowd gathers on busy nights, so come a little before the hour you want.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Make an evening of it', icon: 'sparkles' },
+      {
+        type: 'p',
+        text: "The lit Christmas trees outside **Myeongdong Cathedral** are about five minutes away. Before that, you can walk from Seoul Station along **Seoullo 7017**, the old overpass turned into a garden walkway, and arrive as it gets dark.",
       },
       {
         type: 'p',
-        text: "More on this week in Korea on my [events page](https://koreatravelpath.com/this-week/).",
+        text: "That's how I saw it last year. I walked from Seoul Station to Myeong-dong, and the wall was a nice stop on the way. The 3D effect really works when you stand and watch for a few minutes. Then I kept walking with the Christmas lights all around.",
+      },
+      {
+        type: 'p',
+        text: "The big Christmas tree on **Seoul Plaza**, lit since 16 November, is about ten minutes' walk the other way, by City Hall.",
+      },
+      { type: 'route', cityId: 'seoul', pathId: 'seoul-station-myeongdong', text: 'Seoul Station to Myeong-dong, the department store film and the cathedral, on our evening walk' },
+      {
+        type: 'p',
+        text: "If you want to say it in Korean, Merry Christmas is simply **meri keuriseumaseu** (메리 크리스마스). On cards and shop windows you'll also see **jeulgeoun seongtanjeol** (즐거운 성탄절), \"a happy Christmas Day\".",
+      },
+      {
+        type: 'p',
+        text: "For Christmas markets, see my [Seoul Christmas markets post](https://koreatravelpath.com/blog/2026-11-13-1755/). More on this week in Korea is on my [events page](https://koreatravelpath.com/this-week/).",
       },
       {
         type: 'p',
@@ -2715,18 +3745,22 @@ export const posts: Post[] = [
   },
   {
     id: '2026-11-06-2323',
-    title: 'My pick for you: Mr. Sunshine on Netflix',
+    title: 'My pick for you: Mr. Sunshine on Netflix, and the set you can visit',
     description:
-      'My pick for you: Mr. Sunshine, a Korean drama about the fight to keep a country, from the writer of Goblin. With the official Netflix trailer.',
+      'Mr. Sunshine on Netflix: what the drama is about, and how to visit its open set, Sunshine Studio in Nonsan, with hours, ticket price and the closing day.',
     teaser: 'A big story from the last days of old Korea.',
     icon: 'clapper_board',
     date: '2026-11-06',
     updated: '2026-12-03',
-    keywords: ['MrSunshine', 'KDrama', 'Nonsan', 'Netflix', 'KoreanDrama', 'LeeByungHun', 'KimTaeRi', 'HistoricalDrama', 'KoreaTravel'],
+    keywords: ['MrSunshine', 'KDrama', 'Nonsan', 'SunshineStudio', 'Netflix', 'KoreanDrama', 'LeeByungHun', 'KimTaeRi', 'HistoricalDrama', 'KDramaFilmingLocations', 'KoreaTravel'],
     body: [
       {
         type: 'p',
         text: 'My pick for you this weekend is **Mr. Sunshine**, on Netflix. It is about people who fought to keep their country in the last days of old Korea, and it is one of the dramas I would send to a friend first.',
+      },
+      {
+        type: 'p',
+        text: 'And yes, you can walk into its world. The main set, **Sunshine Studio** in Nonsan, is open to visitors. I went there myself, and the practical details are further down.',
       },
       {
         type: 'video',
@@ -2741,6 +3775,10 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
+        text: 'The story is set in the early 1900s in Hanseong, the old name of Seoul, when Japan was taking the country step by step. Ae-shin fights with the **uibyeong** (의병), the righteous army: ordinary people, scholars and farmers who took up guns on their own.',
+      },
+      {
+        type: 'p',
         text: 'It comes from Kim Eun-sook, the writer of **Goblin**, with Lee Byung-hun and Kim Tae-ri in the lead roles. Twenty-four episodes, so start it on a weekend.',
       },
       {
@@ -2749,20 +3787,46 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "I watched it all. It's a bittersweet love story set in a sad time of Korean history.",
+        text: "I watched it all. It's a bittersweet love story set in a sad time of Korean history. The love story is slow and polite, almost no touching, and somehow that made it hurt more.",
       },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
       { type: 'h', text: 'Then visit the set', icon: 'classical_building' },
       {
         type: 'p',
-        text: 'You can stand where it was filmed. **Sunshine Studio** in Nonsan is the main open set, with the **Glory Hotel** from the story.',
+        text: 'You can stand where it was filmed. **Sunshine Studio** in Nonsan is the main open set, with the **Glory Hotel** from the story, modelled on the Sontag Hotel, an early Western-style hotel in Seoul.',
       },
       {
         type: 'p',
-        text: "I stopped at the set myself, on my way home from Jeonju.",
+        text: "The whole place is a small town of the early 1900s: tiled hanok, thatched houses, Japanese-style wooden houses, a tram and a copy of the old Jongno shopping street. The Glory Hotel shows highlight clips and props from the drama, with a café upstairs. One shop shows the actors' costumes and rents out period clothes, and there is a tailor's shop from the Apple TV+ series **Pachinko** too.",
       },
       {
         type: 'p',
-        text: "My K-drama map has it too, plus two more places where Mr. Sunshine was filmed.",
+        text: "I stopped at the set myself, on my way home from Jeonju. Walking down that street felt strange in a good way. I kept thinking of the scenes I had watched at home on the sofa. On the same way home I also stopped at Bear Tree Park in Sejong, so it was a long and happy day.",
+      },
+      {
+        type: 'table',
+        head: ['Sunshine Studio', 'Details'],
+        rows: [
+          ['Open', '10:00 to 18:00, last entry 17:30'],
+          ['Closed', '{red:Every Wednesday} (open when it falls on a public holiday)'],
+          ['Ticket', '₩15,000 for adults since 15 November 2026, bought at the gate (no booking)'],
+          ['Time needed', 'about one hour'],
+        ],
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Getting there without a car', icon: 'train' },
+      {
+        type: 'p',
+        text: 'Trains from Yongsan Station in Seoul stop at **Nonsan Station**. The studio is out in Yeonmu, the small town next to the army training camp, so from the station take a taxi. Show the driver the name **Seonsyain Seutyudio** (선샤인스튜디오), or call one with an app. [My taxi app post](https://koreatravelpath.com/blog/kakao-t-for-foreigners/) explains the one that works with a foreign card.',
+      },
+      {
+        type: 'p',
+        text: "Go on a weekday morning if you can, and don't pick a Wednesday. It is almost all outdoor streets, so in winter dress for the cold and wear warm shoes.",
+      },
+      {
+        type: 'p',
+        text: "My K-drama map has it too, plus two more places where Mr. Sunshine was filmed: the Hapcheon film park and the Choi Champan House village in Hadong.",
       },
       {
         type: 'route',
@@ -2772,7 +3836,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "It's sad, but I think it's worth every episode. Keep tissues close and start it on a free weekend.",
+        text: "It's sad, but I think it's worth every episode. Watch it first, then go and stand in front of the Glory Hotel.",
       },
     ],
   },
@@ -2780,16 +3844,16 @@ export const posts: Post[] = [
     id: '2026-11-06-1815',
     title: 'Puppy kindergarten in Korea: an entrance exam, a school bus and a class president',
     description:
-      'Korean puppy kindergartens test new pupils on "sit" and "wait", send a bus in the morning, mail a daily report home and now elect class presidents.',
+      'How Korean puppy kindergartens work: the entrance exam, the school bus, the daily report, what a month costs, the class president vote, and dog words.',
     teaser: 'Sit, wait, then run for class president.',
     icon: 'dog_face',
     date: '2026-11-06',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'PuppyKindergarten', 'KoreanDogs', 'PuppySchool', 'Jindo', 'ILiveAlone', 'KoreanCulture'],
+    keywords: ['PuppyKindergarten', 'DogDaycare', 'KoreanDogs', 'PuppySchool', 'Jindo', 'ILiveAlone', 'DogsInSeoul', 'KoreanCulture', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: 'In Korea, a lot of puppies go to school. Not a weekend obedience class: a proper **강아지 유치원** (gangaji yuchiwon), puppy kindergarten, with a teacher, a school bus and a note home every day.',
+        text: 'In Korea, a lot of puppies go to school. I mean a proper **gangaji yuchiwon** (강아지 유치원), puppy kindergarten, with a teacher, a school bus and a note home every day. Owners drop their dog off in the morning, or the bus picks it up, and it plays with other dogs until the evening.',
       },
       {
         type: 'p',
@@ -2799,11 +3863,10 @@ export const posts: Post[] = [
         type: 'img',
         src: 'dogschool-jindo-puppy.jpg',
         alt: 'A fluffy cream-coloured Jindo puppy lying on a blanket, looking straight at the camera with its tongue out',
-        caption: 'A 진돗개 (Jindotgae) puppy, Korea\'s own breed. Future applicant, nervous about "wait".',
+        caption: 'A Jindotgae (진돗개) puppy, Korea\'s own breed. Future applicant, nervous about "wait".',
         href: 'https://commons.wikimedia.org/wiki/File:Jindo_puppy.jpg',
         credit: { author: 'beethoven_e', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/' },
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', text: 'The entrance exam', icon: 'memo' },
       {
@@ -2812,7 +3875,11 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'Pass, and the day looks very familiar. A bus collects the pupils in the morning. Owners get an [알림장](https://www.google.com/search?tbm=isch&q=%EA%B0%95%EC%95%84%EC%A7%80%20%EC%9C%A0%EC%B9%98%EC%9B%90%20%EC%95%8C%EB%A6%BC%EC%9E%A5) (allimjang), a daily note with photos: what they ate, who they played with and how the toilet went. Some schools hold sports days and a midterm-style review twice a year.',
+        text: 'Some schools are strict. One kindergarten in Gangnam scores ten tasks out of 100 points, from basic commands to waiting for a treat and getting along with other dogs. Under 60 points, no place. The schools say it is about safety, after a few bad bites at dog daycares made the news.',
+      },
+      {
+        type: 'p',
+        text: 'Pass, and the day looks very familiar. A bus collects the pupils in the morning. Owners get an [allimjang](https://www.google.com/search?tbm=isch&q=%EA%B0%95%EC%95%84%EC%A7%80%20%EC%9C%A0%EC%B9%98%EC%9B%90%20%EC%95%8C%EB%A6%BC%EC%9E%A5) (알림장), a daily note with photos: what they ate, who they played with and how the toilet went. Some schools hold sports days and a midterm-style review twice a year.',
       },
       {
         type: 'p',
@@ -2823,6 +3890,21 @@ export const posts: Post[] = [
         id: 'yrQIlFhhjsM',
         title: 'Puppies enjoy nap time in the dog kindergarten, SBS TV Animal Farm',
         caption: 'Nap time at a puppy kindergarten. Video: SBS TV Animal Farm on YouTube.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', text: 'What a month costs', icon: 'money_bag' },
+      {
+        type: 'p',
+        text: "It isn't cheap. The Korea Consumer Agency found owners spend about ₩255,000 a month per dog at a puppy kindergarten. That is more than the average Seoul family spends each month on a child's preschool.",
+      },
+      {
+        type: 'p',
+        text: "A Seoul city survey came to a similar number for small dogs, about ₩250,000 a month, and about ₩340,000 for big ones. The city also warned that more than a third of the places it checked gave no refund if you stop halfway, so read the contract first.",
+      },
+      {
+        type: 'p',
+        text: 'Why all this? Most Korean owners call their pet family, and on one big shopping site, pet strollers now outsell baby strollers.',
       },
       { type: 'space' },
       { type: 'h', text: 'Vote for me, woof', icon: 'ballot_box_with_ballot' },
@@ -2838,17 +3920,33 @@ export const posts: Post[] = [
         type: 'img',
         src: 'dogschool-donggyeongi-puppies.jpg',
         alt: 'Two puppies standing on grass, one brindle and one white, both with their tongues out',
-        caption: 'Two 동경이 (Donggyeongi) puppies, a short-tailed Korean breed. Clearly running on a joint ticket.',
+        caption: 'Two Donggyeongi (동경이) puppies, a short-tailed Korean breed. Clearly running on a joint ticket.',
         href: 'https://commons.wikimedia.org/wiki/File:Two_Puppy_Donggyeongi.jpg',
         credit: { author: 'Korea Heritage Service', license: 'KOGL Type 1', licenseUrl: 'https://www.kogl.or.kr/info/licenseType1.do' },
       },
       {
         type: 'p',
-        text: 'Why all this? Most Korean owners call their pet family, and on one big shopping site, pet strollers now outsell baby strollers.',
+        text: "I really like the daily photo report on what the puppy ate and who it played with. I think I would fail the \"wait\" test myself.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Dogs you will meet in Seoul', icon: 'person_walking' },
+      {
+        type: 'p',
+        text: "Even on a short trip you'll see how loved these dogs are. Small dogs ride in strollers through parks and shopping streets, and some cafés put a sign on the door to say dogs are welcome. In public places a dog's lead has to be 2 metres or shorter, so people keep them close on busy pavements.",
+      },
+      {
+        type: 'table',
+        head: ['Korean', 'Meaning'],
+        rows: [
+          ['ballyeogyeon (반려견)', 'companion dog, the polite word'],
+          ['daengdaengi (댕댕이)', 'doggo, the cute slang'],
+          ['aegyeon dongban ganeung (애견 동반 가능)', 'dogs welcome, on a shop or café door'],
+          ['manjyeodo dwaeyo (만져도 돼요)?', 'can I pet it?'],
+        ],
       },
       {
         type: 'p',
-        text: "I really like the daily photo report on what the puppy ate and who it played with. I think I would fail the \"wait\" test myself.",
+        text: 'Always ask before you pet one, and let the dog sniff your hand first.',
       },
     ],
   },
@@ -2856,12 +3954,12 @@ export const posts: Post[] = [
     id: '2026-11-06-0547',
     title: 'Is Daiso skincare in Korea actually good?',
     description:
-      'Is Daiso skincare in Korea any good? Some of it. How to spot the trusted K-beauty brands that make Daiso-only lines, and where to shop them.',
+      'Is Daiso skincare in Korea any good? Some of it. Which trusted K-beauty brands make Daiso-only lines for ₩1,000 to ₩5,000, and how to shop them in Seoul.',
     teaser: "Some of it. Here's how to tell.",
     icon: 'lipstick',
     date: '2026-11-06',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'KBeauty', 'Daiso', 'KoreanSkincare', 'SeoulShopping', 'Myeongdong'],
+    keywords: ['KoreaTravel', 'KBeauty', 'Daiso', 'DaisoSkincare', 'KoreanSkincare', 'SeoulShopping', 'Myeongdong', 'KBeautyHaul'],
     body: [
       {
         type: 'p',
@@ -2869,11 +3967,11 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "So, is it actually any good? Honest answer: some of it. Some of it is just cheap.",
+        text: "So, is it actually any good? Honest answer: some of it. The small lines that well-known Korean brands make just for Daiso are worth trying. Every cosmetic there costs between **₩1,000 and ₩5,000**, so the risk is small. The no-name jars are more of a gamble.",
       },
       {
         type: 'p',
-        text: "I go to Daiso often myself. It's everywhere, and it has most things I need.",
+        text: "I go to Daiso often myself. It's everywhere, and it has most things I need. I usually go in for one thing, like hangers or a phone cable, and come out with a basket.",
       },
       {
         type: 'img',
@@ -2887,7 +3985,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'lotion_bottle', text: 'Look for names you know' },
       {
         type: 'p',
-        text: "Every so often a brand Korea already trusts makes a little line just for Daiso. Those are the ones worth a look.",
+        text: "Every so often a brand Korea already trusts makes a little line just for Daiso. Those are the ones worth a look. There were only 7 beauty brands on the shelf at the end of 2022 and about 140 by late 2025, so there is a lot to choose from now.",
       },
       {
         type: 'p',
@@ -2895,11 +3993,15 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Since then more big names have come to the shelf: **Mamonde** from Amorepacific, **AHC**, **LG H&H**, **Tony Moly**, **Nature Republic**, Aekyung's **Luna** make-up, even the make-up artist **Jung Saem Mool**. Who is there changes, so half the fun is seeing who's new.",
+        text: "Since then more big names have come to the shelf: **Mamonde** from Amorepacific, **AHC**, **LG H&H**, **Tony Moly**, **Nature Republic**, Aekyung's **Luna** make-up, even the make-up artist **Jung Saem Mool**, whose Daiso line sold out as soon as it came out in January. Who is there changes, so half the fun is seeing who's new.",
       },
       {
         type: 'p',
-        text: "And the no-name jars? A Daiso official told reporters that most of its cosmetics come from big Korean labs like **Kolmar Korea** and **Cosmax**. I'd still be careful with a mystery jar. It could be good, or it could be a waste of money.",
+        text: "Tony Moly's Daiso brand, [Bonsep](https://www.google.com/search?tbm=isch&q=%EB%8B%A4%EC%9D%B4%EC%86%8C%20%EB%B3%B8%EC%85%89) (본셉), is one to look for. Its vitamin C and retinol ampoule kits cost ₩5,000, and so many people wait for them that they top the app's restock-alert list. Reports this year also put a VT sheet mask at ₩1,000 among the things foreign shoppers take home most.",
+      },
+      {
+        type: 'p',
+        text: "And the no-name jars? A Daiso official told reporters that most of its cosmetics come from big Korean labs like **Kolmar Korea** and **Cosmax**. I'd still be careful with a mystery jar. It could be good, or it could be a waste of money. Turn the box over: the small print on most boxes names the company behind it.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
@@ -2907,21 +4009,32 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          'The biggest Daiso is by **Myeongdong Station**: 12 floors, tax refund on site and staff who speak several languages. The queue for the lift is part of the experience.',
+          'The biggest Daiso is by **Myeongdong Station**: 12 floors, open 10:00 to 22:00, tax refund on site and staff who speak several languages. The queue for the lift is part of the experience.',
           '**Hongdae** has another big one near Hongik University Station, handy if you stay on that side of town.',
           'Almost nothing costs more than 5,000 won, so bring your passport for the tax refund once your basket adds up. [Our Olive Young post](https://koreatravelpath.com/blog/2026-11-01-2013/) explains how it works.',
-          "The famous ones sell out. Not on the shelf? Try the next branch; about 1,600 Daiso shops have a beauty corner.",
+          "The famous ones sell out. Not on the shelf? Try the next branch; about 1,600 Daiso shops have a beauty corner. The **Daiso Mall** app (in Korean) can show which branch near you still has an item.",
           'Patch-test anything tingly first if your skin is fussy.',
         ],
       },
       { type: 'space' },
+      { type: 'h', icon: 'speech_balloon', text: 'Signs and words in the shop' },
       {
-        type: 'p',
-        text: "Go for the names you know, and read the label on the back of the box. Leave the mystery jars for another day. It's a nice way to try a K-beauty trend before you buy the full bottle.",
+        type: 'table',
+        head: ['Word', 'Meaning'],
+        rows: [
+          ['pumjeol (품절)', 'sold out'],
+          ['jaeipgo (재입고)', 'back in stock'],
+          ['sinsangpum (신상품)', 'new product'],
+          ['igeo isseoyo? (이거 있어요?)', 'Do you have this? (show a photo)'],
+        ],
       },
       {
         type: 'p',
-        text: "Which brand would make you stop at the Daiso shelf? Tell me on the Contact page.",
+        text: "For mask packs I still go to Olive Young. I wait for their **1+1** events, buy one get one free, and stock up. For trying a new trend cheaply, Daiso is my first stop.",
+      },
+      {
+        type: 'p',
+        text: "Go for the names you know, and read the label on the back of the box. Leave the mystery jars for another day. It's a nice way to try a K-beauty trend before you buy the full bottle.",
       },
     ],
   },
@@ -2929,20 +4042,20 @@ export const posts: Post[] = [
     id: '2026-11-05-1817',
     title: 'Why Seoul\'s plain alleys look prettier than its palaces',
     description:
-      'Why plain Seoul alleys of red brick, wires and chili-pepper pots charm visitors more than the palaces, and where to see them before they go.',
+      'Why plain Seoul alleys of red brick, wires and chili-pepper pots charm visitors, and where to walk them: Haebangchon, the 108 Stairs, Huam-dong and Ihwa.',
     teaser: 'Nobody sells tickets for the best view in Seoul.',
     icon: 'houses',
     date: '2026-11-05',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'Seoul', 'SeoulAlleys', 'Haebangchon', 'HuamDong', 'RedBrick'],
+    keywords: ['SeoulAlleys', 'Haebangchon', 'HuamDong', '108Stairs', 'IhwaMuralVillage', 'RedBrick', 'Seoul', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "Visitors keep saying it, and I agree: the most Korean thing in Seoul is not a palace. It's a plain uphill **골목** (golmok), an alley, with red brick houses, a tangle of wires and a scooter parked by a door.",
+        text: "Visitors keep saying it, and I agree: the most Korean thing in Seoul is not a palace. It's a plain uphill **golmok** (골목), an alley, with red brick houses, a tangle of wires and a scooter parked by a door.",
       },
       {
         type: 'p',
-        text: "Koreans walk past these alleys every day without looking up. Nobody built them for tourists, and I think that's the charm.",
+        text: "Koreans walk past these alleys every day without looking up. Nobody built them for tourists, and I think that's the charm. They cost nothing, and you can walk them at any hour.",
       },
       {
         type: 'img',
@@ -2952,7 +4065,6 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:Haebangchon_itaewon_alley.jpg',
         credit: { author: 'Sgroey', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0' },
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', text: 'Red brick, flat roofs', icon: 'brick' },
       {
@@ -2969,12 +4081,15 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'Look down, too. Chili peppers and lettuce grow in old [styrofoam boxes](https://www.google.com/search?tbm=isch&q=%EC%8A%A4%ED%8B%B0%EB%A1%9C%ED%8F%BC%20%ED%85%83%EB%B0%AD%20%EA%B3%A8%EB%AA%A9) and red [고무대야](https://www.google.com/search?tbm=isch&q=%EA%B3%A0%EB%AC%B4%EB%8C%80%EC%95%BC%20%ED%85%83%EB%B0%AD) (gomu daeya), rubber basins. Round mirrors hang at blind corners so cars and grandmas see each other coming.',
+        text: 'Look down, too. Chili peppers and lettuce grow in old [styrofoam boxes](https://www.google.com/search?tbm=isch&q=%EC%8A%A4%ED%8B%B0%EB%A1%9C%ED%8F%BC%20%ED%85%83%EB%B0%AD%20%EA%B3%A8%EB%AA%A9) and red [gomu daeya](https://www.google.com/search?tbm=isch&q=%EA%B3%A0%EB%AC%B4%EB%8C%80%EC%95%BC%20%ED%85%83%EB%B0%AD) (고무대야), rubber basins. Round mirrors hang at blind corners so cars and grandmas see each other coming.',
       },
       {
         type: 'p',
         text: 'At night the alleys stay lit, which surprises visitors from cities where back streets feel risky. One night photo of a plain alley got more than 400,000 likes.',
       },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', text: 'The alley from Reply 1988', icon: 'clapper_board' },
       {
         type: 'p',
         text: 'The alley is a K-drama star, too. **Reply 1988** is set in one lane in Ssangmun-dong, and its sweetest night has no couple in it: Deok-sun\'s dad surprises her with a birthday cake of her own.',
@@ -2985,21 +4100,47 @@ export const posts: Post[] = [
         title: 'Reply 1988, Deok-sun\'s birthday cake from her dad',
         caption: 'Deok-sun\'s dad and a cake of her own. Video: Reply 1988 (tvN), uploaded by Mez\'s Fav on YouTube.',
       },
-      { type: 'space' },
-      { type: 'h', text: 'Go before they\'re gone', icon: 'person_walking' },
       {
         type: 'p',
-        text: "Many of these hills are waiting for **redevelopment**, and when it comes, the brick houses make way for apartment towers. The rooftop gardens go with them.",
+        text: "I watched every episode. I still remember the songs from the university song festival, the singers and dance groups, the snacks and the TV ads. Watching it brought all of that back.",
       },
       {
         type: 'p',
-        text: "Real families live here, so keep your voice low and your camera away from windows. A good hill to start with is **해방촌** (Haebangchon), with **후암동** (Huam-dong) right next door.",
+        text: "Fans should know one thing: that alley was a set, built in **Uijeongbu** and taken down after the show. There is no set to visit. The real lanes in the next section are the closest you'll get. I wrote more about the show in [my Reply 1988 post](https://koreatravelpath.com/blog/2026-11-22-1755/).",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Where to walk them', icon: 'person_walking' },
+      {
+        type: 'p',
+        text: "A good hill to start with is **Haebangchon** (해방촌). Take subway line 6 to **Noksapyeong**, exit 2, and walk about five minutes uphill. Or take the small green village bus **Yongsan 02** from Sookmyung Women's University Station to the Haebangchon five-way junction.",
+      },
+      {
+        type: 'p',
+        text: "Right next door, the **108 Stairs** run down into **Huam-dong** (후암동). A free sloping lift runs beside the steps and carries 15 people, so you can ride up and walk down. Huam-dong has old houses, steep lanes, murals and a small market.",
+      },
+      {
+        type: 'p',
+        text: "On the other side of town, the [Ihwa mural village](https://www.google.com/search?tbm=isch&q=%EC%9D%B4%ED%99%94%EB%A7%88%EC%9D%84%20%EB%B2%BD%ED%99%94) (이화마을) climbs up to **Naksan Park**, 10 to 15 minutes uphill from **Hyehwa Station** (line 4), exit 2. Some famous murals were painted over by residents, but many remain. When I lived in Seoul I walked there often with my best friend. The night view from the top is really soothing. It calms my heavy mind when I have worries.",
+      },
+      {
+        type: 'p',
+        text: "Go in the late afternoon and stay until the lights come on. That's when the rooftops glow and the lanes go quiet.",
       },
       {
         type: 'route',
         cityId: 'seoul',
         pathId: 'haebangchon-evening',
         text: 'Our Haebangchon evening walk: the 108 Stairs, the market alleys and rooftop-level views over Yongsan.',
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Go before they\'re gone', icon: 'building_construction' },
+      {
+        type: 'p',
+        text: "Many of these hills are waiting for **redevelopment**, and when it comes, the brick houses make way for apartment towers. The rooftop gardens go with them. Parts of Huam-dong and of the hill around Haebangchon were picked for the city's fast-track redevelopment in the last two years.",
+      },
+      {
+        type: 'p',
+        text: "Real families live here, so keep your voice low and your camera away from windows. In Ihwa, signs on the steps ask you to whisper.",
       },
       {
         type: 'p',
@@ -3011,20 +4152,24 @@ export const posts: Post[] = [
     id: '2026-11-05-0437',
     title: 'KPop Demon Hunters in Seoul: the places are real, the stadium is not',
     description:
-      'Where KPop Demon Hunters happens in real Seoul: the Naksan city wall, the Bukchon roofs, Namsan Tower, uncut gimbap and a tiger badge that sells out.',
+      'Is the KPop Demon Hunters stadium real? The opening one is Seoul Olympic Stadium, the Namsan one is not. Visit Naksan, Bukchon and Namsan by subway.',
     teaser: 'Bring gimbap. Do not climb the roofs.',
     icon: 'tiger_face',
     date: '2026-11-05',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'KPopDemonHunters', 'Seoul', 'NaksanPark', 'Bukchon', 'NSeoulTower', 'Gimbap'],
+    keywords: ['KPopDemonHunters', 'KPopDemonHuntersLocations', 'SeoulOlympicStadium', 'NaksanPark', 'Bukchon', 'NSeoulTower', 'NationalMuseumOfKorea', 'Gimbap', 'Seoul', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "**KPop Demon Hunters** won two Oscars this year, and the best news for fans is that most of it happens in real Seoul. You can visit the places for the price of a subway ride.",
+        text: "**KPop Demon Hunters** won two Oscars this year, and the best news for fans is that most of it happens in real Seoul. You can visit nearly all the places for the price of a subway ride.",
       },
       {
         type: 'p',
-        text: "Not all of it is real, though. In the film, the big final concert happens in a stadium under **Namsan Tower**. The real tower has a cable car, a lot of love padlocks and no stadium.",
+        text: "I haven't watched the whole film yet. I've only seen the trailer and the music videos, but even from those I could spot places I know well.",
+      },
+      {
+        type: 'p',
+        text: "Not all of it is real, though. The stadium Huntrix skydive into at the start, for \"How It's Done\", is the real **Seoul Olympic Stadium** in Jamsil, built for the 1988 Games. The big final concert happens in a stadium under **Namsan Tower**, and that one is made up. The real tower has a cable car, a lot of love padlocks and no stadium.",
       },
       {
         type: 'img',
@@ -3039,11 +4184,19 @@ export const posts: Post[] = [
       { type: 'h', text: 'The date course', icon: 'night_with_stars' },
       {
         type: 'p',
-        text: "Rumi and Jinu's night talk happens on the **Seoul City Wall** at **낙산공원** (Naksan Gongwon), Naksan Park. The wall glows yellow after dark and the park never closes, so you can go as late as you like. Readers of a Korean newspaper voted it the film spot they most want to visit.",
+        text: "Rumi and Jinu's night talk happens on the **Seoul City Wall** at **Naksan Park** (낙산공원). The wall glows yellow after dark and the park never closes, so you can go as late as you like. Readers of a Korean newspaper voted it the film spot they most want to visit.",
       },
       {
         type: 'p',
-        text: 'In **북촌** (Bukchon) they sing on the hanok rooftops. Real families live under those roofs, so admire them from the street.',
+        text: 'From **Hyehwa Station** (line 4), take exit 2 and walk uphill through the theatre streets for about ten minutes. Fans come for the scene where the two sing "Free", and then just walk along the wall and look at the city lights.',
+      },
+      {
+        type: 'p',
+        text: "I used to walk this wall often when I lived in Seoul, with my best friend. The night view is really calm. When my mind was heavy, it always helped.",
+      },
+      {
+        type: 'p',
+        text: 'In **Bukchon** (북촌) they sing on the hanok rooftops. Real families live under those roofs, so admire them from the street. Get off at **Anguk Station** (line 3) and walk uphill. The busiest lane, Bukchon-ro 11-gil, is open to visitors only from 10:00 to 17:00. {red:At other times it is residents only}, with a ₩100,000 fine.',
       },
       {
         type: 'video',
@@ -3060,18 +4213,32 @@ export const posts: Post[] = [
         credit: { author: 'Bgag', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/' },
       },
       { type: 'space' },
+      { type: 'h', text: 'Namsan Tower and the stadium', icon: 'cityscape_at_dusk' },
+      {
+        type: 'p',
+        text: 'Namsan Tower is where the Saja Boys sing "Your Idol" and where the final fight happens. Walking up through the park costs nothing. The cable car runs from 10:00 to 23:00 and costs ₩15,000 return for adults. You can also take the Namsan bus 01 from **Chungmuro Station** (lines 3 and 4) exit 2, or **Dongguk University Station** (line 3) exit 6.',
+      },
+      {
+        type: 'p',
+        text: 'The observatory at the top has its own ticket, about ₩29,000 for adults. Couples hang padlocks on the fences outside it, and locals say sunset is the best time to go up.',
+      },
+      {
+        type: 'p',
+        text: "And Huntrix's stadium in Jamsil? You can't go in this winter. It is {red:closed for remodelling}, and from the 2027 baseball season it becomes the shared home ground of the LG Twins and the Doosan Bears while a new dome is built next door.",
+      },
+      { type: 'space' },
       { type: 'h', text: 'Snacks and souvenirs', icon: 'convenience_store' },
       {
         type: 'p',
-        text: "Rumi eats her [김밥](https://www.google.com/search?tbm=isch&q=%ED%86%B5%EA%B9%80%EB%B0%A5) (gimbap) [whole, uncut](https://www.google.com/search?tbm=isch&q=KPop%20Demon%20Hunters%20Rumi%20gimbap). Korean convenience stores now sell uncut rolls, and CU, the biggest chain, said sales to foreign customers jumped 185% after the film.",
+        text: "Rumi eats her [gimbap](https://www.google.com/search?tbm=isch&q=%ED%86%B5%EA%B9%80%EB%B0%A5) (김밥) [whole, uncut](https://www.google.com/search?tbm=isch&q=KPop%20Demon%20Hunters%20Rumi%20gimbap). Korean convenience stores now sell uncut rolls, and CU, the biggest chain, said sales to foreign customers jumped 185% after the film. For how to heat and eat things inside the shop, see [my convenience store post](https://koreatravelpath.com/blog/2026-11-09-2255/).",
       },
       {
         type: 'p',
-        text: "Derpy the tiger and Sussie the magpie come from old folk paintings of a [까치호랑이](https://www.google.com/search?tbm=isch&q=%EA%B9%8C%EC%B9%98%ED%98%B8%EB%9E%91%EC%9D%B4) (kkachi-horangi), a tiger with a magpie. The **National Museum of Korea** sells a badge of the pair that sold out in 20 minutes last summer, with people queuing before opening. The museum is free, but the badge is hard to get.",
+        text: "Derpy the tiger and Sussie the magpie come from old folk paintings of a [kkachi-horangi](https://www.google.com/search?tbm=isch&q=%EA%B9%8C%EC%B9%98%ED%98%B8%EB%9E%91%EC%9D%B4) (까치호랑이), a tiger with a magpie. The **National Museum of Korea** sells a badge of the pair. In the summer the film came out it sold out in 20 minutes, with people queuing before opening. The museum is free, but the badge is hard to get.",
       },
       {
         type: 'p',
-        text: "And Huntrix's stadium in Jamsil? {red:Closed for remodelling}, due to reopen in December.",
+        text: 'From **Ichon Station** (line 4), exit 2, a covered walkway with a moving floor takes you almost to the door. The museum opens at 09:30 and closes at 17:30, or 21:00 on Wednesdays and Saturdays. It is {red:closed on 1 January, Seollal and Chuseok}, and the indoor galleries are {red:closed on Monday 7 December}.',
       },
       {
         type: 'route',
@@ -3095,20 +4262,20 @@ export const posts: Post[] = [
     id: '2026-11-04-1852',
     title: 'Busan fireworks: skip the seat, bring the chicken',
     description:
-      'The Busan Fireworks Festival lights up the Gwangan Bridge for one hour this Saturday. The beach is free, the seats are not, and locals bring 치맥 (chimaek).',
-    teaser: 'We watched last year\'s on a laptop in Berlin.',
+      'When is the next Busan Fireworks Festival? How it works at Gwangalli, seat prices, the subway, and the free Saturday drone show you can see all year.',
+    teaser: 'I watched it on a YouTube live, far from the sand.',
     icon: 'fireworks',
     date: '2026-11-04',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'Busan', 'BusanFireworksFestival', 'Gwangalli', 'GwanganBridge', 'Chimaek'],
+    keywords: ['BusanFireworksFestival', 'BusanFireworks2027', 'Gwangalli', 'GwanganBridge', 'GwangalliDroneShow', 'Chimaek', 'Busan', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: 'Last year I watched the Busan fireworks on a YouTube live in Berlin. A waterfall of fire poured off the Gwangan Bridge, and G-Dragon came out of the speakers.',
+        text: 'I watched the Busan fireworks on a YouTube live in Berlin. A waterfall of fire poured off the Gwangan Bridge, and G-Dragon came out of the speakers. Next time I\'d love to be on the sand.',
       },
       {
         type: 'p',
-        text: "This Saturday it happens again. This time I'd love to be on the sand.",
+        text: "This year's festival was on **Saturday 7 November**, and the date of the next one isn't out yet. It is usually on a Saturday in November, so plan for November 2027. Until then, the bridge has a smaller show every Saturday night.",
       },
       {
         type: 'img',
@@ -3118,26 +4285,34 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:The_Busan_International_Fireworks_Festival.jpg',
         credit: { author: 'Busan Metropolitan City', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0' },
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', text: 'One hour, one bridge', icon: 'fireworks' },
       {
         type: 'p',
-        text: '**Gwangalli Beach** (광안리, Gwangalli) is a long curve of sand with a 7 km bridge lit in colour across the whole bay. On Saturday, from 19:00, the bridge becomes the stage: a guest show from China first, then Busan\'s own, then the finale.',
+        text: '**Gwangalli Beach** (광안리) is a long curve of sand with a 7 km bridge lit in colour across the whole bay. On festival night, from 19:00, the bridge becomes the stage for one hour: a guest show from abroad first, then Busan\'s own, then the finale. This year the guest show came from China, and fire poured off the bridge like a waterfall again.',
       },
       {
         type: 'p',
-        text: "Last year 1.17 million people came. That's as many people as a whole city, on one beach.",
+        text: "More than a million people come, about 1.2 million this year by the city's count. That's as many people as a whole city, on one beach. Igidae and Dongbaek Island are official viewing spots too, with a side view of the bridge.",
       },
+      {
+        type: 'p',
+        text: "Recent festivals were on 9 November, 15 November and 7 November, all Saturdays. The first Saturday of November 2027 is the 6th, but that's my guess, not a date.",
+      },
+      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', text: 'Seat or sand?', icon: 'poultry_leg' },
       {
         type: 'p',
-        text: "There are paid seats: ₩70,000 for a chair, ₩100,000 for a chair with a table, and you have to be sitting in it by 18:00 or they can turn you away. I think those are for tourists.",
+        text: "There are paid seats: ₩70,000 for a chair, ₩100,000 for a chair with a table. Entry opens at 15:00, and {red:if you're not in your seat by 18:00 they can turn you away, with no refund}. I think those are for tourists.",
       },
       {
         type: 'p',
-        text: 'Locals come in the afternoon with a mat, a box of fried chicken and a can of beer. The combination has its own word, **치맥** (chimaek), chicken plus maekju (beer), and a beach at sunset is where it tastes best. The sand is free, and so is the side view from Igidae and Dongbaek Island if the beach is already full.',
+        text: 'Locals come in the afternoon with a mat, a box of fried chicken and a can of beer. The combination has its own word, **chimaek** (치맥), chicken plus maekju (맥주), beer, and a beach at sunset is where it tastes best. The sand is free.',
+      },
+      {
+        type: 'p',
+        text: 'To order, say **banban juseyo** (반반 주세요), "half and half, please", and you get [banban chicken](https://www.google.com/search?tbm=isch&q=%EB%B0%98%EB%B0%98%EC%B9%98%ED%82%A8) (반반치킨): half plain fried, half in sweet red sauce. {red:Smoking is banned on the sand}, with a ₩50,000 fine.',
       },
       {
         type: 'img',
@@ -3148,14 +4323,24 @@ export const posts: Post[] = [
         credit: { author: 'RedMosQ', license: 'Public domain', licenseUrl: 'https://commons.wikimedia.org/wiki/File:Busan_Firework_Festival_2008-1.jpg' },
       },
       { type: 'space' },
-      { type: 'h', text: 'If you miss Saturday', icon: 'bridge_at_night' },
+      { type: 'h', text: 'The drone show every Saturday', icon: 'bridge_at_night' },
       {
         type: 'p',
-        text: "The bridge does not go dark for the rest of the year. Every Saturday a swarm of drones draws pictures over the water, free, at 19:00 and 21:00 in winter.",
+        text: "The bridge does not go dark for the rest of the year. Every Saturday a swarm of [drones](https://www.google.com/search?tbm=isch&q=%EA%B4%91%EC%95%88%EB%A6%AC%20%EB%93%9C%EB%A1%A0%EC%87%BC) draws pictures over the water, free. From October to February the shows are at **19:00 and 21:00**, from March to September at 20:00 and 22:00, about 12 minutes each. {red:Rain or strong wind can cancel a show}, usually with notice the day before or on the day.",
       },
       {
         type: 'p',
-        text: 'One warning for the big night: afterwards, Gwangan Station is a wall of people. Walk one stop further to Geumnyeonsan and you will be on a train while the others are still queuing.',
+        text: "On New Year's Eve last year, a countdown party on the beach ended at midnight with 2,500 drones over the bay. This year's plan isn't announced yet, but it's worth checking if you're in Busan for the New Year.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Getting there and away', icon: 'metro' },
+      {
+        type: 'p',
+        text: "Take Busan subway **line 2**, the same line as Haeundae. Get off at **Gwangan**, exit 3 or 5, or at **Geumnyeonsan**, exit 1 or 3, about seven minutes' walk from the beach.",
+      },
+      {
+        type: 'p',
+        text: 'One warning for festival night: afterwards, Gwangan Station is a wall of people. Walk one stop further to Geumnyeonsan and you will be on a train while the others are still queuing. The bridge is closed to cars that evening, and many buses stop running nearby, so the subway is the way home.',
       },
       {
         type: 'route',
@@ -3165,32 +4350,36 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Skip the seat, buy the chicken, and be on the sand before the sun goes down.",
+        text: "Skip the seat, buy the chicken, and be on the sand before the sun goes down. If you miss the festival, come on a Saturday for the drones.",
       },
     ],
   },
   {
     id: '2026-11-03-1842',
-    title: 'Gyeongju in autumn: hanbok by day, a glowing bridge by night',
+    title: 'Gyeongju in autumn and winter: hanbok by day, a glowing bridge by night',
     description:
-      'Gyeongju in autumn: rent a 한복 (hanbok), walk the royal tombs and Hwangnidan-gil, then watch the bridge and palace pond light up at night.',
+      'Gyeongju in autumn and winter: rent a hanbok, walk the royal tombs and Hwangnidan-gil, see the bridge and Wolji pond lit up, with hours and trains from Seoul.',
     teaser: 'The town works two shifts.',
     icon: 'fallen_leaf',
     date: '2026-11-03',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'Gyeongju', 'Hanbok', 'KoreaAutumn', 'GyeongjuNightView', 'Silla'],
+    keywords: ['KoreaTravel', 'Gyeongju', 'GyeongjuAutumn', 'GyeongjuWinter', 'Hanbok', 'GyeongjuNightView', 'Woljeonggyo', 'Silla'],
     body: [
       {
         type: 'p',
-        text: 'Gyeongju works two shifts. By day, you put on a hanbok (한복), stand in front of a grassy hill and make a friend take sixty photos. By night, a whole bridge turns orange.',
+        text: 'Gyeongju works two shifts. By day, you put on a **hanbok** (한복), stand in front of a grassy hill and make a friend take sixty photos. By night, a whole bridge turns orange.',
       },
       {
         type: 'p',
-        text: 'This was the capital of the Silla kingdom for nearly a thousand years. That grassy hill is a king\'s tomb. Nobody here finds that strange.',
+        text: "Autumn is the famous season, but the lights and the tombs are there all year, so winter works too.",
       },
       {
         type: 'p',
-        text: "I first came here as a high-school student on a school trip. Most Korean students do.",
+        text: "This was the capital of the **Silla** kingdom for nearly a thousand years. That grassy hill is a king's tomb. Nobody here finds that strange.",
+      },
+      {
+        type: 'p',
+        text: "I first came here as a high-school student on a **suhak yeohaeng** (수학여행), a school trip. Most Korean students do. I remember the big bus, our teacher counting us again and again, and how little I cared about kings back then.",
       },
       {
         type: 'img',
@@ -3200,12 +4389,11 @@ export const posts: Post[] = [
         href: 'https://commons.wikimedia.org/wiki/File:Illuminated_Woljeonggyo_Bridge_at_blue_hour_in_Gyeongju_South_Korea.jpg',
         credit: { author: 'Basile Morin', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0' },
       },
-      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', text: 'Day shift: hanbok and tombs', icon: 'camera_with_flash' },
       {
         type: 'p',
-        text: "Hanbok rental shops cluster around **Hwangnidan-gil** (황리단길), the café and gift-shop street in old hanok-style buildings, and near the tomb park. You rent by the hour, and one guide says two hours is plenty. Pick a colour that stands out against green grass, like pink.",
+        text: "Hanbok rental shops cluster around **Hwangnidan-gil** (황리단길), the café and gift-shop street in old hanok-style buildings, and near the tomb park. You rent by the hour, and one guide says two hours is plenty. Pick a bright colour like pink, so you stand out against the grass, green in autumn and brown in winter.",
       },
       {
         type: 'img',
@@ -3217,29 +4405,22 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'Then wander through **Daereungwon** (대릉원), a park of 23 royal tomb mounds. One of them, Cheonmachong, is open, so you can actually walk inside a tomb.',
+        text: 'Then wander through **Daereungwon** (대릉원), a park of 23 royal tomb mounds. The park itself is free. One of the tombs, **Cheonmachong** (천마총), is open, so you can actually walk inside a tomb for 3,000 won.',
       },
       {
         type: 'p',
-        text: 'Snack as you go: [십원빵](https://www.google.com/search?tbm=isch&q=%EC%8B%AD%EC%9B%90%EB%B9%B5) (sibwon-ppang), the little 10-won bread the street is known for.',
+        text: 'Snack as you go: [sibwon-ppang](https://www.google.com/search?tbm=isch&q=%EC%8B%AD%EC%9B%90%EB%B9%B5) (십원빵), the little 10-won bread the street is known for.',
       },
-      { type: 'space' },
-      { type: 'h', text: 'The newer spots', icon: 'sparkles' },
       {
         type: 'p',
-        text: 'The old railway station is now an exhibition space, Gyeongju Culture Center 1918, with a retro photo corner out front. And the OAR Museum is a new art museum whose big glass window frames the tomb mounds like a painting. It is {red:closed on Tuesdays}.',
+        text: 'The old railway station is now an exhibition space, **Gyeongju Culture Center 1918**, with a retro photo corner out front. The new **OAR Museum** has a big glass window that frames the tomb mounds like a painting.',
       },
-      { type: 'space' },
-      { type: 'h', text: 'Are the leaves out yet?', icon: 'maple_leaf' },
-      {
-        type: 'p',
-        text: 'Forecasts put Gyeongju\'s peak in early to mid November. The ginkgo spots go first, and Bulguksa temple is forecast around 10 November. These are forecasts, not a promise, so look at a fresh photo before you book.',
-      },
+      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', text: 'Night shift: the lights', icon: 'night_with_stars' },
       {
         type: 'p',
-        text: 'After dark, **Woljeonggyo Bridge** and **Wolji pond** light up, and both are open until 22:00. By day you cross the river on stepping stones. At night you walk over the bridge itself, which is the better deal.',
+        text: 'After dark, **Woljeonggyo Bridge** and **Wolji pond** light up, and both are open until 22:00 every day of the year. By day you cross the river on stepping stones. At night you walk over the bridge itself, which is the better deal.',
       },
       {
         type: 'img',
@@ -3259,11 +4440,55 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Get to Wolji for sunset. The sky turns pink and purple, then the lights come on one by one and the halls mirror in the water. Many call it the best night view in Gyeongju. The old star-watching tower, Cheomseongdae, also gets a media-art show projected onto it at night, so check the time.",
+        text: "Get to Wolji for sunset. The sky turns pink and purple, then the lights come on one by one and the halls mirror in the water. Many call it the best night view in Gyeongju.",
       },
       {
         type: 'p',
-        text: 'From Seoul, take the KTX-Eum from Cheongnyangni Station to Gyeongju Station, or the KTX from Seoul Station to Singyeongju Station. Check the timetable, and give it two days.',
+        text: "In winter the sun sets a little after five, so you get the lights early and still have time for dinner. Wear gloves, because your phone stays out the whole time.",
+      },
+      {
+        type: 'p',
+        text: 'The old star-watching tower, **Cheomseongdae** (첨성대), also gets a media-art show projected onto it. The city lists three shows a night, at 18:30, 19:30 and 20:30, each about seven minutes long. The schedule runs "until further notice", so check it first.',
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Autumn leaves, and Gyeongju in winter', icon: 'maple_leaf' },
+      {
+        type: 'p',
+        text: "The leaves usually peak in early to mid November. The ginkgo spots go first, and **Bulguksa** (불국사) temple peaks a little later. Look at a fresh photo before you book.",
+      },
+      {
+        type: 'p',
+        text: "From late November it is a quiet winter town with thinner crowds. Mornings are cold, so I would start indoors and save the walking for the afternoon light.",
+      },
+      {
+        type: 'table',
+        head: ['Place', 'Hours and price'],
+        rows: [
+          ['Donggung Palace and Wolji Pond', '09:00 to 22:00, last entry 21:30, 3,000 won'],
+          ['Woljeonggyo Bridge', '09:00 to 22:00, free'],
+          ['Daereungwon', '09:00 to 22:00, free; Cheonmachong 3,000 won'],
+          ['National Museum of Gyeongju', '10:00 to 18:00, free'],
+          ['OAR Museum', '10:00 to 19:00, {red:closed on Tuesdays}'],
+          ['Gyeongju Culture Center 1918', '10:00 to 18:00, {red:closed Mondays, 1 January, Seollal and Chuseok}'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'The **National Museum of Gyeongju**, free and warm, is my pick for a grey morning.',
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Getting there from Seoul', icon: 'train' },
+      {
+        type: 'p',
+        text: 'Both trains stop at **Gyeongju Station**, the KTX station outside town. Older guides and some booking sites still call it **Singyeongju** (신경주). Take the KTX from Seoul Station, about two to two and a half hours, or the KTX-Eum from Cheongnyangni Station, about three hours and cheaper, with only a few trains a day.',
+      },
+      {
+        type: 'p',
+        text: "From the station, city buses 50, 60, 61 and 70 go into the centre. Get off near **Seorabeol Intersection** (서라벌사거리) and walk about ten minutes to Hwangnidan-gil. By taxi, show the driver **Hwangnidan-gil** (황리단길) written in Korean.",
+      },
+      {
+        type: 'p',
+        text: 'Give it two days, one of them for Bulguksa by bus or taxi.',
       },
       {
         type: 'route',
@@ -3281,12 +4506,12 @@ export const posts: Post[] = [
     id: '2026-11-03-0119',
     title: 'Why do Koreans drink iced coffee in the snow?',
     description:
-      'Why Koreans order iced americano all winter: what 얼죽아 (eol-juk-a) means, plus the two words that get you an iced or a hot one.',
+      'Why Koreans order iced americano all winter: what eol-juk-a means, the real reasons, what a cup costs and how to order iced or hot in Korean.',
     teaser: 'Yes, the cup still has ice in it.',
     icon: 'ice_cube',
     date: '2026-11-03',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'IcedAmericano', 'KoreanCafe', 'KoreanSlang', 'KoreanCulture'],
+    keywords: ['IcedAmericano', 'Eoljuka', 'KoreanCafe', 'KoreanCoffee', 'KoreanSlang', 'KoreaWinter', 'KoreanCulture', 'KoreaTravel'],
     body: [
       {
         type: 'p',
@@ -3294,13 +4519,16 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Yes, it's iced coffee.",
+        text: "Yes, it's iced coffee. Koreans drink iced americano all year, and winter doesn't stop them.",
       },
       {
         type: 'p',
-        text: 'Welcome to **얼죽아** (eol-juk-a), short for 얼어 죽어도 아이스 아메리카노 (eoreo jugeodo aiseu amerikano). Iced americano, even if I freeze to death. Koreans say it about themselves, proudly, like the name of a club.',
+        text: 'Welcome to **eol-juk-a** (얼죽아), short for eoreo jugeodo aiseu amerikano (얼어 죽어도 아이스 아메리카노). Iced americano, even if I freeze to death. Koreans say it about themselves, proudly, like the name of a club.',
       },
-      { type: 'ad', slot: 'inArticle' },
+      {
+        type: 'p',
+        text: 'The club is big. Starbucks Korea once said that even in January, more than half of the americanos it sold went out iced.',
+      },
       { type: 'space' },
       { type: 'h', text: 'But why?', icon: 'thinking_face' },
       {
@@ -3313,21 +4541,43 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Inside, you unzip, you unwind the scarf, and the cold cup suddenly makes sense. Outside, your fingers get cold. There is even a coat version, **얼죽코** (eol-juk-ko), a coat even if I freeze to death, for people who skip the puffer to keep the outfit.",
+        text: "Inside, you unzip, you unwind the scarf, and the cold cup suddenly makes sense. Outside, your fingers get cold. There is even a coat version, **eol-juk-ko** (얼죽코), a coat even if I freeze to death, for people who skip the puffer to keep the outfit.",
+      },
+      {
+        type: 'p',
+        text: "I like iced americano, like every Korean does. But I'm the odd one out here: I only drink it in summer. In winter I want something hot in my hands.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', text: 'What a cup costs', icon: 'dollar_banknote' },
+      {
+        type: 'p',
+        text: 'The price depends on the kind of café. At the budget chains, the small takeaway places with big plastic cups, an iced americano costs about ₩2,000. At Starbucks a tall americano is ₩4,700.',
+      },
+      {
+        type: 'p',
+        text: 'At some budget chains the iced one costs a couple of hundred won more than the hot one. Look for **ICE** and **HOT** on the menu board or the ordering kiosk. They are often written in English.',
+      },
+      {
+        type: 'p',
+        text: "If you drink it in the café, staff will usually give you a glass or a mug. Plastic cups are not allowed for drinks you have inside, so say \"takeout\" if you're leaving.",
       },
       { type: 'space' },
       { type: 'h', text: 'Join the club, or stay warm', icon: 'hot_beverage' },
       {
         type: 'list',
         items: [
-          '**아아** (a-a): iced americano. Order it, keep your face calm, and do not shiver. That is the rule.',
-          '**뜨아** (tteu-a): hot americano, short for 뜨거운 아메리카노 (tteugeoun amerikano). No shame in it.',
+          '**a-a** (아아): iced americano. Order it, keep your face calm, and do not shiver. That is the rule.',
+          '**tteu-a** (뜨아): hot americano, short for tteugeoun amerikano (뜨거운 아메리카노). No shame in it.',
+          '**aiseu amerikano han jan juseyo** (아이스 아메리카노 한 잔 주세요): one iced americano, please.',
+          '**teikeuauseuro juseyo** (테이크아웃으로 주세요): to take away, please.',
+          '**syat chuga** (샷 추가): an extra shot, if you want it stronger. **yeonhage** (연하게) asks for it lighter, with more water.',
           'English works too. Just say "hot americano" clearly.',
         ],
       },
       {
         type: 'p',
-        text: "Hot or iced in December, order whichever you like. Many Koreans, as you can see, are team ice.",
+        text: "Hot or iced in December, order whichever you like. Many Koreans, as you can see, are team ice. If you're packing for the cold and wondering how anyone holds an iced cup outside, see [what to wear in Seoul in December](https://koreatravelpath.com/blog/2026-11-11-1728/). For a cheap warm snack late at night, see [Korean convenience store food](https://koreatravelpath.com/blog/2026-11-09-2255/).",
       },
     ],
   },
@@ -3335,22 +4585,21 @@ export const posts: Post[] = [
     id: '2026-11-02-1940',
     title: 'The chocolate stick Koreans use to say "I like you"',
     description:
-      'Pepero Day on 11 November: why Koreans give each other chocolate sticks, and how it became the day many use to tell a crush how they feel.',
+      'Pepero Day is 11 November: why Koreans give chocolate sticks, how it became a day to confess to a crush, what to buy, and the next one on 11 Nov 2027.',
     teaser: 'The date is four sticks in a row.',
     icon: 'chocolate_bar',
     date: '2026-11-02',
     updated: '2026-12-03',
-    keywords: ['KoreaTravel', 'PeperoDay', 'Pepero', 'KoreanDating', 'KoreanCulture'],
+    keywords: ['PeperoDay', 'Pepero', 'November11', 'KoreanDating', 'WhiteDay', 'BlackDay', 'KoreanCulture', 'KoreaTravel'],
     body: [
       {
         type: 'p',
-        text: "Try explaining Pepero Day to someone who has never heard of it. On 11 November, Koreans give each other biscuit sticks dipped in chocolate: Pepero (빼빼로, ppaeppaero). Why that day? Write the date in numbers. 11/11. It looks like four sticks standing in a row. That's the whole reason.",
+        text: "Pepero Day is 11 November. Try explaining it to someone who has never heard of it. On that day, Koreans give each other biscuit sticks dipped in chocolate: **Pepero** (빼빼로). Why that day? Write the date in numbers. 11/11. It looks like four sticks standing in a row. That's the whole reason.",
       },
       {
         type: 'p',
-        text: "I like that it's that simple.",
+        text: "I like that it's that simple. The next one is on Thursday, 11 November 2027, a normal school and work day, so expect boxes going round classrooms and offices.",
       },
-      { type: 'ad', slot: 'inArticle' },
       {
         type: 'img',
         src: 'pepero-sticks.jpg',
@@ -3363,16 +4612,30 @@ export const posts: Post[] = [
       { type: 'h', text: 'The day to say it', icon: 'purple_heart' },
       {
         type: 'p',
-        text: 'Pepero Day works like a second Valentine\'s Day. Couples swap boxes, and friends and co-workers get one too. But the real drama is the 고백 (gobaek), the confession. [Many young Koreans use 11 November](https://www.koreanclass101.com/lesson/mustknow-korean-holiday-words-10-pepero-day) to tell a crush how they feel.',
+        text: "Pepero Day works like a second Valentine's Day. Couples swap boxes, and friends and co-workers get one too. But the real drama is the **gobaek** (고백), the confession. [Many young Koreans use 11 November](https://www.koreanclass101.com/lesson/mustknow-korean-holiday-words-10-pepero-day) to tell a crush how they feel.",
       },
       {
         type: 'p',
-        text: "I shared Pepero with colleagues and friends too, not only with someone I loved.",
+        text: "I shared Pepero with colleagues and friends too, not only with someone I loved. One year I opened a big box at my desk and passed sticks down the row, and by lunch the box was empty.",
       },
       {
         type: 'p',
         text: "A box of sticks is the cheapest gift in the shop, and I think that's the nice part. You don't need a big gesture. If the answer is no, you only gave away a snack.",
       },
+      {
+        type: 'p',
+        text: 'If you want to say it in Korean, keep it short. These are the words that go with the box:',
+      },
+      {
+        type: 'table',
+        head: ['Korean', 'Meaning'],
+        rows: [
+          ['joahae (좋아해)', 'I like you'],
+          ['sagwillae (사귈래)?', 'will you go out with me?'],
+          ['gomawo (고마워)', 'thanks (to a friend or a colleague you know well)'],
+        ],
+      },
+      { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', text: 'Nobody planned it', icon: 'thinking_face' },
       {
@@ -3381,15 +4644,35 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "The same date is also [Farmers' Day](https://tilnote.io/pages/67315eafa2655b428d1b632c), and the agriculture ministry would like you to eat [가래떡](https://www.google.com/search?tbm=isch&q=%EA%B0%80%EB%9E%98%EB%96%A1) (garaetteok) instead, the long white rice cake.",
+        text: "The same date is also [Farmers' Day](https://tilnote.io/pages/67315eafa2655b428d1b632c), and the agriculture ministry would like you to eat [garaetteok](https://www.google.com/search?tbm=isch&q=%EA%B0%80%EB%9E%98%EB%96%A1) (가래떡) instead, the long white rice cake.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'What to buy, and where', icon: 'convenience_store' },
+      {
+        type: 'p',
+        text: 'In the first days of November, convenience stores fill up with Pepero and gift sets. A classic box costs about ₩2,000, and you can buy one any day of the year. In the Pepero Day rush of 2026, the convenience stores\' best seller was the almond one, then the classic chocolate.',
       },
       {
         type: 'p',
-        text: "This year's [limited boxes](https://news.mtn.co.kr/news-detail/2026101411291266453) have Stray Kids, Hello Kitty and Cinnamoroll, and the cartoon dog Ganadi. If you are in Korea this month, buy one and give it to someone you like, or to a friend.",
+        text: "The big sellers now are gift sets with a small toy inside, such as a keyring or a mini blanket with a cartoon character, for about ₩12,500 to ₩19,900. At one chain most of them sold out. [The 2026 limited boxes](https://news.mtn.co.kr/news-detail/2026101411291266453) had Stray Kids, Hello Kitty and Cinnamoroll, and the cartoon dog Ganadi.",
       },
       {
         type: 'p',
-        text: "Pepero Day is a small gift and an easy way to tell someone you like them.",
+        text: "If you are in Korea in early November, buy one and give it to someone you like, or to a friend. If you are here in another month, a plain box from any convenience store still makes a cheap little thank-you.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'The other days for couples', icon: 'calendar' },
+      {
+        type: 'p',
+        text: 'Korea has more of these. On **Valentine\'s Day**, 14 February, women usually give chocolate. On **White Day**, 14 March, men answer with sweets.',
+      },
+      {
+        type: 'p',
+        text: 'Then on **Black Day**, 14 April, single people who got nothing on either day meet up and eat [jjajangmyeon](https://www.google.com/search?tbm=isch&q=%EC%A7%9C%EC%9E%A5%EB%A9%B4) (짜장면), noodles in black bean sauce. Some treat it as a joke, and some as a day to enjoy being single.',
+      },
+      {
+        type: 'p',
+        text: 'Winter has its own romantic customs. See [what the first snow means in Korea](https://koreatravelpath.com/blog/2026-11-17-1720/) and [why Christmas in Korea is a couples\' holiday](https://koreatravelpath.com/blog/2026-11-26-1750/).',
       },
     ],
   },
@@ -3476,7 +4759,7 @@ export const posts: Post[] = [
       { type: 'h', text: 'When to go', icon: 'calendar' },
       {
         type: 'p',
-        text: 'The big sale, 올영세일 (olyeong-seil), comes four times a year: March, June, September and December. This December\'s is listed for 30 November to 6 December. A smaller monthly sale, 올영데이 (olyeong-dei), runs on the 25th to the 27th. Dates move, so check the app.',
+        text: 'The big sale, olyeong-seil (올영세일), comes four times a year: March, June, September and December. This December\'s is listed for 30 November to 6 December. A smaller monthly sale, olyeong-dei (올영데이), runs on the 25th to the 27th. Dates move, so check the app.',
       },
       { type: 'space' },
       { type: 'h', text: 'What goes in the basket', icon: 'sparkles' },
@@ -3588,7 +4871,7 @@ export const posts: Post[] = [
     body: [
       {
         type: 'p',
-        text: "Don't buy a bowl of sweets. Nobody is coming to your door. Halloween here is spelled **핼러윈** (haelleowin) in the newspapers and **할로윈** (hallowin) on most shop signs, and it is mostly a party for grown-ups, not a doorbell holiday for kids.",
+        text: "Don't buy a bowl of sweets. Nobody is coming to your door. Halloween here is spelled **haelleowin** (핼러윈) in the newspapers and **hallowin** (할로윈) on most shop signs, and it is mostly a party for grown-ups, not a doorbell holiday for kids.",
       },
       {
         type: 'p',
@@ -3623,11 +4906,11 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'There is even a word for it: **납량특집** (nabryang teukjip), a "cool-down special". The idea is that a good fright makes the humid air feel thinner.',
+        text: 'There is even a word for it: **nabryang teukjip** (납량특집), a "cool-down special". The idea is that a good fright makes the humid air feel thinner.',
       },
       {
         type: 'p',
-        text: "And the ghosts themselves are not mischievous. The classic is the **처녀귀신** (cheonyeo gwisin), a young woman who died unmarried, in a white hanbok with long black hair. You know she is near when the temperature and the wind suddenly change.",
+        text: "And the ghosts themselves are not mischievous. The classic is the **cheonyeo gwisin** (처녀귀신), a young woman who died unmarried, in a white hanbok with long black hair. You know she is near when the temperature and the wind suddenly change.",
       },
       {
         type: 'p',
@@ -3635,12 +4918,12 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'The **구미호** (gumiho), a nine-tailed fox, and the **도깨비** (dokkaebi), a fairy-tale goblin, are regulars in the same stories.',
+        text: 'The **gumiho** (구미호), a nine-tailed fox, and the **dokkaebi** (도깨비), a fairy-tale goblin, are regulars in the same stories.',
       },
       { type: 'h', text: 'What to wear', icon: 'performing_arts' },
       {
         type: 'p',
-        text: 'Korean ghosts make good costumes, and they are easy to explain at a party. The [저승사자](https://www.google.com/search?tbm=isch&q=%EC%A0%80%EC%8A%B9%EC%82%AC%EC%9E%90) (jeoseung-saja), the underworld messenger, is the closest thing to a grim reaper: an all-black suit and a hat, or a black coat and a traditional [갓](https://www.google.com/search?tbm=isch&q=%EA%B0%93) (gat) for the full effect.',
+        text: 'Korean ghosts make good costumes, and they are easy to explain at a party. The [jeoseung-saja](https://www.google.com/search?tbm=isch&q=%EC%A0%80%EC%8A%B9%EC%82%AC%EC%9E%90) (저승사자), the underworld messenger, is the closest thing to a grim reaper: an all-black suit and a hat, or a black coat and a traditional [gat](https://www.google.com/search?tbm=isch&q=%EA%B0%93) (갓) for the full effect.',
       },
       {
         type: 'p',
@@ -3703,55 +4986,6 @@ export const posts: Post[] = [
     ],
   },
   {
-    id: '2026-10-30-1145',
-    title: 'Sir Patrick Stewart has died at 86. Korean cinemas haven\'t said goodbye yet.',
-    description:
-      'The actor behind Captain Picard and Professor X died on 28 October 2026. His last screen role, in Avengers: Doomsday, is still due in Korean cinemas this December.',
-    teaser: 'His last film hasn\'t opened here yet.',
-    icon: 'candle',
-    date: '2026-10-30',
-    updated: '2026-12-03',
-    keywords: ['PatrickStewart', 'StarTrek', 'XMen', 'AvengersDoomsday', 'ProfessorX', 'Logan', 'KoreaTravel'],
-    body: [
-      {
-        type: 'p',
-        text: "**Sir Patrick Stewart** died at his home in Los Angeles on 28 October 2026, at 86. His spokesperson, Kelly Bush Novak, said he had \"a brief and poignant journey with Alzheimer's Disease and Lewy Body Dementia.\" His wife, Sunny Ozell, was with him.",
-      },
-      {
-        type: 'img',
-        src: 'patrick-stewart-peabody.jpg',
-        alt: 'Sir Patrick Stewart, in a grey suit, holding an award beside Peabody Awards director Horace Newcomb',
-        caption: 'Sir Patrick Stewart (right) receiving a Peabody Award from director Horace Newcomb, May 2012.',
-        href: 'https://commons.wikimedia.org/wiki/File:Patrick_Stewart_(7268383816).jpg',
-        credit: { author: 'Anders Krusberg / Peabody Awards', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/' },
-      },
-      { type: 'h', text: 'The man millions met twice', icon: 'camera' },
-      {
-        type: 'p',
-        text: 'He played Captain Jean-Luc Picard on **Star Trek: The Next Generation** from 1987, then returned to the role across three seasons of **Star Trek: Picard**. He played **Professor Charles Xavier** in the X-Men films from 2000 onward, a role he was set to reprise once more. Hugh Jackman, his X-Men co-star for over a decade, called him one of the greats of stage and screen; Marvel Studios said it was "deeply saddened" by his passing.',
-      },
-      { type: 'h', text: 'Sixty years on stage first', icon: 'performing_arts' },
-      {
-        type: 'p',
-        text: 'Before any of that, Stewart spent decades with the **Royal Shakespeare Company**, won two Olivier Awards, and was knighted in 2010 for services to drama. His 2023 memoir, *Making It So*, was a New York Times bestseller.',
-      },
-      { type: 'space' },
-      { type: 'h', text: "Korea's own goodbye to Wolverine", icon: 'admission_tickets' },
-      {
-        type: 'p',
-        text: "As far as I know, Stewart never filmed in Korea or visited it. But Korean cinemas still have a link to his story. **Logan**, his and Jackman's last outing together as Professor X and Wolverine, opened at No. 1 here in March 2017 and drew about 2.1 million admissions, a strong result for an R-rated film.",
-      },
-      {
-        type: 'p',
-        text: "And he isn't finished on Korean screens yet. Stewart's last performance as Professor X is already filmed, for **Avengers: Doomsday**, due in US cinemas on 18 December 2026; a Korean release poster lists 16 December, which would match how recent Marvel films have tended to open a day or two early here. The first teaser shows Professor X caught in a collision of two film universes, widely read as the end of the X-Men line he has played since 2000.",
-      },
-      {
-        type: 'p',
-        text: "His last Professor X scene was filmed months ago, before anyone knew it would be a goodbye. Rest well, Sir Patrick.",
-      },
-    ],
-  },
-  {
     id: '2026-10-30-0845',
     title: 'Is Nami Island a country? Its passport, money and flag explained',
     description:
@@ -3768,7 +5002,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "I went with my girlfriend in autumn for the maple leaves. There are even animals you can feed.",
+        text: "I went with my ex-girlfriend in autumn for the maple leaves. There are even animals you can feed.",
       },
       {
         type: 'img',
@@ -3792,7 +5026,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "On 1 March 2006, the company that runs the island, **Namisum Inc.**, declared its \"cultural independence\" and renamed itself the **나미나라공화국** (naminara gonghwaguk), the Naminara Republic. \"나라\" (nara) just means \"country\" in Korean, so the name is literally \"Nami's Country\". The reason, as the story goes, was simple marketing. The tourist wave from the Korean drama **Winter Sonata** (겨울연가, gyeoul yeonga), filmed here in 2002, was expected to fade within a few years, so the company looked for something nobody else had. It chose a country.",
+        text: "On 1 March 2006, the company that runs the island, **Namisum Inc.**, declared its \"cultural independence\" and renamed itself the **naminara gonghwaguk** (나미나라공화국), the Naminara Republic. \"Nara\" (나라) just means \"country\" in Korean, so the name is literally \"Nami's Country\". The reason, as the story goes, was simple marketing. The tourist wave from the Korean drama **Winter Sonata** (겨울연가, gyeoul yeonga), filmed here in 2002, was expected to fade within a few years, so the company looked for something nobody else had. It chose a country.",
       },
       { type: 'h', text: "Its own visa and money", icon: 'money_bag' },
       {
@@ -3857,7 +5091,7 @@ export const posts: Post[] = [
         type: 'photo',
         src: 'ribbon-stickers-2025.webp',
         alt: 'A blue Blue Ribbon Survey 2025 sticker next to a red Red Ribbon by Blue Ribbon Survey and Coca-Cola 2025 sticker',
-        caption: 'Two stickers side by side. Left: 블루리본서베이 2025 수록 (beullu ribon seobei 2025 surok), "listed in the 2025 edition". Right: 코카-콜라와 어울리는 맛집 (koka-kolla-wa eoullineun matjip), "a restaurant that goes with Coca-Cola".',
+        caption: 'Two stickers side by side. Left: beullu ribon seobei 2025 surok (블루리본서베이 2025 수록), "listed in the 2025 edition". Right: 코카-koka-kolla-wa eoullineun matjip (콜라와 어울리는 맛집), "a restaurant that goes with Coca-Cola".',
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'h', text: 'Blue ribbons', icon: 'blue_circle' },
@@ -3894,16 +5128,16 @@ export const posts: Post[] = [
       {
         type: 'photo',
         src: 'baeknyeon-gage-logo.jpg',
-        alt: 'The logo of the 백년가게 (baengnyeon gage) programme',
-        caption: 'Logo: 백년가게 (baengnyeon gage), Ministry of SMEs and Startups, shown only to identify it.',
+        alt: 'The logo of the baengnyeon gage (백년가게) programme',
+        caption: 'Logo: baengnyeon gage (백년가게), Ministry of SMEs and Startups, shown only to identify it.',
       },
       {
         type: 'p',
-        text: '**백년가게** (baengnyeon gage, "hundred-year shop") is the odd one out, because it is the only one run by the state. The Ministry of SMEs and Startups (중소벤처기업부, jungsobencheo-gieopbu) has been designating them since 2018.',
+        text: '**baengnyeon gage** (백년가게, "hundred-year shop") is the odd one out, because it is the only one run by the state. The Ministry of SMEs and Startups (중소벤처기업부, jungsobencheo-gieopbu) has been designating them since 2018.',
       },
       {
         type: 'p',
-        text: 'The name promises more than it asks. A shop needs **30 years** in the same line of business, and it has to pass a paper review, a site visit and a committee. The "hundred years" is a hope for how long it will last. The version for makers, **백년소공인** (baengnyeon sogongin), asks for 15 years.',
+        text: 'The name promises more than it asks. A shop needs **30 years** in the same line of business, and it has to pass a paper review, a site visit and a committee. The "hundred years" is a hope for how long it will last. The version for makers, **baengnyeon sogongin** (백년소공인), asks for 15 years.',
       },
       {
         type: 'p',
@@ -3919,15 +5153,15 @@ export const posts: Post[] = [
         items: [
           '**Blue Ribbon** (블루리본, beullu ribon): a restaurant guide, mostly reader scores. Many diners liked it.',
           '**Red Ribbon** (레드리본, redeu ribon): the same guide with Coca-Cola, since 2024. Goes well with a fizzy drink, not a rank.',
-          '**백년가게** (baengnyeon gage): the ministry, since 2018. Thirty years or more and well run, nothing on taste.',
-          '**노포** (nopo): nobody gives it. It just means an old shop, with no test at all.',
+          '**baengnyeon gage** (백년가게): the ministry, since 2018. Thirty years or more and well run, nothing on taste.',
+          '**nopo** (노포): nobody gives it. It just means an old shop, with no test at all.',
           '**Michelin**: anonymous inspectors. Stars, and Bib Gourmand for good value.',
         ],
       },
       { type: 'h', text: 'Which one to trust', icon: 'thinking_face' },
       {
         type: 'p',
-        text: "Hungry, in a street you do not know? Read them together. A blue ribbon on a shop that is also a 백년가게 (baengnyeon gage) is the strongest sign you will get at street level: many diners liked it, and it has lasted. A red sticker on its own doesn't tell you much.",
+        text: "Hungry, in a street you do not know? Read them together. A blue ribbon on a shop that is also a baengnyeon gage (백년가게) is the strongest sign you will get at street level: many diners liked it, and it has lasted. A red sticker on its own doesn't tell you much.",
       },
       {
         type: 'p',
@@ -3970,11 +5204,11 @@ export const posts: Post[] = [
       { type: 'h', text: 'What actually happens', icon: 'oncoming_bus' },
       {
         type: 'p',
-        text: "You check in at the Gwanghwamun ticket office by six, swap your booking for a wristband and a **백신키트 (baeksin kiteu)**, a \"vaccine kit\". The bus leaves at 18:40 or 19:00 and does not stop for 90 minutes. Nobody gets off.",
+        text: "You check in at the Gwanghwamun ticket office by six, swap your booking for a wristband and a **baeksin kiteu (백신키트)**, a \"vaccine kit\". The bus leaves at 18:40 or 19:00 and does not stop for 90 minutes. Nobody gets off.",
       },
       {
         type: 'p',
-        text: 'Somewhere past Myeong-dong the audio guide cuts out and an emergency broadcast comes on: **감염 속보 (gamyeom sokbo)**, "infection breaking news". From then on, at the stops where a normal tour would let you off, the doors open and the zombies get on.',
+        text: 'Somewhere past Myeong-dong the audio guide cuts out and an emergency broadcast comes on: **gamyeom sokbo (감염 속보)**, "infection breaking news". From then on, at the stops where a normal tour would let you off, the doors open and the zombies get on.',
       },
       {
         type: 'p',
@@ -4038,13 +5272,13 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "A map of the country, a date on every mountain, updated when the weather changes. People plan weekends around it. There's even a word for it, **단풍놀이 (danpung-nori)**, literally \"playing in the red leaves\".",
+        text: "A map of the country, a date on every mountain, updated when the weather changes. People plan weekends around it. There's even a word for it, **danpung-nori (단풍놀이)**, literally \"playing in the red leaves\".",
       },
       {
         type: 'img',
         src: 'naejangsan-autumn.jpg',
         alt: 'A painted wooden pavilion at Naejangsan with maple branches turning orange and red in front of it',
-        caption: 'Naejangsan (내장산), the mountain Koreans name first when you say 단풍 (danpung).',
+        caption: 'Naejangsan (내장산), the mountain Koreans name first when you say danpung (단풍).',
         href: 'https://commons.wikimedia.org/wiki/File:%EB%82%B4%EC%9E%A5%EC%82%B0%EC%9D%98_%EB%8B%A8%ED%92%8D1.jpg',
         credit: { author: 'Shunshan Piao', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0' },
       },
@@ -4080,7 +5314,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "The engine behind this is the **산악회 (sanakhoe)**, the hiking club. Every office, church, apartment block and online café seems to have one. The club charters a coach, leaves Seoul before sunrise on Saturday, drives four hours to the mountain of the week, climbs it, and drives back in time for dinner.",
+        text: "The engine behind this is the **sanakhoe (산악회)**, the hiking club. Every office, church, apartment block and online café seems to have one. The club charters a coach, leaves Seoul before sunrise on Saturday, drives four hours to the mountain of the week, climbs it, and drives back in time for dinner.",
       },
       {
         type: 'p',
@@ -4088,7 +5322,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "At the top, people queue for a photo with the summit stone. Thirty people in line at Gwanaksan (관악산) on a weekday morning is normal. Then out come the kimbap, the cup noodle and often a bottle of **막걸리 (makgeolli)**, the milky rice wine.",
+        text: "At the top, people queue for a photo with the summit stone. Thirty people in line at Gwanaksan (관악산) on a weekday morning is normal. Then out come the kimbap, the cup noodle and often a bottle of **makgeolli (막걸리)**, the milky rice wine.",
       },
       {
         type: 'p',
@@ -4098,7 +5332,7 @@ export const posts: Post[] = [
       { type: 'h', text: 'The yellow version', icon: 'camera' },
       {
         type: 'p',
-        text: "For me, Seoul's best autumn colour is the yellow of the **은행나무 (eunhaengnamu)**, the ginkgo. It lines the old streets of the city centre and goes gold about a week before the maples.",
+        text: "For me, Seoul's best autumn colour is the yellow of the **eunhaengnamu (은행나무)**, the ginkgo. It lines the old streets of the city centre and goes gold about a week before the maples.",
       },
       {
         type: 'p',
@@ -4127,10 +5361,10 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          '**덕수궁 돌담길 (Deoksugung doldam-gil)**, the lane along the palace wall: the gold tunnel in the photo above, two minutes from City Hall station, flat, free. Best around 10 November.',
-          '**삼청동 (Samcheong-dong)** and the lane along Gyeongbokgung (경복궁)\'s east wall: cafés on one side, palace wall on the other, late October to early November.',
-          '**북한산 둘레길 (Bukhansan Dulle-gil)**, the trail round the foot of the big mountain: all the colour of the national park, none of the stairs, and it holds a few days longer than the summit.',
-          '**남산 (Namsan)**: the lazy one. A paved loop, a cable car, and the leaves stay until mid November.',
+          '**Deoksugung doldam-gil (덕수궁 돌담길)**, the lane along the palace wall: the gold tunnel in the photo above, two minutes from City Hall station, flat, free. Best around 10 November.',
+          '**Samcheong-dong (삼청동)** and the lane along Gyeongbokgung (경복궁)\'s east wall: cafés on one side, palace wall on the other, late October to early November.',
+          '**Bukhansan Dulle-gil (북한산 둘레길)**, the trail round the foot of the big mountain: all the colour of the national park, none of the stairs, and it holds a few days longer than the summit.',
+          '**Namsan (남산)**: the lazy one. A paved loop, a cable car, and the leaves stay until mid November.',
         ],
       },
       {
@@ -4178,7 +5412,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'At 11 pm in **홍대 (Hongdae)** the street is still filling up. People are arriving, not leaving. In **신촌 (Sinchon)** every second sign is lit, and the restaurants are not wiping tables, they are seating.',
+        text: 'At 11 pm in **Hongdae (홍대)** the street is still filling up. People are arriving, not leaving. In **Sinchon (신촌)** every second sign is lit, and the restaurants are not wiping tables, they are seating.',
       },
       {
         type: 'p',
@@ -4216,10 +5450,10 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          '[편의점](https://www.google.com/search?tbm=isch&q=%ED%8E%B8%EC%9D%98%EC%A0%90%20%EC%95%BC%EA%B0%84) (pyeonuijeom), convenience stores: about 55,000 nationwide at the last industry count, roughly one for every 950 people, the densest in the world. Most never lock the door.',
-          '**야식 (yasik)**, food after 10 pm: a word, not an exception. Delivery apps now run until 5 am, and Coupang Eats reportedly went 24 hours in Seoul and the big cities this year.',
-          '[올빼미버스](https://www.google.com/search?tbm=isch&q=%EC%98%AC%EB%B9%BC%EB%AF%B8%EB%B2%84%EC%8A%A4) (olppaemi beoseu), the Owl Bus: 14 night routes for after the last train, which in Seoul leaves around midnight.',
-          '**2차 (i-cha)** and **3차 (sam-cha)**, the second and third round: dinner is only the start, then a bar, then karaoke or a [포장마차](https://www.google.com/search?tbm=isch&q=%ED%8F%AC%EC%9E%A5%EB%A7%88%EC%B0%A8) (pojangmacha), a tent bar on the pavement.',
+          '[pyeonuijeom](https://www.google.com/search?tbm=isch&q=%ED%8E%B8%EC%9D%98%EC%A0%90%20%EC%95%BC%EA%B0%84) (편의점), convenience stores: about 55,000 nationwide at the last industry count, roughly one for every 950 people, the densest in the world. Most never lock the door.',
+          '**yasik (야식)**, food after 10 pm: a word, not an exception. Delivery apps now run until 5 am, and Coupang Eats reportedly went 24 hours in Seoul and the big cities this year.',
+          '[olppaemi beoseu](https://www.google.com/search?tbm=isch&q=%EC%98%AC%EB%B9%BC%EB%AF%B8%EB%B2%84%EC%8A%A4) (올빼미버스), the Owl Bus: 14 night routes for after the last train, which in Seoul leaves around midnight.',
+          '**i-cha (2차)** and **sam-cha (3차)**, the second and third round: dinner is only the start, then a bar, then karaoke or a [pojangmacha](https://www.google.com/search?tbm=isch&q=%ED%8F%AC%EC%9E%A5%EB%A7%88%EC%B0%A8) (포장마차), a tent bar on the pavement.',
         ],
       },
       {
@@ -4272,7 +5506,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "The soup is **해장국 (haejangguk)**, and whole restaurants exist for the morning after. Both timetables feel normal to the people who live them.",
+        text: "The soup is **haejangguk (해장국)**, and whole restaurants exist for the morning after. Both timetables feel normal to the people who live them.",
       },
       {
         type: 'p',
@@ -4283,7 +5517,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'clinking_beer_mugs', text: "In the end" },
       {
         type: 'p',
-        text: "Korea stays awake at midnight because the city is built for late nights. Europe goes to bed because its laws protect the quiet. I like that in Seoul you can still eat [치맥](https://www.google.com/search?tbm=isch&q=%EC%B9%98%EB%A7%A5) (chimaek), fried chicken with beer, at 2 am.",
+        text: "Korea stays awake at midnight because the city is built for late nights. Europe goes to bed because its laws protect the quiet. I like that in Seoul you can still eat [chimaek](https://www.google.com/search?tbm=isch&q=%EC%B9%98%EB%A7%A5) (치맥), fried chicken with beer, at 2 am.",
       },
       {
         type: 'route',
@@ -4293,7 +5527,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'One practical note. Last trains in Seoul moved half an hour earlier in 2025 on Lines 1 to 8, so check the time in Naver Map before the **2차 (i-cha)**, or keep taxi money aside.',
+        text: 'One practical note. Last trains in Seoul moved half an hour earlier in 2025 on Lines 1 to 8, so check the time in Naver Map before the **i-cha (2차)**, or keep taxi money aside.',
       },
     ],
   },
@@ -4310,7 +5544,7 @@ export const posts: Post[] = [
     body: [
       {
         type: 'p',
-        text: 'On 17 October the last locked trail on **북악산 (Bugaksan)** opened. The mountain stands right behind **청와대 (Cheong Wa Dae)**, the Blue House, Korea\'s presidential compound. For almost six decades, most of it was off limits to ordinary walkers.',
+        text: 'On 17 October the last locked trail on **Bugaksan (북악산)** opened. The mountain stands right behind **Cheong Wa Dae (청와대)**, the Blue House, Korea\'s presidential compound. For almost six decades, most of it was off limits to ordinary walkers.',
       },
       {
         type: 'p',
@@ -4328,7 +5562,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'hourglass_not_done', text: 'Why it was closed' },
       {
         type: 'p',
-        text: 'On 21 January 1968, 31 North Korean commandos tried to reach the Blue House. The raid is known as the **김신조 (Kim Sin-jo)** incident, after one of the men. Afterwards the hills behind the compound were closed for security.',
+        text: 'On 21 January 1968, 31 North Korean commandos tried to reach the Blue House. The raid is known as the **Kim Sin-jo (김신조)** incident, after one of the men. Afterwards the hills behind the compound were closed for security.',
       },
       {
         type: 'p',
@@ -4365,7 +5599,7 @@ export const posts: Post[] = [
         type: 'img',
         src: 'bugaksan-south-trail-bench.jpg',
         alt: 'A wooden bench on a granite rock under pine trees, looking out over a hazy Seoul',
-        caption: 'A bench on Bugaksan\'s south trail, opened in 2022 (photo from March 2022). The new south-west section is a different stretch.',
+        caption: 'A bench on Bugaksan\'s south trail, opened in photo from March 2022 (2022). The new south-west section is a different stretch.',
         href: 'https://commons.wikimedia.org/wiki/File:Bukaksan_Mountain_11.jpg',
         credit: { author: 'Republic of Korea (Korean Culture and Information Service)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0' },
       },
@@ -4448,7 +5682,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'door', text: 'And the door has a lock' },
       {
         type: 'p',
-        text: "The door is **카카오 T (Kakao T)**. It runs on a Kakao account and a Korean phone number, and guides say paying works best with a Korean card. Most tourists have none of the three.",
+        text: "The door is **Kakao T (카카오 T)**. It runs on a Kakao account and a Korean phone number, and guides say paying works best with a Korean card. Most tourists have none of the three.",
       },
       {
         type: 'p',
@@ -4530,17 +5764,17 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Within a month it had a nickname, an honorary city job, a pile of trademark filings and over a million visitors. Its name is **부캉이 (bukang-i)**.",
+        text: "Within a month it had a nickname, an honorary city job, a pile of trademark filings and over a million visitors. Its name is **bukang-i (부캉이)**.",
       },
       { type: 'space' },
-      { type: 'h', icon: 'shark', text: 'Who is 부캉이 (bukang-i)?' },
+      { type: 'h', icon: 'shark', text: 'Who is bukang-i (부캉이)?' },
       {
         type: 'p',
-        text: 'The name is a pun on a place. The park sits at Busan\'s North Port, **북항 (Bukhang)**. Say 북항이 (bukhang-i), "the one from Bukhang", quickly and it comes out as 부캉이 (bukang-i).',
+        text: 'The name is a pun on a place. The park sits at Busan\'s North Port, **Bukhang (북항)**. Say bukhang-i (북항이), "the one from Bukhang", quickly and it comes out as bukang-i (부캉이).',
       },
       {
         type: 'p',
-        text: "According to Kyunghyang Weekly, the park's operator coined it and used it in its social posts. The same article looked at an online claim that the name was a plot to make North Korea sound friendly, a play on 북한 (Bukhan), and found no evidence for it.",
+        text: "According to Kyunghyang Weekly, the park's operator coined it and used it in its social posts. The same article looked at an online claim that the name was a plot to make North Korea sound friendly, a play on Bukhan (북한), and found no evidence for it.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
@@ -4549,13 +5783,13 @@ export const posts: Post[] = [
         type: 'img',
         src: 'dusky-shark-noaa.jpg',
         alt: 'A small grey-brown shark held across the deck of a boat by a researcher in an orange life vest and white glove',
-        caption: 'A young dusky shark held by a NOAA researcher. 부캉이 (bukang-i) is about 3 m long, far bigger than this one.',
+        caption: 'A young dusky shark held by a NOAA researcher. bukang-i (부캉이) is about 3 m long, far bigger than this one.',
         href: 'https://commons.wikimedia.org/wiki/File:Carcharhinus_obscurus_noaa.jpg',
         credit: { author: 'NOAA', license: 'Public domain', licenseUrl: 'https://creativecommons.org/publicdomain/mark/1.0/' },
       },
       {
         type: 'p',
-        text: 'At first it was called a **무태상어 (mutae-sangeo)**, a sandbar shark. On 6 October the National Institute of Fisheries Science corrected that: a female **흑상어 (heuk-sangeo)**, a dusky shark, about 3 m long.',
+        text: 'At first it was called a **mutae-sangeo (무태상어)**, a sandbar shark. On 6 October the National Institute of Fisheries Science corrected that: a female **heuk-sangeo (흑상어)**, a dusky shark, about 3 m long.',
       },
       {
         type: 'p',
@@ -4629,11 +5863,11 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'That will be out of date soon. For the current position, try the fan-made site [부캉스 (bukang-seu)](https://boocance.vercel.app/), which maps sightings sent in by visitors. It is not an official tracker. Busan City\'s live broadcast from 29 September is [still on YouTube](https://youtu.be/61LTo2BjNyE).',
+        text: 'That will be out of date soon. For the current position, try the fan-made site [bukang-seu (부캉스)](https://boocance.vercel.app/), which maps sightings sent in by visitors. It is not an official tracker. Busan City\'s live broadcast from 29 September is [still on YouTube](https://youtu.be/61LTo2BjNyE).',
       },
       {
         type: 'p',
-        text: "I hope 부캉이 (bukang-i) stays in the open sea, where nobody is watching. The crowds were fun for a while, but it's a wild shark that lost its way.",
+        text: "I hope bukang-i (부캉이) stays in the open sea, where nobody is watching. The crowds were fun for a while, but it's a wild shark that lost its way.",
       },
     ],
   },
@@ -4672,7 +5906,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'The old kind is called 한증막 (hanjeungmak). It is a dome of stone, heated by burning pine wood inside it.',
+        text: 'The old kind is called hanjeungmak (한증막). It is a dome of stone, heated by burning pine wood inside it.',
       },
       {
         type: 'p',
@@ -4687,7 +5921,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'hourglass_not_done', text: 'Older than it looks' },
       {
         type: 'p',
-        text: 'Reports say the first record of the **한증소 (hanjeungso)**, the early kiln sauna, is in the Annals of Sejong in the 15th century. It was medicine, supported by the state and run by Buddhist monks, and men and women got separate buildings from 1429.',
+        text: 'Reports say the first record of the **hanjeungso (한증소)**, the early kiln sauna, is in the Annals of Sejong in the 15th century. It was medicine, supported by the state and run by Buddhist monks, and men and women got separate buildings from 1429.',
       },
       {
         type: 'p',
@@ -4697,7 +5931,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'sparkles', text: 'Then came the jjimjilbang' },
       {
         type: 'p',
-        text: 'Today the kiln lives inside the **찜질방 (jjimjilbang)**, the Korean bathhouse that boomed in the 1990s. The hanjeungmak was folded into it, and the hot version is called a 불가마 (bulgama), the fire kiln.',
+        text: 'Today the kiln lives inside the **jjimjilbang (찜질방)**, the Korean bathhouse that boomed in the 1990s. The hanjeungmak was folded into it, and the hot version is called a bulgama (불가마), the fire kiln.',
       },
       {
         type: 'p',
@@ -4715,7 +5949,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'hot_face', text: 'The charcoal kiln' },
       {
         type: 'p',
-        text: 'The wildest version is the **숯가마 (sutgama)**, the charcoal kiln. Makers fire a clay kiln for days to turn wood into charcoal, and the leftover heat becomes a sauna.',
+        text: 'The wildest version is the **sutgama (숯가마)**, the charcoal kiln. Makers fire a clay kiln for days to turn wood into charcoal, and the leftover heat becomes a sauna.',
       },
       {
         type: 'p',
@@ -4723,7 +5957,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "There's one on my map. 숲속한방랜드 (Supsok Hanbang-raendeu), or Forest Herbal Land, sits in the woods near Sinchon, with its own charcoal kilns. Write-ups from 2025 describe low, middle and high kilns and advise beginners to start in the middle.",
+        text: "There's one on my map. Supsok Hanbang-raendeu (숲속한방랜드), or Forest Herbal Land, sits in the woods near Sinchon, with its own charcoal kilns. Write-ups from 2025 describe low, middle and high kilns and advise beginners to start in the middle.",
       },
       {
         type: 'route',
@@ -4741,7 +5975,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'The best part was outside. Next to the kilns there was a charcoal brazier, and I ate a **군고구마 (gungogu-ma)**, a sweet potato roasted on it.',
+        text: 'The best part was outside. Next to the kilns there was a charcoal brazier, and I ate a **gungogu-ma (군고구마)**, a sweet potato roasted on it.',
       },
       {
         type: 'photo',
@@ -4777,7 +6011,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'egg', text: 'What to eat' },
       {
         type: 'p',
-        text: 'The classic snack-bar order is [맥반석 계란](https://www.google.com/search?tbm=isch&q=%EB%A7%A5%EB%B0%98%EC%84%9D+%EA%B3%84%EB%9E%80) (maekbanseok gyeran), eggs baked until the shells turn brown, with a cold cup of [식혜](https://www.google.com/search?tbm=isch&q=%EC%8B%9D%ED%98%9C) (sikhye), a sweet rice punch.',
+        text: 'The classic snack-bar order is [maekbanseok gyeran](https://www.google.com/search?tbm=isch&q=%EB%A7%A5%EB%B0%98%EC%84%9D+%EA%B3%84%EB%9E%80) (맥반석 계란), eggs baked until the shells turn brown, with a cold cup of [sikhye](https://www.google.com/search?tbm=isch&q=%EC%8B%9D%ED%98%9C) (식혜), a sweet rice punch.',
       },
       { type: 'space' },
       { type: 'h', icon: 'door', text: 'Your first visit' },
@@ -4826,7 +6060,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: '북촌 (Bukchon, "the north village") is the one on every postcard. Tiled roofs step down a hill between two palaces. It is beautiful, and it is also where people actually live.',
+        text: 'Bukchon (북촌, "the north village") is the one on every postcard. Tiled roofs step down a hill between two palaces. It is beautiful, and it is also where people actually live.',
       },
       {
         type: 'p',
@@ -4845,7 +6079,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "익선동 (Ikseon-dong) is a block of small hanok from the 1920s. The same developer, 정세권 (Jeong Se-gwon), is credited with Bukchon's hanok as well.",
+        text: "Ikseon-dong (익선동) is a block of small hanok from the 1920s. The same developer, Jeong Se-gwon (정세권), is credited with Bukchon's hanok as well.",
       },
       {
         type: 'p',
@@ -4863,7 +6097,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: '인사동 (Insadong) is a street of galleries, tea houses and craft shops. Honestly, it is not mostly hanok houses. But it feels old Seoul, and it is the easiest place to buy a gift.',
+        text: 'Insadong (인사동) is a street of galleries, tea houses and craft shops. Honestly, it is not mostly hanok houses. But it feels old Seoul, and it is the easiest place to buy a gift.',
       },
       { type: 'space' },
       { type: 'h', icon: 'door', text: '4. Namsangol: the one you can walk into' },
@@ -4877,7 +6111,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "The [남산골한옥마을](https://www.google.com/search?tbm=isch&q=%EB%82%A8%EC%82%B0%EA%B3%A8%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84) (Namsangol Hanok Village) is a garden with five old hanok. They were moved here from around Seoul, and the village opened in 1998. Nobody lives here, and entry is free.",
+        text: "The [Namsangol Hanok Village](https://www.google.com/search?tbm=isch&q=%EB%82%A8%EC%82%B0%EA%B3%A8%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84) (남산골한옥마을) is a garden with five old hanok. They were moved here from around Seoul, and the village opened in 1998. Nobody lives here, and entry is free.",
       },
       {
         type: 'p',
@@ -4945,7 +6179,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'That is **판소리** (pansori), and the yelling is part of the deal. When the singer nails a line, you shout **얼쑤!** (eolssu!), which means roughly "yes, go on!". The shouts have a name, **추임새** (chuimsae).',
+        text: 'That is **pansori** (판소리), and the yelling is part of the deal. When the singer nails a line, you shout **eolssu!** (얼쑤!), which means roughly "yes, go on!". The shouts have a name, **chuimsae** (추임새).',
       },
       {
         type: 'p',
@@ -4961,7 +6195,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'The singer is the [소리꾼](https://www.google.com/search?tbm=isch&q=%ED%8C%90%EC%86%8C%EB%A6%AC%20%EC%86%8C%EB%A6%AC%EA%BE%BC) (sorikkun) and the drummer is the [고수](https://www.google.com/search?tbm=isch&q=%ED%8C%90%EC%86%8C%EB%A6%AC%20%EA%B3%A0%EC%88%98) (gosu). The drummer is no sidekick. He shouts back too.',
+        text: 'The singer is the [sorikkun](https://www.google.com/search?tbm=isch&q=%ED%8C%90%EC%86%8C%EB%A6%AC%20%EC%86%8C%EB%A6%AC%EA%BE%BC) (소리꾼) and the drummer is the [gosu](https://www.google.com/search?tbm=isch&q=%ED%8C%90%EC%86%8C%EB%A6%AC%20%EA%B3%A0%EC%88%98) (고수). The drummer is no sidekick. He shouts back too.',
       },
       { type: 'ad', slot: 'inArticle' },
       {
@@ -4972,11 +6206,11 @@ export const posts: Post[] = [
       { type: 'h', icon: 'tiger_face', text: 'Then a tiger showed up' },
       {
         type: 'p',
-        text: 'A band called [이날치](https://www.google.com/search?tbm=isch&q=%EC%9D%B4%EB%82%A0%EC%B9%98%20%EB%B0%B4%EB%93%9C) (Leenalchi) took a scene from the epic [수궁가](https://www.google.com/search?tbm=isch&q=%ED%8C%90%EC%86%8C%EB%A6%AC%20%EC%88%98%EA%B6%81%EA%B0%80) (Sugungga), the one about a tiger, and put a dance beat under it. The song is [범 내려온다](https://youtu.be/SmTRaSg2fTQ) (beom naeryeoonda), "the tiger comes down". The link is the stage video with a dance company that took off.',
+        text: 'A band called [Leenalchi](https://www.google.com/search?tbm=isch&q=%EC%9D%B4%EB%82%A0%EC%B9%98%20%EB%B0%B4%EB%93%9C) (이날치) took a scene from the epic [Sugungga](https://www.google.com/search?tbm=isch&q=%ED%8C%90%EC%86%8C%EB%A6%AC%20%EC%88%98%EA%B6%81%EA%B0%80) (수궁가), the one about a tiger, and put a dance beat under it. The song is [beom naeryeoonda](https://youtu.be/SmTRaSg2fTQ) (범 내려온다), "the tiger comes down". The link is the stage video with a dance company that took off.',
       },
       {
         type: 'p',
-        text: 'Suddenly everyone was quoting it. There was even a meme, **1일 1범** (il-il beom), "one tiger a day", like a daily vitamin.',
+        text: 'Suddenly everyone was quoting it. There was even a meme, **il-il beom** (1일 1범), "one tiger a day", like a daily vitamin.',
       },
       {
         type: 'p',
@@ -4986,11 +6220,11 @@ export const posts: Post[] = [
       { type: 'h', icon: 'microphone', text: 'Song So-hee, the plot twist' },
       {
         type: 'p',
-        text: 'One small detail first. [송소희](https://www.google.com/search?tbm=isch&q=%EC%86%A1%EC%86%8C%ED%9D%AC) (Song So-hee) is a folk singer, **경기민요** (Gyeonggi minyo), not a pansori singer. They are two kinds of traditional Korean singing, like cousins.',
+        text: 'One small detail first. [Song So-hee](https://www.google.com/search?tbm=isch&q=%EC%86%A1%EC%86%8C%ED%9D%AC) (송소희) is a folk singer, **Gyeonggi minyo** (경기민요), not a pansori singer. They are two kinds of traditional Korean singing, like cousins.',
       },
       {
         type: 'p',
-        text: 'She was the child star everyone called **국악소녀** (gugak-sonyeo), "the traditional music girl". She grew up. Reports say she now plays big festival stages and writes rock songs that keep her folk voice.',
+        text: 'She was the child star everyone called **gugak-sonyeo** (국악소녀), "the traditional music girl". She grew up. Reports say she now plays big festival stages and writes rock songs that keep her folk voice.',
       },
       { type: 'h', icon: 'musical_note', text: 'Hear her' },
       {
@@ -5002,8 +6236,8 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          '[함바칼레](https://youtu.be/YENUe7tTa9k) (Hamba Kahle): the title song of her EP Re:5, which she performed at a big indoor festival this year.',
-          '[설화](https://youtu.be/2Cvdk4DzjI0) (seolhwa): her fresh take on the folk song Miryang Arirang, from 2019.',
+          '[Hamba Kahle](https://youtu.be/YENUe7tTa9k) (함바칼레): the title song of her EP Re:5, which she performed at a big indoor festival this year.',
+          '[seolhwa](https://youtu.be/2Cvdk4DzjI0) (설화): her fresh take on the folk song Miryang Arirang, from 2019.',
         ],
       },
       { type: 'space' },
@@ -5017,7 +6251,7 @@ export const posts: Post[] = [
         items: [
           '**It sounds like nothing on your playlist.** The voice bends, cracks and growls. Autotune cannot do that.',
           '**Pop is crowded.** A real pansori in a sea of idol songs stands out like a hanbok in a nightclub.',
-          '**The memes made it safe.** Someone called it **조선의 힙스터** (Joseon-ui hipseuteo), the "Joseon hipster". Once it is a joke, it is allowed to be cool.',
+          '**The memes made it safe.** Someone called it **Joseon-ui hipseuteo** (조선의 힙스터), the "Joseon hipster". Once it is a joke, it is allowed to be cool.',
         ],
       },
       {
@@ -5029,9 +6263,9 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          'The [국립국악원](https://www.google.com/search?tbm=isch&q=%EA%B5%AD%EB%A6%BD%EA%B5%AD%EC%95%85%EC%9B%90) (Gungnip Gugagwon, National Gugak Center) in Seoul puts on traditional shows. A news report says foreigners were about a third of the audience at its Saturday shows in July, so you will not be the only one.',
+          'The [Gungnip Gugagwon](https://www.google.com/search?tbm=isch&q=%EA%B5%AD%EB%A6%BD%EA%B5%AD%EC%95%85%EC%9B%90) (국립국악원, National Gugak Center) in Seoul puts on traditional shows. A news report says foreigners were about a third of the audience at its Saturday shows in July, so you will not be the only one.',
           'One travel guide says state-run theatres close online booking at 6 pm the day before. We could not confirm it, so check the official site.',
-          'Bring your **얼쑤** (eolssu). If the show invites you to shout, shout.',
+          'Bring your **eolssu** (얼쑤). If the show invites you to shout, shout.',
         ],
       },
       { type: 'space' },
@@ -5041,7 +6275,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "If you hummed **범 내려온다** (beom naeryeoonda) while reading this, tell me on the Contact page.",
+        text: "If you hummed **beom naeryeoonda** (범 내려온다) while reading this, tell me on the Contact page.",
       },
     ],
   },
@@ -5062,7 +6296,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "More and more Koreans in their 20s and 30s pick the palace. The word going around is [궁캉스](https://www.google.com/search?tbm=isch&q=%EA%B6%81%EC%BA%89%EC%8A%A4) (gungkangseu): 궁 (palace) plus 바캉스 (vacance, as in holiday).",
+        text: "More and more Koreans in their 20s and 30s pick the palace. The word going around is [gungkangseu](https://www.google.com/search?tbm=isch&q=%EA%B6%81%EC%BA%89%EC%8A%A4) (궁캉스): palace (궁) plus vacance (바캉스, as in holiday).",
       },
       {
         type: 'img',
@@ -5081,7 +6315,7 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          '**Quiet.** After a month of queueing for 버터떡 (beoteo-tteok), a palace courtyard feels like a deep breath.',
+          '**Quiet.** After a month of queueing for beoteo-tteok (버터떡), a palace courtyard feels like a deep breath.',
           '**Cheap.** A palace ticket costs a few thousand won, and visitors in hanbok get in free.',
           '**Pretty without trying.** Stone, tiled roofs, a mountain behind them. The photos take themselves.',
           '**It is having a moment.** Reports say Korea\'s national museums passed 10 million visitors in a year for the first time, and Gyeongbokgung drew a record of about 6.9 million in 2025.',
@@ -5102,22 +6336,22 @@ export const posts: Post[] = [
         text: 'Museums too. The shop in a European museum sells postcards. Here, it sells a tiny Buddha that keeps selling out.',
       },
       { type: 'ad', slot: 'inArticle' },
-      { type: 'h', icon: 'teddy_bear', text: '뮷즈 (myut-jeu): souvenirs with a story' },
+      { type: 'h', icon: 'teddy_bear', text: 'myut-jeu (뮷즈): souvenirs with a story' },
       {
         type: 'p',
-        text: '[뮷즈](https://www.google.com/search?tbm=isch&q=%EB%AE%B7%EC%A6%88) (myut-jeu) is the National Museum of Korea\'s goods line, a mash-up of museum and goods: things shaped like the museum\'s treasures.',
+        text: '[myut-jeu](https://www.google.com/search?tbm=isch&q=%EB%AE%B7%EC%A6%88) (뮷즈) is the National Museum of Korea\'s goods line, a mash-up of museum and goods: things shaped like the museum\'s treasures.',
       },
       {
         type: 'img',
         src: 'pensive-bodhisattva.jpg',
         alt: 'The gilt-bronze Pensive Bodhisattva, a slim seated figure with one leg crossed and a hand raised to the cheek',
-        caption: 'A 반가사유상 (banga-sayusang, the Pensive Bodhisattva) from the museum, the kind of treasure the miniatures copy.',
+        caption: 'A banga-sayusang (반가사유상, the Pensive Bodhisattva) from the museum, the kind of treasure the miniatures copy.',
         href: 'https://commons.wikimedia.org/wiki/File:Pensive_Bodhisattva_01.jpg',
-        credit: { author: '국립중앙박물관 (National Museum of Korea)', license: 'KOGL Type 1', licenseUrl: 'https://www.kogl.or.kr/info/licenseType1.do' },
+        credit: { author: 'National Museum of Korea (국립중앙박물관)', license: 'KOGL Type 1', licenseUrl: 'https://www.kogl.or.kr/info/licenseType1.do' },
       },
       {
         type: 'p',
-        text: 'The star is a tiny [반가사유상](https://www.google.com/search?tbm=isch&q=%EB%B0%98%EA%B0%80%EC%82%AC%EC%9C%A0%EC%83%81%20%EB%AF%B8%EB%8B%88%EC%96%B4%EC%B2%98) (banga-sayusang) figure. More than 60,000 have sold in total, and it kept selling out after **BTS\'s RM** was reported to own one.',
+        text: 'The star is a tiny [banga-sayusang](https://www.google.com/search?tbm=isch&q=%EB%B0%98%EA%B0%80%EC%82%AC%EC%9C%A0%EC%83%81%20%EB%AF%B8%EB%8B%88%EC%96%B4%EC%B2%98) (반가사유상) figure. More than 60,000 have sold in total, and it kept selling out after **BTS\'s RM** was reported to own one.',
       },
       {
         type: 'p',
@@ -5131,7 +6365,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'teacup_without_handle', text: 'The palace tea room' },
       {
         type: 'p',
-        text: 'The hardest ticket might be [경복궁 생과방](https://www.google.com/search?tbm=isch&q=%EA%B2%BD%EB%B3%B5%EA%B6%81%20%EC%83%9D%EA%B3%BC%EB%B0%A9) (Gyeongbokgung Saenggwabang), a seasonal royal tea room where you eat the kind of sweets served at court.',
+        text: 'The hardest ticket might be [Gyeongbokgung Saenggwabang](https://www.google.com/search?tbm=isch&q=%EA%B2%BD%EB%B3%B5%EA%B6%81%20%EC%83%9D%EA%B3%BC%EB%B0%A9) (경복궁 생과방), a seasonal royal tea room where you eat the kind of sweets served at court.',
       },
       {
         type: 'p',
@@ -5151,7 +6385,7 @@ export const posts: Post[] = [
         items: [
           'Gyeongbokgung is closed on **Tuesdays**. Plan around it.',
           'Rent a hanbok around Anguk. Wearers get into the royal palaces free.',
-          'Check the 생과방 (saenggwabang) dates on Ticketlink before you fly, and enter the lottery early.',
+          'Check the saenggwabang (생과방) dates on Ticketlink before you fly, and enter the lottery early.',
         ],
       },
       { type: 'space' },
@@ -5182,7 +6416,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "This is [필사](https://www.google.com/search?tbm=isch&q=%ED%95%84%EC%82%AC) (pilsa), which simply means \"copying by hand\".",
+        text: "This is [pilsa](https://www.google.com/search?tbm=isch&q=%ED%95%84%EC%82%AC) (필사), which simply means \"copying by hand\".",
       },
       { type: 'space' },
       { type: 'h', icon: 'books', text: 'Pilsa: slow reading, on purpose' },
@@ -5196,21 +6430,21 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "It's a little funny that people then photograph their notebooks for Instagram. There's even a hashtag, #필사스타그램 (pilsa-stagram). I still like it.",
+        text: "It's a little funny that people then photograph their notebooks for Instagram. There's even a hashtag, #pilsa-stagram (필사스타그램). I still like it.",
       },
       { type: 'space' },
-      { type: 'h', icon: 'ribbon', text: '다꾸 (dakku) and 신꾸 (sinkku): decorate everything' },
+      { type: 'h', icon: 'ribbon', text: 'dakku (다꾸) and sinkku (신꾸): decorate everything' },
       {
         type: 'p',
-        text: '[다꾸](https://www.google.com/search?tbm=isch&q=%EB%8B%A4%EA%BE%B8) (dakku) is short for 다이어리 꾸미기 (daieori kkumigi), decorating your diary. Stickers, washi tape, tiny clippings, a page that ends up looking like a collage.',
+        text: '[dakku](https://www.google.com/search?tbm=isch&q=%EB%8B%A4%EA%BE%B8) (다꾸) is short for daieori kkumigi (다이어리 꾸미기), decorating your diary. Stickers, washi tape, tiny clippings, a page that ends up looking like a collage.',
       },
       {
         type: 'p',
-        text: 'Then the habit escaped the notebook. Korean news calls it [별다꾸](https://www.google.com/search?tbm=isch&q=%EB%B3%84%EB%8B%A4%EA%BE%B8) (byeol-dakku), "decorating everything": phones, tumblers, bags, and shoes.',
+        text: 'Then the habit escaped the notebook. Korean news calls it [byeol-dakku](https://www.google.com/search?tbm=isch&q=%EB%B3%84%EB%8B%A4%EA%BE%B8) (별다꾸), "decorating everything": phones, tumblers, bags, and shoes.',
       },
       {
         type: 'p',
-        text: "Shoes even have their own word, [신꾸](https://www.google.com/search?tbm=isch&q=%EC%8B%A0%EA%BE%B8) (sinkku), from 신발 꾸미기 (sinbal kkumigi). Earlier this year jelly shoes brought it back in a big way, with charms and pins in every hole. One fashion app reported jelly-shoe sales up more than forty times over a year, and Dongdaemun market became the place to decorate them on the spot.",
+        text: "Shoes even have their own word, [sinkku](https://www.google.com/search?tbm=isch&q=%EC%8B%A0%EA%BE%B8) (신꾸), from sinbal kkumigi (신발 꾸미기). Earlier this year jelly shoes brought it back in a big way, with charms and pins in every hole. One fashion app reported jelly-shoe sales up more than forty times over a year, and Dongdaemun market became the place to decorate them on the spot.",
       },
       {
         type: 'p',
@@ -5221,11 +6455,11 @@ export const posts: Post[] = [
       { type: 'h', icon: 'love_letter', text: 'The handwritten letter is back' },
       {
         type: 'p',
-        text: "This is my favourite part. The [손편지](https://www.google.com/search?tbm=isch&q=%EC%86%90%ED%8E%B8%EC%A7%80) (sonpyeonji), the handwritten letter, is having a quiet comeback.",
+        text: "This is my favourite part. The [sonpyeonji](https://www.google.com/search?tbm=isch&q=%EC%86%90%ED%8E%B8%EC%A7%80) (손편지), the handwritten letter, is having a quiet comeback.",
       },
       {
         type: 'p',
-        text: 'Korea has "slow mailboxes", [느린 우체통](https://www.google.com/search?tbm=isch&q=%EB%8A%90%EB%A6%B0%20%EC%9A%B0%EC%B2%B4%ED%86%B5) (neurin ucheton). You write a letter to yourself or someone you love, and it arrives up to a year later. A Seoul news report from January says the experience at the letter museum in Dobong (편지문학관, pyeonji-munhakgwan) is popular.',
+        text: 'Korea has "slow mailboxes", [neurin ucheton](https://www.google.com/search?tbm=isch&q=%EB%8A%90%EB%A6%B0%20%EC%9A%B0%EC%B2%B4%ED%86%B5) (느린 우체통). You write a letter to yourself or someone you love, and it arrives up to a year later. A Seoul news report from January says the experience at the letter museum in Dobong (편지문학관, pyeonji-munhakgwan) is popular.',
       },
       {
         type: 'p',
@@ -5298,17 +6532,17 @@ export const posts: Post[] = [
       {
         type: 'dishes',
         items: [
-          { icon: 'cookie', text: '[두쫀쿠](https://www.google.com/search?tbm=isch&q=%EB%91%90%EC%AB%80%EC%BF%A0) (dujjonku), the Dubai chewy cookie that started the run.' },
-          { icon: 'butter', text: '[버터떡](https://www.google.com/search?tbm=isch&q=%EC%83%81%ED%95%98%EC%9D%B4%20%EB%B2%84%ED%84%B0%EB%96%A1) (beoteo-tteok), the "Shanghai butter rice cake": chewy inside, crisp at the edges.' },
-          { icon: 'baguette_bread', text: '[초코바게트](https://www.google.com/search?tbm=isch&q=%EC%B4%88%EC%BD%94%EB%B0%94%EA%B2%8C%ED%8A%B8) (choco baguette), a baguette with a deep, dark chocolate flavour.' },
-          { icon: 'mango', text: '**양쯔깐루** (Yangzhi Ganlu), the Hong Kong style mango dessert with sago.' },
+          { icon: 'cookie', text: '[dujjonku](https://www.google.com/search?tbm=isch&q=%EB%91%90%EC%AB%80%EC%BF%A0) (두쫀쿠), the Dubai chewy cookie that started the run.' },
+          { icon: 'butter', text: '[beoteo-tteok](https://www.google.com/search?tbm=isch&q=%EC%83%81%ED%95%98%EC%9D%B4%20%EB%B2%84%ED%84%B0%EB%96%A1) (버터떡), the "Shanghai butter rice cake": chewy inside, crisp at the edges.' },
+          { icon: 'baguette_bread', text: '[choco baguette](https://www.google.com/search?tbm=isch&q=%EC%B4%88%EC%BD%94%EB%B0%94%EA%B2%8C%ED%8A%B8) (초코바게트), a baguette with a deep, dark chocolate flavour.' },
+          { icon: 'mango', text: '**Yangzhi Ganlu** (양쯔깐루), the Hong Kong style mango dessert with sago.' },
         ],
       },
       {
         type: 'img',
         src: 'mango-pomelo-sago.jpg',
         alt: 'A square bowl of mango pomelo sago: yellow mango pieces, pomelo and tiny sago pearls in a creamy mango base',
-        caption: 'Mango pomelo sago, the Hong Kong dessert behind 양쯔깐루 (Yangzhi Ganlu).',
+        caption: 'Mango pomelo sago, the Hong Kong dessert behind Yangzhi Ganlu (양쯔깐루).',
         href: 'https://commons.wikimedia.org/wiki/File:MangoPomeloSago_1.jpg',
         credit: { author: 'Thomas.Lu', license: 'CC BY 3.0', licenseUrl: 'https://creativecommons.org/licenses/by/3.0/' },
       },
@@ -5318,7 +6552,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "And the cycle is fast. Yakgwa, tanghulu, Dubai chocolate, 두쫀쿠 (dujjonku), now butter rice cake: a dessert craze in Korea can be over in a few months. Earlier this year, the hottest ones in Seongsu had weekend waits of several hours. By the time you read this, the line may have moved on to something else.",
+        text: "And the cycle is fast. Yakgwa, tanghulu, Dubai chocolate, dujjonku (두쫀쿠), now butter rice cake: a dessert craze in Korea can be over in a few months. Earlier this year, the hottest ones in Seongsu had weekend waits of several hours. By the time you read this, the line may have moved on to something else.",
       },
       { type: 'space' },
       { type: 'h', icon: 'round_pushpin', text: 'Where the lines gather' },
@@ -5329,7 +6563,7 @@ export const posts: Post[] = [
       {
         type: 'list',
         items: [
-          '[연무장길](https://www.google.com/search?tbm=isch&q=%EC%84%B1%EC%88%98%20%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8) (Yeonmujang-gil) in Seongsu. The main street of the old warehouse district, lined with pop-up spaces, bakeries and brunch spots. Weekends are the busiest, and some pop-ups hand out queue tickets or want a reservation on the day.',
+          '[Yeonmujang-gil](https://www.google.com/search?tbm=isch&q=%EC%84%B1%EC%88%98%20%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8) (연무장길) in Seongsu. The main street of the old warehouse district, lined with pop-up spaces, bakeries and brunch spots. Weekends are the busiest, and some pop-ups hand out queue tickets or want a reservation on the day.',
           '[Hongdae](https://www.google.com/search?tbm=isch&q=%ED%99%8D%EB%8C%80) (홍대). Cafés, snack stalls and dessert shops all around the station. Lines tend to be longest on weekends, afternoon into evening.',
         ],
       },
