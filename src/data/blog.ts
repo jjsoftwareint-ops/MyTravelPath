@@ -19,7 +19,7 @@ export type Block =
       href: string
       credit: { author: string; license: string; licenseUrl: string; via?: string } // via: where the file came from (default Wikimedia Commons)
     }
-  | { type: 'photo'; src: string; alt: string; caption: string } // our own photo (file in assets/blog/), shown whole, no outside credit
+  | { type: 'photo'; src: string; alt: string; caption?: string } // our own photo (file in assets/blog/), shown whole, no outside credit; no caption by default (user, 2026-12-03)
   | { type: 'video'; id: string; title: string; caption: string } // YouTube player; id = the part after youtu.be/ (no ?si= tracking)
   | { type: 'route'; cityId: string; pathId: string; text: string } // link to a walking route page
   | { type: 'ad'; slot: 'inArticle' } // a manual AdSense slot, max two per post (see AdSlot.tsx)
@@ -38,6 +38,101 @@ export type Post = {
 }
 
 export const posts: Post[] = [
+  {
+    id: '2026-12-03-1740',
+    title: 'Odeng: how to eat fish-cake skewers at a Korean street cart',
+    description:
+      'How a Korean fish-cake cart works: take a skewer yourself, broth in a paper cup, pay by the number of sticks. Prices, and why it is also called eomuk.',
+    teaser: 'You help yourself, and you pay at the end.',
+    icon: 'oden',
+    date: '2026-12-03',
+    updated: '2026-12-03',
+    keywords: ['Odeng', 'Eomuk', 'FishCake', 'KoreanStreetFood', 'WinterInKorea', 'BusanFood', 'KoreanFood', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'eomuk-skewers-broth.jpg',
+        alt: 'Folded fish cakes on wooden skewers soaking in a steel tray of broth at a street cart, with radish in the next tray',
+        caption: 'Fish-cake skewers in the hot broth, with radish in the tray next to them.',
+        href: 'https://commons.wikimedia.org/wiki/File:Eomuk-kkochi.jpg',
+        credit: { author: 'Choe Kwangmo', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "When it gets cold in Korea, almost every street-food cart has a steaming steel tray of fish cakes on sticks. Most people call it **오뎅** (odeng). The official word is **어묵** (eomuk).",
+      },
+      {
+        type: 'p',
+        text: "It's fish paste pressed into thin sheets, folded onto a long wooden skewer and left to soak in a hot broth. It's soft, a little salty, and it warms your hands and your stomach at the same time.",
+      },
+      {
+        type: 'p',
+        text: "I used to eat odeng a lot in winter, on my way to work in the morning. In **Yeouido** and **Noryangjin**, where many commuters pass, there were many **포차** (pocha), street stalls selling tteokbokki and odeng.",
+      },
+      {
+        type: 'photo',
+        src: 'eomuk-me-hongdae.jpg',
+        alt: 'Me eating an odeng skewer at night beside a street stall in Hongdae, the big pot of broth with skewers in front, face blurred',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'oden', text: 'How the cart works' },
+      {
+        type: 'p',
+        text: "Nobody brings you a plate. You stand at the cart and help yourself:",
+      },
+      {
+        type: 'list',
+        items: [
+          'Take a skewer from the tray and eat it right there, standing.',
+          'Fill a paper cup with broth from the big ladle. You can go back for more.',
+          'Put soy sauce on it. There is usually a spray bottle or a little brush for it on the counter.',
+          'Keep your empty sticks. When you are done, the owner counts them and you pay.',
+        ],
+      },
+      {
+        type: 'p',
+        text: "Bring some cash. Many carts are cash only, and there is no tipping.",
+      },
+      {
+        type: 'img',
+        src: 'eomuk-four-skewers.jpg',
+        alt: 'Four fish-cake skewers on a plastic-covered plate, the one on the right red and spicy, a bottle of soy sauce behind',
+        caption: 'Four skewers. The red one on the right is the spicy kind.',
+        href: 'https://commons.wikimedia.org/wiki/File:%EC%98%A4%EB%8E%85%EA%B3%BC_%EB%A7%A4%EC%9A%B4%EC%98%A4%EB%8E%85.jpg',
+        credit: { author: 'LR0725', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'money_bag', text: 'What it costs' },
+      {
+        type: 'p',
+        text: "In Seoul one skewer is usually about **₩1,000**. In Busan, news reports found ₩1,200 to ₩1,400 for the spicy **불오뎅** (bul-odeng), fire fish cake, at Haeundae Market.",
+      },
+      {
+        type: 'p',
+        text: "Tourist spots can push it. A stall near a famous temple in Busan asked ₩3,000 for one skewer, and it made the national news. If there is no price board, ask before you take one.",
+      },
+      {
+        type: 'p',
+        text: "The broth was always a free extra, so it was news too when some stalls started charging for it: ₩100 for the paper cup, or ₩500 if you only want the broth.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'fish', text: 'Odeng or eomuk?' },
+      {
+        type: 'p',
+        text: "**오뎅** (odeng) comes from Japanese oden, a stew of fish cakes, radish and eggs. **어묵** (eomuk) is the Korean word for the fish cake itself, and it's the one Korea's language guides have asked people to use for decades. At the cart, both work. I say odeng, like most people.",
+      },
+      {
+        type: 'p',
+        text: "Busan is famous for its fish cakes. You will see odeng shops and carts all through its old markets.",
+      },
+      { type: 'route', cityId: 'busan', pathId: 'villages-and-hotspots', text: 'Our Busan walk goes through the Nampo-dong markets, where the fish-cake stalls are' },
+      {
+        type: 'p',
+        text: "I always had mine with soy sauce. When I had to go, I took the broth with me in its paper cup, in my hands.",
+      },
+    ],
+  },
   {
     id: '2026-12-02-1831',
     title: 'Christmas cake in Korea: why the cake is the main event',

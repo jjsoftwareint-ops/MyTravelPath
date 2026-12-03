@@ -145,7 +145,7 @@ function renderBlock(
       return (
         <figure key={i} className="post-figure">
           <img src={`${import.meta.env.BASE_URL}blog/${b.src}`} alt={b.alt} loading="lazy" decoding="async" />
-          <figcaption>{b.caption}</figcaption>
+          {b.caption && <figcaption>{b.caption}</figcaption>}
         </figure>
       )
     case 'video':
