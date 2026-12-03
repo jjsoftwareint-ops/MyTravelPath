@@ -2,7 +2,7 @@ import { Fragment } from "react";
 import { useLocation } from "react-router-dom";
 import { imageSearchUrl, type PopupPage } from "./ImagePopup";
 import Link from "./Link";
-import { framedSrc, internalPath, siteName } from "../framing";
+import { FRAME_OUTSIDE, framedSrc, internalPath, siteName } from "../framing";
 
 // Tiny inline markup for guide text written in travel.ts:
 //   **words**       → highlighted in the accent colour (bold)
@@ -17,6 +17,8 @@ import { framedSrc, internalPath, siteName } from "../framing";
 //     With onLink, every other outside link opens in that popup too (a YouTube link as its player),
 //     except sites that refuse to be framed (src/framing.ts), which keep a new tab. A link to
 //     koreatravelpath.com always stays in the app.
+//     While FRAME_OUTSIDE is off (AdSense, src/framing.ts), place links and Google Images links open a new tab
+//     and only YouTube links use the popup.
 // Emoji need no markup; put them straight in the string.
 const TOKEN = /(\[\[[^\]|]+(?:\|[^\]]+)?\]\]|\*\*.+?\*\*|\{(?:red|blue):[^}]+\}|\[[^\]]+\]\(https:\/\/[^)\s]+\))/g;
 
@@ -64,6 +66,13 @@ export default function RichText({
             city && !/[가-힣]/.test(words) && !words.toLowerCase().includes(city.toLowerCase())
               ? `${city} ${words}`
               : words;
+          if (!FRAME_OUTSIDE) {
+            return (
+              <a key={i} className="link" href={imageSearchUrl(query)} target="_blank" rel="noopener noreferrer">
+                {place[1]}
+              </a>
+            );
+          }
           return (
             <a
               key={i}
@@ -97,7 +106,7 @@ export default function RichText({
             );
           }
           // A Google Images link in a blog post opens the popup too; modified clicks still open a tab.
-          const imageQuery = onPlace ? googleImagesQuery(link[2]) : null;
+          const imageQuery = onPlace && FRAME_OUTSIDE ? googleImagesQuery(link[2]) : null;
           const frame = !imageQuery && onLink ? framedSrc(link[2]) : null;
           return (
             <a

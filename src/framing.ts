@@ -27,6 +27,12 @@ const NO_FRAME = new Set([
 
 const SITE = 'koreatravelpath.com'
 
+// AdSense does not allow ads on pages that frame someone else's site (Program policies, Ad placement: "Placed on pages
+// that frame content"). Until the site is approved, Google Images and outside articles open in a new tab; YouTube's
+// official player is an allowed embed and still plays in the popup. Turn back on only after re-reading the policy
+// (user, 2026-12-03: "let's do that until we get approval").
+export const FRAME_OUTSIDE = false
+
 // A link to this site as an in-app path ("/blog/…/"), else null.
 export function internalPath(href: string): string | null {
   try {
@@ -61,6 +67,7 @@ export function framedSrc(href: string): string | null {
           : null
     if (video) return `https://www.youtube-nocookie.com/embed/${video}`
     if (/(^|\.)youtube\.com$/.test(u.hostname)) return null // channels, search pages
+    if (!FRAME_OUTSIDE) return null
     if (NO_FRAME.has(u.hostname)) return null
     if (/\.pdf$/i.test(u.pathname)) return null // iPhones show only page 1 of a PDF in a frame
     return u.href

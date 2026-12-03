@@ -2,6 +2,7 @@ import { useCallback, useState, type MouseEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { IoCalendarOutline, IoImagesOutline, IoLocationOutline, IoTicketOutline } from 'react-icons/io5'
 import ImagePopup, { imageSearchUrl, type PopupPage } from '../components/ImagePopup'
+import { FRAME_OUTSIDE } from '../framing'
 import Layout from '../components/Layout'
 import Link from '../components/Link'
 import RichText from '../components/RichText'
@@ -19,7 +20,7 @@ function EventCard({ e, onPhotos }: { e: WeekEvent; onPhotos: (query: string) =>
   // A plain tap opens the photos in the site's popup (like place names on path pages); a modified click
   // (new tab, new window) keeps the link's normal behaviour.
   const openPhotos = (ev: MouseEvent<HTMLAnchorElement>) => {
-    if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button !== 0) return
+    if (!FRAME_OUTSIDE || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button !== 0) return
     ev.preventDefault()
     onPhotos(photoQuery(e))
   }
