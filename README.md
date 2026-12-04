@@ -99,6 +99,8 @@ All allow free use; the credit is given in every case.
   https://commons.wikimedia.org/wiki/File:Oeam_Folk_Village,_2006_(4).jpg
 - Asan path banner: *Oeam Folk Village, 2006 (1)*, indytrucks, CC BY 2.0.
   https://commons.wikimedia.org/wiki/File:Oeam_Folk_Village,_2006_(1).jpg
+- Gongju path banner: *Geumseoru Gate Pavilion of Gongsanseong Fortress (2)*, Ashy Minivet, CC0.
+  https://commons.wikimedia.org/wiki/File:Geumseoru_Gate_Pavilion_of_Gongsanseong_Fortress_(2).jpg
 - Incheon card photo: *Incheon Grand Bridge*, Cameron Henderson, public domain.
   https://commons.wikimedia.org/wiki/File:Incheon_Grand_Bridge.jpg
 - Suwon with Hwaseong Fortress path banner: *방화수류정 Banghwa Suryu Pavilion, Hwaseong Fortress*, 김병모, CC0,

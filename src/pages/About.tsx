@@ -20,7 +20,7 @@ export default function About() {
         </p>
         <p>
           The routes cover Seoul, Busan, Jeju, Incheon, Gyeonggi-do,
-          Gangwon-do, Gyeongju, Jeonju and Asan, plus a few themed
+          Gangwon-do, Gyeongju, Gongju, Jeonju and Asan, plus a few themed
           collections such as K-drama filming spots. There is also a{" "}
           <Link className="link" to="/blog">
             blog
