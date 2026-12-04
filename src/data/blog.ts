@@ -39,6 +39,120 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-04-1827',
+    title: 'Janggeumi hanbok: why young Koreans dress as palace maids at Gyeongbokgung',
+    description:
+      'The Dae Jang Geum palace-maid hanbok is the new look at Gyeongbokgung: what it is, why it beat the princess style, and how to rent one.',
+    teaser: 'Nobody wants to be the princess this year.',
+    icon: 'red_paper_lantern',
+    date: '2026-12-04',
+    updated: '2026-12-04',
+    keywords: ['Hanbok', 'JanggeumiHanbok', 'DaeJangGeum', 'Gyeongbokgung', 'HanbokRental', 'KDrama', 'SeoulTravel', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'janggeumi-hanbok-costume.jpg',
+        alt: "A life-size cut-out of a palace maid from the drama Dae Jang Geum, in a blue-green jacket and a long navy skirt, standing in a red wooden palace kitchen with brass bowls on the shelves",
+        caption: "The palace-maid look from Dae Jang Geum, on a cut-out in the drama's kitchen set at the old theme park in Yangju.",
+        href: 'https://commons.wikimedia.org/wiki/File:Korea-Dae_Jang_Geum_Theme_Park-29.jpg',
+        credit: { author: 'karendotcom127', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "Walk around **Gyeongbokgung** this autumn and you'll see something new. Groups of young Korean women in a plain sky-blue jacket, a blue skirt, a white apron and a red ribbon in their hair. Some even carry a wooden rice spatula.",
+      },
+      {
+        type: 'p',
+        text: "It's the [janggeumi hanbok](https://www.google.com/search?tbm=isch&q=%EC%9E%A5%EA%B8%88%EC%9D%B4%20%ED%95%9C%EB%B3%B5) (장금이 한복), the clothes of a palace kitchen maid from the drama **Dae Jang Geum**. The red ribbon is a [daenggi](https://www.google.com/search?tbm=isch&q=%EB%8C%95%EA%B8%B0%20%EB%A8%B8%EB%A6%AC) (댕기), tied at the end of a long braid.",
+      },
+      {
+        type: 'p',
+        text: "I laughed when I first saw it. I watched every episode of that drama, and now people walk around the palace dressed as Jang-geum's friends from the kitchen.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'camera_with_flash', text: 'The maid, not the princess' },
+      {
+        type: 'p',
+        text: "For years the usual rental was the princess look: pink or pastel silk, gold patterns, a wide skirt. Many shops also rent **fusion hanbok** with lace, glitter and big hoop petticoats.",
+      },
+      {
+        type: 'img',
+        src: 'gyeongbokgung-hanbok-jump.jpg',
+        alt: 'A young woman in a pink hanbok jumping in front of the main throne hall of Gyeongbokgung on a sunny winter day',
+        caption: 'The classic pink hanbok in front of the throne hall at Gyeongbokgung.',
+        href: 'https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Hanbok_06_(32957992201).jpg',
+        credit: { author: 'Korea.net / Korean Culture and Information Service', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "Young Korean women now say the fusion style feels a bit tacky. The maid clothes feel real, like you stepped into the drama as one of the characters. And they're funny on camera. People film short videos walking in tiny palace-maid steps or dancing to K-pop in front of the halls. One dance video in the maid look and a **bobusang** (보부상), old travelling peddler, costume passed 900,000 views.",
+      },
+      {
+        type: 'p',
+        text: "Hanbok shops near the palace feel it. One shop told a Korean newspaper that almost all its customers used to be foreign tourists. Now three or four in ten are Korean. The funny part is that many of these young women have never watched the drama.",
+      },
+      {
+        type: 'p',
+        text: "The timing fits, too. This October the government started a campaign to wear hanbok properly, and rental shops near the palaces promised to stock more traditional hanbok.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'h', icon: 'television', text: 'The drama behind it' },
+      {
+        type: 'p',
+        text: "Dae Jang Geum (대장금), called **Jewel in the Palace** in English, came out over twenty years ago on MBC. It has 54 episodes. **Lee Young-ae** plays Jang-geum, an orphan girl who starts in the royal kitchen, the **suragan** (수라간), and later becomes the king's first female doctor.",
+      },
+      {
+        type: 'img',
+        src: 'dae-jang-geum-palace-kitchen-set.jpg',
+        alt: 'The royal kitchen set from Dae Jang Geum: a red wooden hall with low tables, iron pots and rows of dishes',
+        caption: 'The royal kitchen set from the drama, where Jang-geum learns to cook.',
+        href: 'https://commons.wikimedia.org/wiki/File:Korea-Dae_Jang_Geum_Theme_Park-41.jpg',
+        credit: { author: 'karendotcom127', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "It was huge. The whole country watched it, and it was sold to about 90 countries. At home we watched it together in the evening, and I always got hungry. Every episode had a royal dish in it, and the kitchen maids fought over who cooked best for the king.",
+      },
+      {
+        type: 'p',
+        text: "Jang-geum's friends in the kitchen wore exactly this blue jacket and apron. So when I see it at Gyeongbokgung, I don't see a costume. I see the girls from the suragan.",
+      },
+      {
+        type: 'p',
+        text: "I also visited **Dae Jang Geum Park** (대장금파크) in Yongin, south of Seoul, MBC's big outdoor set where its historical dramas are filmed. Palace gates, a market street, village houses with thatched roofs. Walking there felt like being an extra waiting for the camera to roll. It's out in the countryside, so it's a day trip, not a quick stop.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'admission_tickets', text: 'How to rent one at Gyeongbokgung' },
+      {
+        type: 'p',
+        text: "Most rental shops are on the streets around **Gyeongbokgung Station** (Line 3). A basic hanbok for four hours is about ₩15,000 to ₩25,000. Themed outfits can cost more, and a simple braid or hair bun is sometimes included, sometimes up to ₩10,000.",
+      },
+      {
+        type: 'list',
+        items: [
+          '**Go in the morning.** The maid sets run out first. On a weekday morning in late November, every maid set at one shop near the palace was already booked.',
+          '**Wear it into the palace.** In a hanbok, entry to Gyeongbokgung is free (otherwise ₩3,000). It also works at Changdeokgung, Changgyeonggung, Deoksugung and Jongmyo. You need a hanbok top and skirt or trousers; a jacket over jeans does not count.',
+          'Gyeongbokgung is {red:closed on Tuesdays}. From November to February it is open 9:00 to 17:00, last entry at 16:00.',
+          '**Dress warm underneath.** A rental hanbok is thin, and the big palace courtyards are windy in winter.',
+        ],
+      },
+      {
+        type: 'p',
+        text: "I rented a hanbok once with my bestie. The skirt was long and I kept stepping on it, and the wind went straight through the thin silk. We still stayed until the light got soft over the pond at **Gyeonghoeru**. If I go again, I'll pick the maid look and a spatula.",
+      },
+      {
+        type: 'route',
+        cityId: 'seoul',
+        pathId: 'seoul-palaces',
+        text: 'Gyeongbokgung and the four other palaces, with their opening days, on our palace walk',
+      },
+      {
+        type: 'p',
+        text: "Palaces are a date spot in Seoul too. More on that in my post on [palace dates and museum shops](https://koreatravelpath.com/blog/palace-dates-and-museum-shops/).",
+      },
+    ],
+  },
+  {
     id: '2026-12-03-1740',
     title: 'Odeng: how to eat fish-cake skewers at a Korean street cart',
     description:
