@@ -118,6 +118,12 @@ export const posts: Post[] = [
         text: "Jang-geum's friends in the kitchen wore exactly this blue jacket and apron. So when I see it at Gyeongbokgung, I don't see a costume. I see the girls from the suragan.",
       },
       {
+        type: 'video',
+        id: 'q7HQZOrVX6g',
+        title: 'Jewel in the Palace official trailer, Channel K',
+        caption: 'A short trailer for the drama. Video: Channel K India on YouTube.',
+      },
+      {
         type: 'p',
         text: "I also visited **Dae Jang Geum Park** (대장금파크) in Yongin, south of Seoul, MBC's big outdoor set where its historical dramas are filmed. Palace gates, a market street, village houses with thatched roofs. Walking there felt like being an extra waiting for the camera to roll. It's out in the countryside, so it's a day trip, not a quick stop.",
       },
