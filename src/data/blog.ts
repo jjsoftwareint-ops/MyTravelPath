@@ -39,6 +39,106 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-05-2010',
+    title: 'Skiing in Korea without a car: shuttle buses from Seoul and which resort to pick',
+    description:
+      'How to go skiing from Seoul without a car: the train to Elysian Gangchon, shuttle buses to Vivaldi Park, the KTX to Yongpyong, day tours and first-day tips.',
+    teaser: 'I learned one move on my first day: make an A.',
+    icon: 'skier',
+    date: '2026-12-05',
+    updated: '2026-12-05',
+    keywords: ['KoreaSki', 'SkiingInKorea', 'ElysianGangchon', 'VivaldiPark', 'Yongpyong', 'Snowboard', 'KoreaWinter', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'yongpyong-ski-slopes.jpg',
+        alt: 'A wide view of snowy ski slopes on forested mountains at Yongpyong, with a flat white base area and resort hotels on the right under a blue sky',
+        caption: "The slopes at Yongpyong in Pyeongchang, Korea's oldest ski resort.",
+        href: 'https://commons.wikimedia.org/wiki/File:Ski_slopes_of_YongPyong_Resort,_2013-03-10.jpg',
+        credit: { author: 'Kalatpadai', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "I went skiing in Korea as a university student. None of us had a car, so we took the bus from Seoul, bought an unlimited lift ticket and stayed on the slopes until our legs were shaking.",
+      },
+      {
+        type: 'p',
+        text: "You can do the same as a visitor. The ski resorts are a couple of hours from Seoul, and most of them run buses or sit near a train station. The season has already started: **Yongpyong** opened on 22 November and **Elysian Gangchon** on 28 November. Most resorts stay open into March.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'h', icon: 'train', text: 'Pick a resort by how you get there' },
+      {
+        type: 'p',
+        text: "Without a car, I'd choose the resort by how easy it is to reach.",
+      },
+      {
+        type: 'list',
+        items: [
+          "**Elysian Gangchon** in Chuncheon is the easiest. It sits by **Baegyang-ri Station** on the Gyeongchun Line, the train you can catch in eastern Seoul, and in the ski season a free shuttle waits at the exit. It's a smaller resort, good for a first day.",
+          "**Vivaldi Park** in Hongcheon is big and busy. This season its shuttle buses run from Seoul, Gyeonggi and Incheon until 1 March. Book a seat on the resort's website before you go.",
+          "**Yongpyong** in Pyeongchang is where the Winter Olympics slalom races were held. Take the KTX from **Seoul Station** or **Cheongnyangni** to **Jinbu Station**, then a local bus or a taxi. It's far enough that two days feel better than one.",
+        ],
+      },
+      {
+        type: 'p',
+        text: "If you don't want to plan anything, book a day tour. One Vivaldi Park package costs about ₩110,000 for the round-trip bus from Hongdae or Euljiro, a 7-hour lift ticket, skis and ski clothes. For about ₩135,000 you also get a one-hour lesson in English. It's for foreign visitors only, so bring your passport, and bring your own gloves and goggles, because they aren't included.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'skier', text: 'Make an A with your skis' },
+      {
+        type: 'p',
+        text: "On my first day a friend taught me one thing: make an A with your skis. Tips close together, tails wide apart. That shape slows you down and stops you. In English lessons they call it the pizza.",
+      },
+      {
+        type: 'p',
+        text: "I fell a lot anyway. With an unlimited ticket I didn't mind. Every time I fell, I got up, took the lift again and tried once more. By the afternoon I could get down the beginner slope without sitting in the snow.",
+      },
+      {
+        type: 'p',
+        text: "Rent your gear at the resort or at the rental shops on the road in. They rent ski jackets and trousers too, so you don't have to pack ski clothes. Underneath, wear warm layers, the same as for [a December day in Seoul](https://koreatravelpath.com/blog/2026-11-11-1728/). Weekdays are much quieter than weekends.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'snowboarder', text: 'Ski or snowboard?' },
+      {
+        type: 'p',
+        text: "I only tried skiing. Someday I want to try snowboarding, because I like surfing, and people say riding a board on snow feels close to riding a wave. You see a lot of snowboarders on Korean slopes, most of them young.",
+      },
+      {
+        type: 'p',
+        text: "If you surf or skateboard, a board might suit you. If you've done neither, most people find skis easier on the first day, because standing up and stopping come faster.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'hot_springs', text: 'Night skiing, barbecue and a hot bath' },
+      {
+        type: 'p',
+        text: "Korean resorts keep many slopes lit after dark, so you can go on skiing into the night. The snow gets harder and colder, and the white slopes under the lights look really pretty.",
+      },
+      {
+        type: 'photo',
+        src: 'samgyeopsal-after-skiing.jpg',
+        alt: 'Rolled slices of pork belly and a long piece of kimchi sizzling on a tilted grill pan, next to a steel tray of lettuce, sauces, bean sprouts and pickled radish, and a bowl of spring onion salad on a wooden table',
+      },
+      {
+        type: 'p',
+        text: "The evening was my favourite part. After skiing we ate **samgyeopsal** (삼겹살), grilled pork belly wrapped in lettuce with kimchi. We were so hungry we kept ordering more. Then we went to the hot spa and sat in the warm water until our legs stopped hurting.",
+      },
+      {
+        type: 'p',
+        text: "Many resorts have a spa, a sauna or a water park, like **Ocean World** at Vivaldi Park. Back in Seoul, a [jjimjilbang](https://koreatravelpath.com/blog/2026-11-20-0617/) does the same job.",
+      },
+      {
+        type: 'route',
+        cityId: 'gangwon-do',
+        pathId: 'winter-trekking',
+        text: 'Not a skier? Our Gangwon winter map has cable cars, snow walks and hot springs',
+      },
+      {
+        type: 'p',
+        text: "If I go again this winter, I'll take the train to Gangchon and finally rent a snowboard.",
+      },
+    ],
+  },
+  {
     id: '2026-12-04-1827',
     title: 'Janggeumi hanbok: why young Koreans dress as palace maids at Gyeongbokgung',
     description:
