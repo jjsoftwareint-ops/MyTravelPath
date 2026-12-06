@@ -39,6 +39,100 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-06-1912',
+    title: 'Ondol: why Korean floors are warm, and why everyone sits on them',
+    description:
+      "What ondol is, how Korea's heated floors work from the old fire hole to today's apartments, and what it means for a winter stay in Korea.",
+    teaser: 'In a Korean home, the warmest seat is the floor.',
+    icon: 'fire',
+    date: '2026-12-06',
+    updated: '2026-12-06',
+    keywords: ['Ondol', 'KoreanCulture', 'HeatedFloor', 'Hanok', 'Yeontan', 'KoreaWinter', 'KoreanHome', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'ondol-fire-hole-woodburn.jpg',
+        alt: 'A woodburned picture of a hanok wall with a paper window and a lattice door; below it, a woman in a headscarf crouches by a small stone fire hole, feeding the fire that heats the room above',
+        caption: 'Feeding the fire hole under a hanok room: an ondol scene burned into wood by the woodburning master Kim Yeong-jo, for a heritage calendar.',
+        href: 'https://commons.wikimedia.org/wiki/File:2022_%EB%AC%B8%ED%99%94%EC%9C%A0%EC%82%B0_%EB%8B%AC%EB%A0%A5_%EB%82%99%ED%99%94%EC%9E%A5_%EC%9D%B4%EB%AF%B8%EC%A7%80_%EB%82%99%ED%99%94%EC%9E%A5_%EB%B3%B4%EC%9C%A0%EC%9E%90_%EA%B9%80%EC%98%81%EC%A1%B0_%E4%BD%9C_12%EC%9B%94_%EC%98%A8%EB%8F%8C%EB%AC%B8%ED%99%94.jpg',
+        credit: { author: 'Cultural Heritage Administration', license: 'KOGL Type 1', licenseUrl: 'https://www.kogl.or.kr/info/licenseType1.do', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "In Korea you take your shoes off at the door, and in winter the first thing you notice is the floor. It's warm. Not a little warm, really warm, like a stone that has been in the sun all day.",
+      },
+      {
+        type: 'p',
+        text: "That's **ondol** (온돌), Korea's underfloor heating. The word means \"warm stone\". Koreans have heated their rooms from below for many centuries, and it shaped how we live: we sit on the floor, eat at low tables on the floor and sleep on the floor.",
+      },
+      {
+        type: 'p',
+        text: "I grew up on warm floors. Until I moved to Berlin, I never lived in a home without one.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'h', icon: 'fire', text: 'How the old ondol works' },
+      {
+        type: 'p',
+        text: "In a traditional house the fire burns in a fire hole, the **agungi** (아궁이), usually in the kitchen, which sits lower than the rooms. The heat and smoke run through channels under flat stones, the **gudeul** (구들), and leave by a chimney on the far side of the house. The stones soak up the heat and keep the room warm long after the fire is out.",
+      },
+      {
+        type: 'p',
+        text: "The same fire also boiled the rice in the big iron pot above it. One fire, dinner and a warm room.",
+      },
+      {
+        type: 'p',
+        text: "The floor is never warm everywhere. The spot nearest the fire is the **araenmok** (아랫목), the hottest part of the room, and the far side is the **winmok** (윗목). The araenmok went to grandparents and guests. In many homes a bowl of rice waited there under a blanket for whoever came home late.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'houses', text: "My grandma's yeontan" },
+      {
+        type: 'p',
+        text: "When I was a baby, I lived in my grandma's hanok. I still remember its big wooden door with a round ring for a handle. As far as I remember, she heated the floor with **yeontan** (연탄), round coal briquettes with holes through them.",
+      },
+      {
+        type: 'p',
+        text: "The toilet was out in the front yard, so going there at night in winter was so cold. When I came back, I got under the blanket and put my back flat on the warm floor. I still remember that feeling. I also ate a lot of mandarins on that floor, haha.",
+      },
+      {
+        type: 'photo',
+        src: 'yeontan-hanok-yard-ai.jpg',
+        alt: 'Round black coal briquettes stacked against a stone wall with a tiled top, in the sunny yard of a hanok with wooden lattice doors and a raised wooden floor',
+        caption: 'AI-generated illustration',
+      },
+      {
+        type: 'p',
+        text: "A standard yeontan weighs about 3.5 kg and has 22 holes, so it burns slowly and evenly. For decades most Korean homes burned them. Someone had to get up in the night to change the briquette, or the floor went cold by morning.",
+      },
+      {
+        type: 'p',
+        text: "They had a dark side too. The gas could leak up through cracks in the floor, and carbon monoxide poisoning was a real fear in those winters. Today only a few older homes still burn yeontan, and every winter volunteers carry briquettes up the steep lanes to them. You also still meet yeontan in barbecue restaurants, where pork is grilled over it.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'bed', text: 'Ondol today, and on your trip' },
+      {
+        type: 'p',
+        text: "Now most Korean apartments have hot-water pipes under the floor, heated by a gas boiler. I lived in apartments like that all my life in Korea. The idea hasn't changed: warm floor, shoes off, and the floor is where you sit.",
+      },
+      {
+        type: 'list',
+        items: [
+          "**Hanok stays:** you sleep on a thin mattress, a **yo** (요), laid on the warm floor. Some rooms get very hot at night, so ask how to turn it down. More in my post on [whether a hanok stay is worth it](https://koreatravelpath.com/blog/2026-11-12-1825/).",
+          "**Jjimjilbang:** people lie down right on the heated floor to warm up. How it works is in my [Korean sauna post](https://koreatravelpath.com/blog/2026-11-20-0617/).",
+          '**Restaurants with floor seats:** you sit on a cushion at a low table, so wear socks without holes and trousers you can sit cross-legged in.',
+          '**A Korean flat or guesthouse:** the floor heating has its own control panel on the wall, often only in Korean. Ask your host which button is which.',
+        ],
+      },
+      {
+        type: 'p',
+        text: "Floor heating dries the air a lot. In Berlin I'm fine with a radiator, but I don't like dry air, so I always run a humidifier with any heater. In a Korean hotel room, a wet towel hung over a chair helps too.",
+      },
+      {
+        type: 'p',
+        text: "If you visit in winter, sit on the floor for a while. It's the warmest place in the room.",
+      },
+    ],
+  },
+  {
     id: '2026-12-05-2010',
     title: 'Skiing in Korea without a car: shuttle buses from Seoul and which resort to pick',
     description:
