@@ -3414,7 +3414,7 @@ export const cities: City[] = [
         seoDescription:
           'Easy snow walks and cable cars in Gangwon-do: Seoraksan, the Goblin fir forest at Odaesan, the Balwangsan skywalk, Wondae-ri birch forest, sheep farms and hot springs.',
         duration: 'Day trips, 1–2 days',
-        updated: '2026-12-02',
+        updated: '2026-12-06',
         tags: [{ icon: 'snow', label: 'Snow walks' }, { icon: 'cablecar', label: 'Cable cars' }],
         image: 'gangwon-winter.jpg',
         imageCredit: 'Photo: Sohyeon Bak · CC BY-SA 3.0',
@@ -3491,6 +3491,7 @@ export const cities: City[] = [
               places: [
                 "[[Balwangsan cable car|평창 발왕산 관광케이블카 겨울]], from Dragon Plaza at Mona Yongpyong, about 20 minutes up to the 1,458 m summit.",
                 "[[Balwangsan Ki Skywalk|평창 발왕산 기 스카이워크 겨울]], the glass-floored skywalk at the summit, with frost on the trees in winter and the Baekdudaegan ridges all around.",
+                "[[Thousand-year yew forest path|발왕산 천년주목숲길 겨울]], a gentle deck loop of about 2.4 km from the top station through old yew trees to the 1,458 m summit. Built for wheelchairs and prams, but icy in winter, so walk slowly.",
                 "[[Mona Yongpyong ski slopes|평창 모나용평 스키장 겨울]], the ski slopes round the same base, with ski and snowboard rental.",
                 "[[Alpensia ski jump|평창 알펜시아 스키점프센터 겨울]], the 2018 Olympic ski jump, with a monorail and an elevator to a lookout at the top.",
               ],
@@ -3506,9 +3507,10 @@ export const cities: City[] = [
               title: 'Daegwallyeong ranches',
               places: [
                 "[[Daegwallyeong sheep farm|평창 대관령양떼목장 겨울]], hills at about 850 m with a 1.2 km path round the fence and hay feeding in the barn. Taxi about 10 minutes from Hoenggye bus terminal.",
-                "[[Daegwallyeong Sky Ranch|평창 대관령 하늘목장 겨울]], wide ridges over 1,000 m with horses and sheep, and a tractor wagon up the hill (check whether it runs in winter).",
+                "[[Daegwallyeong Sky Ranch|평창 대관령 하늘목장 겨울]], wide ridges over 1,000 m with horses and sheep. A tractor wagon climbs to the wind turbines at the top in about 15 minutes, in the snow too, and you can feed the sheep hay afterwards.",
                 "[[Samyang Round Hill|평창 대관령 삼양라운드힐 겨울]], Korea's biggest ranch, with wind turbines along the snowy ridge.",
                 "[[Samyang Round Hill East Sea lookout|평창 삼양라운드힐 동해전망대 겨울]], the top of the ranch at about 1,140 m, looking out to the East Sea on clear days.",
+                "[[Silver Bell Church|평창 실버벨교회 겨울]], a tiny white church on a hill by the Daegwallyeong tollgate, open day and night. Pull the rope to ring the bell yourself, and come after dark when it is lit up.",
               ],
             },
             {
@@ -3542,6 +3544,11 @@ export const cities: City[] = [
             "🧤 Dress for the wind on the summits and the ranch hills: hat, gloves and a warm layer, even on a sunny day.",
             "♨️ Save a hot spring for the end of the Seoraksan day.",
             "🚕 Take a taxi between the ranches, Balwangsan and Alpensia; they are 10 to 20 minutes apart.",
+            "⏰ On winter weekends, be at the **Balwangsan cable car** for the **09:00** opening, before the queues build. A ticket booked on Naver, even on the day, costs less than at the counter. On the 18-minute ride down the cabin is just your group, so play your own music.",
+            "❄️ At the **Daegwallyeong Snow Festival**, walk the snow wall: about **6 m** high and **120 m** long, with side lanes where it is easy to get lost and small lit ice rooms along the way.",
+            "🚜 Walking up **Sky Ranch** takes over an hour; the tractor wagon does it in 15 minutes. It gives you about 15 minutes at the top and stops twice on the way down for photos, 45 minutes in all. Take a late one for sunset behind the wind turbines, then a yogurt ice cream at the ranch café.",
+            "🔔 Bring a small light to **Silver Bell Church** after dark: it makes the photos glow. The rope for the bell is heavier than it looks.",
+            "🍽️ Daegwallyeong's two dishes are **osam bulgogi**, squid and pork in spicy gochujang sauce with rice fried in the pan at the end, and **hwangtae**, dried pollack. Hoenggye has a whole lane of osam bulgogi places, a short walk from the Snow Festival.",
             "🔗 Nami Island has its own walk on the Gapyeong page, and the Sokcho and Gangneung maps on this site cover the coast.",
           ],
         },
