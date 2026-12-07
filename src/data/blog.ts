@@ -39,6 +39,100 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-07-1745',
+    title: 'Yuja-cha: the Korean winter tea for a sore throat, and the jar worth taking home',
+    description:
+      'What yuja-cha (Korean citron tea) is, why Koreans make it when someone catches a cold, how to drink it, and how to bring a jar home.',
+    teaser: 'The cup a Korean family makes you when you catch a cold.',
+    icon: 'hot_beverage',
+    date: '2026-12-07',
+    updated: '2026-12-07',
+    keywords: ['Yujacha', 'YujaTea', 'CitronTea', 'Yuzu', 'KoreanTea', 'KoreaWinter', 'KoreanFood', 'Goheung', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'yuja-tea-seoul-cafe.jpg',
+        alt: 'A wide white cup of pale yellow yuja tea on a wooden saucer, with thin strips of citron peel floating in it, on a café tray',
+        caption: 'A cup of yuja-cha in a Seoul café, with the thin strips of peel in the tea.',
+        href: 'https://commons.wikimedia.org/wiki/File:Korean_yuja_tea.jpg',
+        credit: { author: 'Drew Lietzow', license: 'Public domain', licenseUrl: 'https://commons.wikimedia.org/wiki/File:Korean_yuja_tea.jpg', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'When someone in a Korean home catches a cold in winter, a jar comes out of the fridge. Someone spoons a thick orange marmalade into a mug, pours hot water over it and hands it to you. That is **yuja-cha** (유자차), Korean citron tea.',
+      },
+      {
+        type: 'p',
+        text: "When I had a cold as a kid, there was always a cup of it waiting for me. It's sweet, a little sour and a little bitter, and it smells like a very fragrant lemon. I held the mug with both hands and drank it slowly. The soft peel at the bottom I always ate last.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'h', icon: 'tangerine', text: 'What yuja is' },
+      {
+        type: 'p',
+        text: "**Yuja** (유자) is a small, bumpy yellow citrus. You may know it by its Japanese name, yuzu. It's the same fruit. It is too sour and too full of seeds to eat like a mandarin, so in Korea it goes into a jar with sugar.",
+      },
+      {
+        type: 'p',
+        text: 'Most of it grows on the warm south coast. **Goheung** (고흥) in South Jeolla grows about 60 percent of Korea\'s yuja, and the farmers pick it in November. So late autumn is when the fresh yuja arrives and many families make a new jar.',
+      },
+      {
+        type: 'p',
+        text: "The fruit is rich in vitamin C, and that's the old reason Koreans drink it for a cold. I can't promise it cures anything. But a hot, sweet drink is really kind to a sore throat, and it warms you up from the inside.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'teacup_without_handle', text: 'How you make it and drink it' },
+      {
+        type: 'img',
+        src: 'yuja-tea-and-marmalade.jpg',
+        alt: 'A small bowl of golden yuja marmalade full of peel strips, next to a glass mug of yuja tea',
+        caption: 'Yuja marmalade, yuja-cheong (유자청), and the tea made from it.',
+        href: 'https://commons.wikimedia.org/wiki/File:Yujacha.jpg',
+        credit: { author: 'National Institute of Korean Language', license: 'CC BY-SA 2.0 KR', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'The jar holds **yuja-cheong** (유자청), a kind of marmalade. The whole fruit is sliced thin, peel and all, and packed with about the same weight of sugar or honey. After a while the sugar melts into a golden syrup full of soft peel.',
+      },
+      {
+        type: 'p',
+        text: 'To make a cup, stir two or three spoonfuls into hot water. The peel sinks, and most people eat it at the end with the spoon. It tastes a bit like candied lemon peel.',
+      },
+      {
+        type: 'p',
+        text: "You don't need a Korean kitchen to try it. Most Korean cafés have yuja-cha on the menu in winter, next to ginger tea and jujube tea. In summer the same marmalade becomes **yuja ade** (유자에이드), with ice and sparkling water. At home people also stir it into black tea or spread it on toast like jam.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'shopping_bags', text: 'Taking a jar home' },
+      {
+        type: 'img',
+        src: 'yuja-tea-jar.jpg',
+        alt: 'A glass jar of yuja tea marmalade with a gold lid and a label reading Yuzu Tea, Traditional Korean Tea',
+        caption: 'A jar for export, labelled "Yuzu Tea" in English and yuja-cha (유자차) in Korean.',
+        href: "https://commons.wikimedia.org/wiki/File:T'Best_Yuzu_Tea.jpg",
+        credit: { author: 'Achim Raschka', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "A jar of yuja-cha is one of the easiest food gifts to take home from Korea. Every supermarket has a shelf of them, often labelled **honey citron tea** in English, and some mix in ginger. Online, a 1 kg jar costs roughly ₩7,000 to ₩11,000.",
+      },
+      {
+        type: 'list',
+        items: [
+          "**Put it in your checked bag.** On international flights, liquids and pastes over 100 ml can't go in your hand luggage, and a jar of marmalade counts as one. Wrap it in clothes and put it in a plastic bag in case the lid leaks.",
+          '**Keep it in the fridge once it is open.** It keeps for months there.',
+        ],
+      },
+      {
+        type: 'p',
+        text: "You can find it abroad too. In Berlin I sometimes buy a jar at the Asia mart. On a grey winter afternoon a cup of it tastes like home.",
+      },
+      {
+        type: 'p',
+        text: "If you are in Korea this winter and feel a cold coming, order a hot yuja-cha in any café. It's the first thing my family would make for you.",
+      },
+    ],
+  },
+  {
     id: '2026-12-06-1912',
     title: 'Ondol: why Korean floors are warm, and why everyone sits on them',
     description:
