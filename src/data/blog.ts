@@ -39,6 +39,113 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-08-2207',
+    title: "Hoppang: the hot steamed buns in every Korean convenience store's steamer",
+    description:
+      "What hoppang is, what's inside (red bean, vegetable, pizza), how to eat one without burning your tongue, and where to buy it in Korea in winter.",
+    teaser: 'The bread you have to blow on before you bite.',
+    icon: 'dumpling',
+    date: '2026-12-08',
+    updated: '2026-12-08',
+    keywords: ['Hoppang', 'Jjinppang', 'SteamedBun', 'KoreanSnack', 'ConvenienceStore', 'KoreaWinter', 'KoreanFood', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'hoppang-red-bean.jpg',
+        alt: 'A white steamed bun torn in two, showing a thick dark red bean filling inside',
+        caption: 'A red bean hoppang, torn in half.',
+        href: 'https://commons.wikimedia.org/wiki/File:%ED%98%B8%EB%B9%B5_01_02.jpg',
+        credit: { author: 'National Institute of Korean Language', license: 'CC BY-SA 2.0 KR', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'When the air turns cold in Korea, a round glass steamer appears next to the counter in convenience stores. Inside, soft white buns sit on the racks, warm and a little damp from the steam. That is **hoppang** (호빵).',
+      },
+      {
+        type: 'p',
+        text: 'The name is simple. **Ho** (호) is the sound you make when you blow on something hot, and **ppang** (빵) means bread. So it is the bread you blow on before you bite.',
+      },
+      {
+        type: 'p',
+        text: 'For me hoppang is a winter thing. When I was at school, I bought one at the small corner shop on the way home. These days I just get it at a convenience store. It is easier, and there is one on almost every corner.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'h', icon: 'bread', text: "What's inside" },
+      {
+        type: 'p',
+        text: 'Hoppang is the packaged version of **jjinppang** (찐빵), Korean steamed bread. The dough is soft, white and a little sweet, and the filling sits in the middle. Koreans have been buying it every winter for more than fifty years, and the name now means almost any steamed bun like this.',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Danpat** (단팥), sweet red bean paste: the classic one.',
+          '**Yachae** (야채), vegetable: a savoury filling, a bit like the inside of a dumpling.',
+          '**Pizza** (피자): tomato sauce and cheese, for people who want something salty.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Every winter there are new flavours as well. This year the company that made the first hoppang brought out twenty new ones, with fillings like taco, basil cheese and taro milk tea. The convenience store chains sell their own too, from a spicy pizza bun to a curry one.',
+      },
+      {
+        type: 'p',
+        text: 'I like both red bean and vegetable. Sometimes, not often, I take a pizza one.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'glass_of_milk', text: 'How I eat it' },
+      {
+        type: 'img',
+        src: 'hoppang-whole.jpg',
+        alt: 'A single round white steamed bun with a soft, wrinkled top on a white background',
+        caption: 'A whole hoppang, fresh from the steamer.',
+        href: 'https://commons.wikimedia.org/wiki/File:%ED%98%B8%EB%B9%B5_01_01.jpg',
+        credit: { author: 'National Institute of Korean Language', license: 'CC BY-SA 2.0 KR', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'Each bun sits on a thin sheet of paper. Peel it off the bottom first.',
+      },
+      {
+        type: 'p',
+        text: 'Then I eat the bottom half first and leave the top for later, because the filling inside is really hot. If you bite straight into the middle, you will burn your tongue. Blow on it, like the name says.',
+      },
+      {
+        type: 'p',
+        text: "The funny thing is, I like to drink milk with it. A hot red bean bun and a glass of cold milk go really well together, at least for me.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'convenience_store', text: 'Where to buy one' },
+      {
+        type: 'img',
+        src: 'hoppang-steamer.jpg',
+        alt: 'A round red and glass bun steamer with metal racks, standing on the counter of a convenience store',
+        caption: 'The hoppang steamer on a convenience store counter.',
+        href: 'https://commons.wikimedia.org/wiki/File:Hoppang_machine.jpg',
+        credit: { author: 'TFurban', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'At a **convenience store** (편의점, pyeonuijeom) the buns wait in the glass steamer by the counter, so you get one hot right away. This winter one bun costs about **₩1,500 to ₩1,900**, and there is often a **2+1** deal: buy two and the third is free.',
+      },
+      {
+        type: 'p',
+        text: 'Supermarkets sell packs of hoppang to warm up at home in the microwave. We did that at home too. At a **traditional market** (전통시장, jeontong sijang) you can find bigger handmade jjinppang, often steamed right at the stall. Sometimes we bought them there too.',
+      },
+      {
+        type: 'p',
+        text: "The most famous jjinppang comes from **Anheung** (안흥) in Hoengseong, Gangwon-do. The dough rises with **makgeolli** (막걸리), Korean rice wine, and travellers on the old road to the East Sea used to stop there for a bun.",
+      },
+      {
+        type: 'p',
+        text: 'Outside Korea it is harder. I bought hoppang once at the Asia mart in Berlin, but it was too pricey. So for me it is something I eat in Korea.',
+      },
+      {
+        type: 'p',
+        text: "If you are in Korea this winter, walk into a convenience store on a cold evening and take one from the steamer. Red bean if it's your first time.",
+      },
+    ],
+  },
+  {
     id: '2026-12-07-1745',
     title: 'Yuja-cha: the Korean winter tea for a sore throat, and the jar worth taking home',
     description:
