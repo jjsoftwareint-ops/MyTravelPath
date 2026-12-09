@@ -51,11 +51,11 @@ export const posts: Post[] = [
     body: [
       {
         type: 'img',
-        src: 'goblin-yeongjin-beach.jpg',
-        alt: 'A wide view of Yeongjin Beach in Jumunjin on a grey winter day, with people on the sand and the Goblin breakwater on the right',
-        caption: 'Yeongjin Beach in Jumunjin, December 2016, a few weeks after Goblin started. The breakwater is on the right.',
-        href: 'https://commons.wikimedia.org/wiki/File:%EC%98%81%EC%A7%84%ED%95%B4%EB%B3%80_2016-12-18_12.41.41.jpg',
-        credit: { author: 'Choe Kwangmo', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+        src: 'goblin-seongnamsa-steps.jpg',
+        alt: 'Stone steps climbing between round green shrubs to the main hall of Seongnamsa temple in Anseong',
+        caption: 'The stone steps up to the main hall of Seongnamsa in Anseong.',
+        href: 'https://commons.wikimedia.org/wiki/File:%EC%95%88%EC%84%B1_%EC%84%9D%EB%82%A8%EC%82%AC_%EB%8C%80%EC%9B%85%EC%A0%84.jpg',
+        credit: { author: 'Academy of Korean Studies (Yu Nam-hae)', license: 'KOGL Type 1', licenseUrl: 'https://www.kogl.or.kr/info/licenseType1.do', via: 'Wikimedia Commons' },
       },
       {
         type: 'p',
@@ -84,6 +84,14 @@ export const posts: Post[] = [
       {
         type: 'p',
         text: "That was filmed on the breakwater at **Yeongjin Beach** (영진해변) in Jumunjin, north of Gangneung, in October 2016. During the shoot the sea came over the breakwater, and the crew had to move in a hurry. I went there once. I don't remember the year anymore, only that it was cold and grey, and I didn't bring flowers. People were waiting at the end of the breakwater to take their photo one by one.",
+      },
+      {
+        type: 'img',
+        src: 'goblin-yeongjin-beach.jpg',
+        alt: 'A wide view of Yeongjin Beach in Jumunjin on a grey winter day, with people on the sand and the Goblin breakwater on the right',
+        caption: 'Yeongjin Beach in Jumunjin, December 2016, a few weeks after Goblin started. The breakwater is on the right.',
+        href: 'https://commons.wikimedia.org/wiki/File:%EC%98%81%EC%A7%84%ED%95%B4%EB%B3%80_2016-12-18_12.41.41.jpg',
+        credit: { author: 'Choe Kwangmo', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
       },
       {
         type: 'route',
@@ -157,14 +165,6 @@ export const posts: Post[] = [
           '🏘️ [Songhyeon Park](https://www.google.com/search?tbm=isch&q=%EC%86%A1%ED%98%84%EA%B7%BC%EB%A6%B0%EA%B3%B5%EC%9B%90%20%EB%8F%84%EA%B9%A8%EB%B9%84) (송현근린공원), about 20 minutes on foot from the bookshops: the lane in front of Eun-tak’s home.',
           '🌊 [Cheongna Lake Park](https://www.google.com/search?tbm=isch&q=%EC%B2%AD%EB%9D%BC%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90%20%EB%8F%84%EA%B9%A8%EB%B9%84) (청라호수공원), further west, for their long talks in episodes 4 and 13.',
         ],
-      },
-      {
-        type: 'img',
-        src: 'goblin-seongnamsa-steps.jpg',
-        alt: 'Stone steps climbing between round green shrubs to the main hall of Seongnamsa temple in Anseong',
-        caption: 'The stone steps up to the main hall of Seongnamsa in Anseong.',
-        href: 'https://commons.wikimedia.org/wiki/File:%EC%95%88%EC%84%B1_%EC%84%9D%EB%82%A8%EC%82%AC_%EB%8C%80%EC%9B%85%EC%A0%84.jpg',
-        credit: { author: 'Academy of Korean Studies (Yu Nam-hae)', license: 'KOGL Type 1', licenseUrl: 'https://www.kogl.or.kr/info/licenseType1.do', via: 'Wikimedia Commons' },
       },
       {
         type: 'p',
