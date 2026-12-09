@@ -40,14 +40,14 @@ export type Post = {
 export const posts: Post[] = [
   {
     id: '2026-12-09-1607',
-    title: "Goblin filming locations: the breakwater, the red door and the Grim Reaper's wall",
+    title: 'Goblin filming locations in Korea: the breakwater, the fir forest, Kim Shin’s house and more',
     description:
-      "Where Goblin was filmed: the Jumunjin breakwater from the buckwheat-flower scene, Quebec's red door, Deoksugung's stone-wall road, and the songs.",
+      'Where Goblin was filmed in Korea: the Jumunjin breakwater, the snowy fir forest at Woljeongsa, Kim Shin’s house in Seoul, Incheon and Anseong.',
     teaser: 'Blow out a candle and see who turns up.',
     icon: 'candle',
     date: '2026-12-09',
     updated: '2026-12-09',
-    keywords: ['Goblin', 'GoblinKDrama', 'GoblinFilmingLocations', 'KDrama', 'GongYoo', 'Jumunjin', 'Gangneung', 'Deoksugung', 'StayWithMe', 'KoreaTravel'],
+    keywords: ['Goblin', 'GoblinKDrama', 'GoblinFilmingLocations', 'KDrama', 'GongYoo', 'Jumunjin', 'Woljeongsa', 'Unhyeongung', 'Incheon', 'KoreaTravel'],
     body: [
       {
         type: 'img',
@@ -63,29 +63,27 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "It's a fantasy romance from tvN, 16 episodes, first shown in the winter of 2016. **Kim Shin** (Gong Yoo) was a general more than 900 years ago. Now he is a goblin with a sword stuck in his chest, and only his bride can pull it out. Then he meets a high-school girl, **Ji Eun-tak** (Kim Go-eun). A Grim Reaper (Lee Dong-wook) lives in his house too.",
+        text: "It's a fantasy romance from tvN, 16 episodes, first shown in the winter of 2016. **Kim Shin** (Gong Yoo) was a general more than 900 years ago. Now he is a goblin with a sword stuck in his chest, and only his bride can pull it out. Then he meets a high-school girl, **Ji Eun-tak** (Kim Go-eun). A Grim Reaper (Lee Dong-wook) lives in his house too. This summer, ten years on, tvN sent the cast on a trip together for an anniversary show.",
+      },
+      {
+        type: 'video',
+        id: 'y1ClsA-zt-I',
+        title: 'Guardian: The Lonely and Great God (Goblin), official trailer',
+        caption: 'The official trailer. Video: CJ ENM Global on YouTube.',
       },
       {
         type: 'p',
-        text: "Most of the places in the drama are real, and you can go and stand in them.",
+        text: "Almost every place in the drama is real. Here they are by region, so you can pick the ones on your way.",
       },
       { type: 'space' },
-      { type: 'h', text: 'The breakwater in Jumunjin', icon: 'water_wave' },
+      { type: 'h', text: 'Gangwon: the breakwater and the fir forest', icon: 'water_wave' },
       {
         type: 'p',
         text: "The scene everyone remembers is in the first episode. It's Eun-tak's birthday, she is alone by the sea, and she blows out a candle. The goblin appears with a bunch of **buckwheat flowers**, **memilkkot** (메밀꽃). She asks what the flowers mean. He says: lover.",
       },
       {
         type: 'p',
-        text: "That was filmed on the breakwater at **Yeongjin Beach** (영진해변) in Jumunjin, on the coast north of Gangneung, in October 2016. During the shoot the sea came over the breakwater, and the crew had to move in a hurry.",
-      },
-      {
-        type: 'p',
-        text: "I went there once. I don't remember the year anymore, only that it was cold and grey, and I didn't bring flowers. People were waiting at the end of the breakwater to take their photo one by one.",
-      },
-      {
-        type: 'p',
-        text: "It's a short breakwater, so you'll be done quickly. The old fish market and the BTS bus stop are close by, so it's easy to make half a day of it.",
+        text: "That was filmed on the breakwater at **Yeongjin Beach** (영진해변) in Jumunjin, north of Gangneung, in October 2016. During the shoot the sea came over the breakwater, and the crew had to move in a hurry. I went there once. I don't remember the year anymore, only that it was cold and grey, and I didn't bring flowers. People were waiting at the end of the breakwater to take their photo one by one.",
       },
       {
         type: 'route',
@@ -93,34 +91,38 @@ export const posts: Post[] = [
         pathId: 'gangneung',
         text: 'Our Gangneung map, with the Goblin breakwater, the fish market and the BTS bus stop',
       },
-      { type: 'ad', slot: 'inArticle' },
-      { type: 'space' },
-      { type: 'h', text: 'Quebec, and the door home', icon: 'door' },
       {
         type: 'p',
-        text: "The goblin can open a door and step out anywhere in the world. In the second episode he takes Eun-tak through one to **Quebec City** in Canada. They come out of a red door in the old Petit Champlain quarter. The castle hotel on the hill, the **Château Frontenac**, is the hotel he owns in the drama.",
+        text: "Inland, in Odaesan, the [fir forest path to Woljeongsa](https://www.google.com/search?tbm=isch&q=%EC%9B%94%EC%A0%95%EC%82%AC%20%EC%A0%84%EB%82%98%EB%AC%B4%EC%88%B2%EA%B8%B8%20%EB%88%88) (월정사 전나무숲길) is where Kim Shin and Eun-tak confess their love in the snow. It's about 1 km of flat path under some 1,700 tall firs, from the temple gate to the bridge. Go after a snowfall, early in the morning, and it looks just like the drama.",
+      },
+      {
+        type: 'route',
+        cityId: 'gangwon-do',
+        pathId: 'winter-trekking',
+        text: 'Our Gangwon winter map, with the fir forest path and how to get there from Jinbu station',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', text: 'Seoul: Kim Shin’s house and the Grim Reaper’s wall', icon: 'house_with_garden' },
+      {
+        type: 'p',
+        text: "The goblin's house is the [Western-style Yanggwan](https://www.google.com/search?tbm=isch&q=%EC%9A%B4%ED%98%84%EA%B6%81%20%EC%96%91%EA%B4%80%20%EB%8F%84%EA%B9%A8%EB%B9%84) (양관) of **Unhyeongung** (운현궁) in Jongno. It now stands on a university campus, so you can only see it from outside the Unhyeongung wall. Unhyeongung itself, a royal family home, is open to visit.",
       },
       {
         type: 'img',
-        src: 'goblin-chateau-frontenac.jpg',
-        alt: 'The Château Frontenac in Quebec City, a huge brick and stone hotel with green roofs covered in snow',
-        caption: 'The Château Frontenac in Quebec City, with snow on its roofs.',
-        href: 'https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_with_snow_on_its_roofs,_Quebec_City.jpg',
-        credit: { author: 'Wilfredo Rodríguez', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+        src: 'goblin-gwanghwamun-snow.jpg',
+        alt: 'Gwanghwamun Gate in falling snow, with a snow-covered stone haetae statue in front and city buildings behind',
+        caption: 'Gwanghwamun in the snow. In the second episode Kim Shin and Eun-tak walk past it, back from Quebec.',
+        href: 'https://commons.wikimedia.org/wiki/File:Korea_Seoul_Snow_23.jpg',
+        credit: { author: 'Korea.net / Korean Culture and Information Service', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
       },
       {
         type: 'p',
-        text: "When they come back, they step out in Seoul near **Gyeongbokgung** and walk past Gwanghwamun Gate.",
+        text: "The goblin can open a door and step out anywhere in the world. Their trip abroad was filmed in Quebec City in Canada, and when they come back through the door, they step out by **Gyeongbokgung** and walk past Gwanghwamun Gate. Close by in Bukchon, [Gamgodang-gil](https://www.google.com/search?tbm=isch&q=%EA%B0%90%EA%B3%A0%EB%8B%B9%EA%B8%B8) (감고당길) is the lane where Kim Shin and Eun-tak first pass each other.",
       },
       {
         type: 'p',
-        text: "In winter there is one more place. The [fir path to Woljeongsa](https://www.google.com/search?tbm=isch&q=%EC%9B%94%EC%A0%95%EC%82%AC%20%EC%A0%84%EB%82%98%EB%AC%B4%EC%88%B2%EA%B8%B8%20%EB%88%88) temple in Odaesan is where Kim Shin and Eun-tak confess their love. With snow on the trees it looks just like the drama. It's in [my post on where to see snow](https://koreatravelpath.com/blog/2026-11-18-1652/).",
-      },
-      { type: 'space' },
-      { type: 'h', text: "The Grim Reaper's wall", icon: 'ghost' },
-      {
-        type: 'p',
-        text: "My favourite character is the Grim Reaper. He's gloomy, but he's funny, and he's sad at the same time. He has no memory of his past life, and he falls for **Sunny**, who runs a chicken restaurant.",
+        text: "My favourite character is the Grim Reaper. He's gloomy, but he's funny, and he's sad at the same time. He has no memory of his past life, and he falls for **Sunny**, who runs a chicken restaurant. Their sad first kiss was filmed in [Samcheong-dong](https://www.google.com/search?tbm=isch&q=%EC%82%BC%EC%B2%AD%EB%8F%99%20%EB%8F%84%EA%B9%A8%EB%B9%84%20%EC%A0%80%EC%8A%B9%EC%82%AC%EC%9E%90%20%EC%8D%A8%EB%8B%88) (삼청동), just up the road.",
       },
       {
         type: 'img',
@@ -132,37 +134,57 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "His scenes take you to **Deoksugung Doldam-gil** (덕수궁 돌담길), the road along the old wall of Deoksugung palace, right in the middle of Seoul. It's a nice walk in any season, and the palace stays open until nine in the evening.",
-      },
-      {
-        type: 'p',
-        text: "Of course I've walked it too. It's in the middle of the city, but along the wall it feels quiet.",
+        text: "His scenes also take you to **Deoksugung Doldam-gil** (덕수궁 돌담길), the road along the old wall of Deoksugung palace. Of course I've walked it too. It's in the middle of the city, but along the wall it feels quiet. The palace stays open until nine in the evening.",
       },
       {
         type: 'route',
         cityId: 'seoul',
         pathId: 'seoul-palaces',
-        text: 'Our Seoul palaces map, with Deoksugung and the stone-wall road',
+        text: 'Our Seoul palaces map, with Gyeongbokgung, Deoksugung and the stone-wall road',
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Incheon and Anseong', icon: 'red_paper_lantern' },
+      {
+        type: 'p',
+        text: "Eun-tak's neighbourhood was filmed in old Incheon, and you can walk most of it in an afternoon from Incheon Station:",
+      },
+      {
+        type: 'list',
+        items: [
+          '🌳 [Jayu Park](https://www.google.com/search?tbm=isch&q=%EC%9D%B8%EC%B2%9C%20%EC%9E%90%EC%9C%A0%EA%B3%B5%EC%9B%90%20%EB%8F%84%EA%B9%A8%EB%B9%84) (자유공원), Freedom Park, on the hill above China Town, where Kim Shin and Eun-tak go for a walk in episode 6.',
+          '🏛️ [Jemulpo Club](https://www.google.com/search?tbm=isch&q=%EC%A0%9C%EB%AC%BC%ED%8F%AC%EA%B5%AC%EB%9D%BD%EB%B6%80) (제물포구락부), a red-brick club house from 1901 just below the park. Entry costs nothing, 09:30 to 17:30, {red:closed on Mondays}.',
+          '📚 [Hanmi Bookstore](https://www.google.com/search?tbm=isch&q=%ED%95%9C%EB%AF%B8%EC%84%9C%EC%A0%90%20%EB%B0%B0%EB%8B%A4%EB%A6%AC) (한미서점), the yellow second-hand bookshop on Baedari book street. It is still a working shop, and a sign asks visitors to take photos from outside.',
+          '🏘️ [Songhyeon Park](https://www.google.com/search?tbm=isch&q=%EC%86%A1%ED%98%84%EA%B7%BC%EB%A6%B0%EA%B3%B5%EC%9B%90%20%EB%8F%84%EA%B9%A8%EB%B9%84) (송현근린공원), about 20 minutes on foot from the bookshops: the lane in front of Eun-tak’s home.',
+          '🌊 [Cheongna Lake Park](https://www.google.com/search?tbm=isch&q=%EC%B2%AD%EB%9D%BC%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90%20%EB%8F%84%EA%B9%A8%EB%B9%84) (청라호수공원), further west, for their long talks in episodes 4 and 13.',
+        ],
+      },
+      {
+        type: 'img',
+        src: 'goblin-seongnamsa-steps.jpg',
+        alt: 'Stone steps climbing between round green shrubs to the main hall of Seongnamsa temple in Anseong',
+        caption: 'The stone steps up to the main hall of Seongnamsa in Anseong.',
+        href: 'https://commons.wikimedia.org/wiki/File:%EC%95%88%EC%84%B1_%EC%84%9D%EB%82%A8%EC%82%AC_%EB%8C%80%EC%9B%85%EC%A0%84.jpg',
+        credit: { author: 'Academy of Korean Studies (Yu Nam-hae)', license: 'KOGL Type 1', licenseUrl: 'https://www.kogl.or.kr/info/licenseType1.do', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "South of Seoul, in Anseong, the small mountain temple [Seongnamsa](https://www.google.com/search?tbm=isch&q=%EC%95%88%EC%84%B1%20%EC%84%9D%EB%82%A8%EC%82%AC%20%EB%8F%84%EA%B9%A8%EB%B9%84%20%EA%B3%84%EB%8B%A8) (석남사) is where the goblin keeps a memorial tablet for his sister, and it's linked to the scene with the sky lanterns. The stone steps up to the main hall are the spot fans come for, and a small sign in the temple marks the filming. Fans also list the Catholic shrine [Mirinae Holy Site](https://www.google.com/search?tbm=isch&q=%EC%95%88%EC%84%B1%20%EB%AF%B8%EB%A6%AC%EB%82%B4%EC%84%B1%EC%A7%80) (미리내성지) nearby, so the two make one day out.",
+      },
+      {
+        type: 'route',
+        cityId: 'theme',
+        pathId: 'k-drama-shooting-spots',
+        text: 'Our K-drama map, with the Goblin spots and 20 more filming locations',
       },
       { type: 'space' },
       { type: 'h', text: 'The songs', icon: 'musical_note' },
       {
         type: 'p',
-        text: "The music was so popular. It was stuck in my head for weeks.",
+        text: "The music was so popular. It was stuck in my head for weeks. [Stay With Me](https://youtu.be/pcKR0LPwoYs) by **Chanyeol** of EXO and **Punch** was the first song released for the drama, and in 2024 its music video became the first from a K-drama soundtrack to pass 500 million views on YouTube. **Beautiful** by **Crush** plays from the very first episode.",
       },
       {
         type: 'p',
-        text: "**Stay With Me** by **Chanyeol** of EXO and **Punch** was the first song released for the drama. In 2024 its music video became the first from a K-drama soundtrack to pass 500 million views on YouTube.",
-      },
-      {
-        type: 'video',
-        id: 'pcKR0LPwoYs',
-        title: 'Chanyeol, Punch - Stay With Me, Goblin OST Part 1',
-        caption: 'The music video. Video: STONE MUSIC on YouTube.',
-      },
-      {
-        type: 'p',
-        text: "**Beautiful** by **Crush** plays from the very first episode. Ailee's first-snow song came first on every big Korean chart at the end of January 2017, a week after the last episode. I wrote about that one in [my first-snow post](https://koreatravelpath.com/blog/2026-11-17-1720/).",
+        text: "Ailee's first-snow song came first on every big Korean chart at the end of January 2017, a week after the last episode. I wrote about that one in [my first-snow post](https://koreatravelpath.com/blog/2026-11-17-1720/).",
       },
       {
         type: 'p',
