@@ -39,6 +39,129 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-10-1733',
+    title: 'Ice fishing in Korea: the Pyeongchang Trout Festival in January, by KTX from Seoul',
+    description:
+      'The Pyeongchang Trout Festival runs 1 to 31 January 2027: ice fishing on a frozen river, bare-hand catching, sledding, and how to get there by KTX.',
+    teaser: 'Sit by a hole in the ice and wait for a trout.',
+    icon: 'fishing_pole',
+    date: '2026-12-10',
+    updated: '2026-12-10',
+    keywords: ['IceFishing', 'PyeongchangTroutFestival', 'KoreaWinterFestival', 'Pyeongchang', 'Gangwon', 'KoreaInJanuary', 'Hwacheon', 'KoreaWinter', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'trout-festival-ice-letters.jpg',
+        alt: 'Big letters carved from ice spelling TROUT FESTIVAL, standing in the snow with frosted trees and mountains behind',
+        caption: 'The ice letters at the Pyeongchang Trout Festival in Jinbu.',
+        href: 'https://commons.wikimedia.org/wiki/File:Pyeongchang_Trout_Festival_(3).jpg',
+        credit: { author: 'Christian Bolz', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'Every January, rivers in Gangwon-do freeze hard enough to walk on. Then thousands of people sit on the ice, each one over a small round hole, and wait for a fish. Koreans call it **eoreum-naksi** (얼음낚시), ice fishing, and in January whole festivals are built around it.',
+      },
+      {
+        type: 'p',
+        text: 'The easiest one to reach without a car is the **Pyeongchang Trout Festival** (평창송어축제). It runs from **1 to 31 January 2027**, every day from 09:00 to 17:00, on the frozen **Odaecheon** (오대천) stream in Jinbu. On the last day it closes at 14:00.',
+      },
+      {
+        type: 'p',
+        text: 'To me, a snowy mountain is always pretty. Here you get the snow, the mountains and a frozen river in one place, about an hour and a half from Seoul.',
+      },
+      {
+        type: 'p',
+        text: "I went fishing only once as a kid, normal fishing with my father. I don't remember much of it. But I do remember going to an ice festival with my parents. I touched an igloo, and we made a snowman there together.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'h', icon: 'ice_cube', text: 'Fishing on the ice' },
+      {
+        type: 'img',
+        src: 'trout-festival-rods-on-ice.jpg',
+        alt: 'Two short ice fishing rods and a small green scoop net lying on the snowy ice of a frozen river',
+        caption: 'Short ice fishing rods and a scoop for the hole, Pyeongchang.',
+        href: 'https://commons.wikimedia.org/wiki/File:Pyeongchang_Trout_Festival_01_(32736524625).jpg',
+        credit: { author: 'Republic of Korea (Korea.net)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'With an ice fishing ticket you get your own hole in the ice. You do need a rod, and the festival does not lend them. Bring one, or buy a short ice rod at the shop on site. Live bait is not allowed.',
+      },
+      {
+        type: 'p',
+        text: "On last season's price list, ice fishing cost **₩25,000** for adults and ₩20,000 for primary school kids. Children who are not at school yet go in free with a parent. Check the festival site for this year's prices before you go.",
+      },
+      {
+        type: 'list',
+        items: [
+          '**Tent fishing**: your own small tent on the ice, out of the wind. It is the only ticket you can book ahead. As a foreigner, you book it by phone: +82-33-336-4000.',
+          '**Indoor fishing**: a warm room with a pool, a free rod and **one fish guaranteed**. Good for kids, or if you get cold easily.',
+          '**Bare-hand catching**, maenson-japgi (맨손잡기): you get into a cold pool in a T-shirt and shorts and catch a trout with your hands. Clothes, shoes, a towel and a locker come with the ticket.',
+        ],
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'fire', text: 'Eating what you catch' },
+      {
+        type: 'p',
+        text: 'This is the best part. Take your trout to the food village, and they clean and cook it for you for an extra fee. You can have it as raw slices, [songeo-hoe](https://www.google.com/search?tbm=isch&q=%EC%86%A1%EC%96%B4%ED%9A%8C) (송어회), or grilled with salt, [songeo-gui](https://www.google.com/search?tbm=isch&q=%EC%86%A1%EC%96%B4%EA%B5%AC%EC%9D%B4) (송어구이).',
+      },
+      {
+        type: 'p',
+        text: 'If you catch nothing, the restaurants there sell trout dishes too, from sashimi on rice to a spicy fish stew. You may take home two trout a day per person.',
+      },
+      {
+        type: 'img',
+        src: 'trout-festival-sledding-river.jpg',
+        alt: 'People sledding on a wide frozen river in low winter sun, with mountains and a long snow slide behind them',
+        caption: 'Sledding on the frozen river, with the snow slide behind.',
+        href: 'https://commons.wikimedia.org/wiki/File:Pyeongchang_Trout_Festival_(4).jpg',
+        credit: { author: 'Christian Bolz', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'Between rounds of fishing there are rides on the snow and ice: a long snow sled, snow rafting, ice bikes, ice karts and old wooden sleds you push with sticks. Each ride costs a few thousand won, or you buy one pass for all of them.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'train', text: 'Getting there by KTX' },
+      {
+        type: 'p',
+        text: 'Take the KTX to **Jinbu (Odaesan)** station. It is about 1 hour 20 minutes from **Cheongnyangni** and 1 hour 40 minutes from **Seoul Station**. I always take the fastest train to save time, so I would go from Cheongnyangni. From Jinbu station a taxi to the festival takes about ten minutes.',
+      },
+      {
+        type: 'p',
+        text: 'Buses also run from Dong Seoul terminal to Jinbu every 30 to 60 minutes. Go early in the morning, so you get more hours on the river.',
+      },
+      {
+        type: 'p',
+        text: 'Dress for real cold. Pyeongchang in January is often well below zero, and sitting still on ice is colder than walking. Wear a long padded coat, thick socks and gloves you can still move your fingers in.',
+      },
+      {
+        type: 'route',
+        cityId: 'gangwon-do',
+        pathId: 'winter-trekking',
+        text: 'The festival is on our Gangwon winter map, with the Odaesan fir forest and the snowy hills of Daegwallyeong nearby.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'snowflake', text: 'The bigger one: Hwacheon' },
+      {
+        type: 'img',
+        src: 'hwacheon-ice-fishing-crowd.jpg',
+        alt: 'Hundreds of people ice fishing in rows on a wide frozen river, with a snowy mountain behind',
+        caption: 'Ice fishing at the Hwacheon Sancheoneo Ice Festival, January 2023.',
+        href: 'https://commons.wikimedia.org/wiki/File:Hwacheon_Sancheoneo_Ice_Festival_01_(52620586388).jpg',
+        credit: { author: 'Republic of Korea (Korea.net)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'The most famous ice fishing festival in Korea is the **Hwacheon Sancheoneo Ice Festival** (화천산천어축제), from **9 to 31 January 2027** on the Hwacheon stream. Sancheoneo (산천어) is a mountain trout. The festival is much bigger, and it has its own fishing area and grilling area just for foreign visitors.',
+      },
+      {
+        type: 'p',
+        text: 'It is harder to reach, though. There is no train, and the bus from Dong Seoul terminal takes more than three hours each way. For a day trip from Seoul, I would pick Pyeongchang.',
+      },
+    ],
+  },
+  {
     id: '2026-12-09-1607',
     title: 'Goblin filming locations in Korea: the breakwater, the fir forest, Kim Shin’s house and more',
     description:
