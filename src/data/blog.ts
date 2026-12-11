@@ -39,6 +39,113 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-11-1729',
+    title: 'Ice skating in Seoul: the Seoul Plaza rink for ₩1,000, open past midnight',
+    description:
+      'The Seoul Plaza ice rink runs 18 Dec 2026 to 9 Feb 2027: ₩1,000 with skates and helmet, open past midnight on weekends, and how to book from abroad.',
+    teaser: 'Skates, a helmet and an hour on the ice for a thousand won.',
+    icon: 'ice_skate',
+    date: '2026-12-11',
+    updated: '2026-12-11',
+    keywords: ['IceSkating', 'SeoulPlaza', 'SeoulOnIce', 'SeoulWinter', 'SeoulInDecember', 'Deoksugung', 'DateNightSeoul', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'seoul-plaza-rink-night.jpg',
+        alt: 'People skating at night on the Seoul Plaza ice rink, with a lit Christmas tree and office towers behind',
+        caption: 'The Seoul Plaza rink at night, with the Christmas tree behind.',
+        href: 'https://commons.wikimedia.org/wiki/File:Korea-Seoul-City_Hall_ice_rink-01.jpg',
+        credit: { author: 'LWY', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'Every winter, the big lawn in front of **Seoul City Hall** turns into an outdoor ice rink. This season it opens on **18 December 2026** and runs to **9 February 2027**, under a new name: **Seoul On Ice**.',
+      },
+      {
+        type: 'p',
+        text: "A session costs **₩1,000**, and that includes the skates, a helmet and knee pads. It is the same price as when the rink first opened. I can't think of anything cheaper to do in the middle of Seoul.",
+      },
+      {
+        type: 'p',
+        text: 'I skated a lot as a kid. It started when my grandpa gave me a pair of used **speed skates**. Speed skates have long, thin blades, so they are hard to balance on. I fell down so many times, but little by little I could ride them.',
+      },
+      {
+        type: 'p',
+        text: 'When I was a high school student, I went skating again. This time it was on **figure skates**, and they were much easier and more comfortable.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'h', icon: 'admission_tickets', text: 'What ₩1,000 gets you' },
+      {
+        type: 'p',
+        text: 'Each session takes up to **600 skaters**. You pick a session, put on the rental skates and helmet, and go.',
+      },
+      {
+        type: 'p',
+        text: 'If you are visiting Korea, you can book online through **Naver Booking** (네이버 예약). Short-stay foreigners verify themselves with their **passport**, so you do not need a Korean ID. There is a ticket office at the rink too, but sessions can fill up, so on a Friday night I would book ahead.',
+      },
+      {
+        type: 'p',
+        text: 'You will not be the only foreigner on the ice. Last winter, more than a quarter of all skaters came from abroad.',
+      },
+      {
+        type: 'img',
+        src: 'seoul-plaza-rink-sunny.jpg',
+        alt: 'Skaters in colourful jackets on the Seoul Plaza rink on a sunny winter day, with tall office buildings around',
+        caption: 'A sunny day on the Seoul Plaza rink.',
+        href: 'https://commons.wikimedia.org/wiki/File:Seoul_Plaza_IceSatingRink_20150106_04_(15598454063).jpg',
+        credit: { author: 'Republic of Korea (Korea.net)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'christmas_tree', text: 'Skating past midnight' },
+      {
+        type: 'p',
+        text: 'This season the rink stays open late. On **Fridays and Saturdays** it closes at **00:30**, after midnight. On **Christmas Eve** and **New Year\'s Eve** it stays open until **01:00**.',
+      },
+      {
+        type: 'p',
+        text: "That makes it an easy date. Christmas in Korea is a couples' holiday ([my Christmas post](https://koreatravelpath.com/blog/2026-11-26-1750/) has the places that light up), and an hour on the ice in front of City Hall fits right in.",
+      },
+      {
+        type: 'p',
+        text: 'The side facing **Deoksugung** (덕수궁) is open this year, behind a clear wall, so you look toward the palace from the ice. After skating, you can walk the stone-wall road along the palace under the lamps.',
+      },
+      {
+        type: 'route',
+        cityId: 'seoul',
+        pathId: 'seoul-palaces',
+        text: 'Deoksugung and its stone-wall road are on our Seoul palaces map, a few steps from the rink.',
+      },
+      {
+        type: 'p',
+        text: "There is also a **strawberry market** by the rink, and a shop with goods of **Haechi** (해치), Seoul's mascot.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'scarf', text: 'Before you go' },
+      {
+        type: 'img',
+        src: 'seoul-plaza-rink-city-hall.jpg',
+        alt: 'Children and adults skating in front of the old stone City Hall building in Seoul, under a blue sky',
+        caption: 'Skating in front of the old City Hall building.',
+        href: 'https://commons.wikimedia.org/wiki/File:Seoul_Plaza_IceSatingRink_20150106_01_(16218310495).jpg',
+        credit: { author: 'Republic of Korea (Korea.net)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'list',
+        items: [
+          '**Getting there**: **City Hall Station** (시청역) on subway lines 1 and 2 is right next to the plaza. This year the ticket office and skate rental are on the south side, near the City Hall crossroads.',
+          '**Gloves**: wear them. When you fall, your hands go down on the ice first.',
+          '**Clothes**: warm but light. A short padded jacket is easier to move in than a long one.',
+          '**Weather**: the rink closes in bad weather and on days with a high fine dust alert.',
+          "**Questions**: Seoul's city helpline **120** (+82-2-120 from a foreign phone) answers in English.",
+        ],
+      },
+      {
+        type: 'p',
+        text: 'If you have never skated, do not worry. Most people there just go round slowly, holding on to the wall or to each other.',
+      },
+    ],
+  },
+  {
     id: '2026-12-10-1733',
     title: 'Ice fishing in Korea: the Pyeongchang Trout Festival in January, by KTX from Seoul',
     description:
