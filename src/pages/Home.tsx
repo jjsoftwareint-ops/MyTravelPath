@@ -5,6 +5,7 @@ import BrandMark from "../components/BrandMark";
 import Layout from "../components/Layout";
 import RichText from "../components/RichText";
 import Tags from "../components/Tags";
+import PathName from "../components/PathName";
 import NewPosts from "../components/NewPosts";
 import LatestPosts from "../components/LatestPosts";
 import SocialLinks from "../components/SocialLinks";
@@ -160,7 +161,7 @@ export default function Home() {
                     <li key={path.id}>
                       <Link to={`/${city.id}/${path.id}`} className="child">
                         <span className="card-body">
-                          <span className="card-title">{path.name}</span>
+                          <span className="card-title"><PathName name={path.name} /></span>
                           <Tags tags={path.tags} duration={path.duration} soon={!hasMap(path)} />
                         </span>
                         <span className="chevron">›</span>

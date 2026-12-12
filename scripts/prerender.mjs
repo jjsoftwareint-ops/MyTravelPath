@@ -43,8 +43,10 @@ const MOVED = {
   '/suwon/': '/gyeonggi-do/hwaseong/',
   '/suwon/hwaseong/': '/gyeonggi-do/hwaseong/',
   // Chungcheong had only Asan; merged into Gyeongju, Jeonju & Asan on 2026-12-02.
-  '/chungcheong/': '/gyeongju-jeonju/',
-  '/chungcheong/asan/': '/gyeongju-jeonju/asan/',
+  '/chungcheong/': '/towns-and-islands/',
+  '/chungcheong/asan/': '/towns-and-islands/asan/',
+  // Asan moved again into Towns & Islands on 2026-12-12.
+  '/gyeongju-jeonju/asan/': '/towns-and-islands/asan/',
 }
 for (const [from, to] of Object.entries(MOVED)) {
   const dir = join(dist, from)

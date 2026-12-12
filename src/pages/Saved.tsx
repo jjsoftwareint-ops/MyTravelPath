@@ -1,6 +1,7 @@
 import Link from '../components/Link'
 import Layout from '../components/Layout'
 import Tags from '../components/Tags'
+import PathName from '../components/PathName'
 import { bookmarkKey, postBookmarkKey, useBookmarks } from '../bookmarks'
 import { posts } from '../data/blog'
 import { formatDate } from '../dates'
@@ -35,7 +36,7 @@ export default function Saved() {
                   <li key={`${city.id}/${path.id}`}>
                     <Link to={`/${city.id}/${path.id}`} className="child">
                       <span className="card-body">
-                        <span className="card-title">{path.name}</span>
+                        <span className="card-title"><PathName name={path.name} /></span>
                         <span className="card-meta">{city.name}</span>
                         <Tags tags={path.tags} duration={path.duration} />
                       </span>

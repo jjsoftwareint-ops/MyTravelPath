@@ -9,6 +9,8 @@ export const EMOJI_FILES: Record<string, string> = {
   "❄️": "snowflake",
   "🧤": "gloves",
   "🧤️": "gloves",
+  "🚡": "aerial_tramway",
+  "🚡️": "aerial_tramway",
   "🍜": "steaming_bowl",
   "🍜️": "steaming_bowl",
   "🚇": "metro",
