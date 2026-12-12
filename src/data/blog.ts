@@ -39,6 +39,115 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-12-1820',
+    title: 'Tangerine picking on Jeju, and why every Korean home has a box of gyul in winter',
+    description:
+      'Tangerine picking on Jeju runs from about October to January. What it costs, how to cut them, and why Koreans eat gyul by the box all winter.',
+    teaser: 'A box on the warm floor, and a bowl of peels by bedtime.',
+    icon: 'tangerine',
+    date: '2026-12-12',
+    updated: '2026-12-12',
+    keywords: ['Tangerine', 'Gyul', 'JejuTangerine', 'TangerinePicking', 'Hallabong', 'JejuWinter', 'Seogwipo', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'jeju-tangerine-orchard.jpg',
+        alt: 'Yellow and orange tangerines hanging among dark green leaves in a Jeju orchard',
+        caption: 'Tangerines ripening in an orchard on Jeju.',
+        href: 'https://commons.wikimedia.org/wiki/File:KOCIS_Trip_to_Jeju_Island_and_Seoul_(6279202476).jpg',
+        credit: { author: 'Republic of Korea (Korea.net)', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'In winter, almost every Korean home has a box of **gyul** (귤), small sweet tangerines. Most of them grow on **Jeju**, the warm island in the south. You buy them by the box, put the box on the floor, and the whole family keeps reaching into it until it is empty.',
+      },
+      {
+        type: 'p',
+        text: "I ate so many when I was a kid. At my grandma's house the floor was heated, so I lay on it under a thick blanket and peeled one tangerine after another. By the evening there was a little pile of peels next to me.",
+      },
+      {
+        type: 'p',
+        text: 'If you are in Korea between October and January, you can also go to Jeju and pick them yourself.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'h', icon: 'house_with_garden', text: 'A box on the warm floor' },
+      {
+        type: 'p',
+        text: 'In Korea, a warm room with a pile of tangerines is a picture of winter itself. You see it in dramas, on TV ads and in almost every living room. The floor is warm, the box stays cool by the door, and you take a few at a time.',
+      },
+      {
+        type: 'p',
+        text: 'Markets, supermarkets and fruit trucks sell them in boxes and in red net bags. One tip from Korean homes: when you open a box, take them all out and check them. One soft or mouldy tangerine spoils the ones next to it. Throw that one away whole, and keep the rest somewhere cool.',
+      },
+      {
+        type: 'p',
+        text: "Eat a lot of them and your **palms can turn a little yellow**. Koreans joke about it every winter. It comes from **beta-carotene**, the same colour as in carrots, and it is harmless. It fades when you eat fewer. If the whites of your eyes turn yellow too, that is something else, and you should see a doctor.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'scissors', text: 'Picking your own on Jeju' },
+      {
+        type: 'img',
+        src: 'jeju-olle-7-tangerine-field.jpg',
+        alt: 'A wide field of small orange-fruited trees in front of a farm shed and tall dark trees, under a grey winter sky',
+        caption: 'A tangerine field along Olle route 7, at the end of January.',
+        href: 'https://commons.wikimedia.org/wiki/File:Jejuolle-route-07(4).jpg',
+        credit: { author: 'Jeju Olle Foundation', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'The outdoor tangerine season runs from about **mid-October to January**. Most picking farms are around **Seogwipo** (서귀포), on the south side of the island, where the winter is milder. Look for the words **gamgyul ttagi** (감귤따기), "tangerine picking", on signs by the road.',
+      },
+      {
+        type: 'p',
+        text: 'The cheapest one I found is the **Citrus Museum** (감귤박물관) in Seogwipo, which has its own orchards. Last winter it ran picking every day in December for **₩5,000** a person. Staff show you how, you eat some under the trees, and you take home about **1 kg** that you picked yourself. There is no picking when it rains. This winter\'s dates were not out when I wrote this, so check before you go.',
+      },
+      {
+        type: 'p',
+        text: 'Private farms charge more, roughly **₩5,000 to ₩20,000**, and some add extras like a small monorail ride or tea. Most give you a basket and a pair of scissors.',
+      },
+      {
+        type: 'p',
+        text: 'Cut the stem short and flat, right at the top of the fruit. Farmers say the little green star on top must stay whole. A long stem also pokes holes in the other tangerines in your bag.',
+      },
+      {
+        type: 'p',
+        text: 'When I walked **Olle routes 5, 6 and 7**, the paths went past stone walls with orange trees behind them, in fog and drizzle. Even on a grey day you could see the orange from far away.',
+      },
+      {
+        type: 'route',
+        cityId: 'jeju',
+        pathId: 'jeju-olle-trail',
+        text: 'Olle routes 5 to 7 on our map: the warm south coast of Seogwipo, where most of the tangerine fields are.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'mountain', text: 'Hallabong after New Year' },
+      {
+        type: 'img',
+        src: 'jeju-hallabong-tree.jpg',
+        alt: 'Big bright orange hallabong fruits with a bump on top, hanging on a leafy tree',
+        caption: 'Hallabong on Jeju. See the bump on top?',
+        href: 'https://commons.wikimedia.org/wiki/File:Jeju_hallabong.jpg',
+        credit: { author: 'Matt Kieffer', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'Gyul is not the only one. After New Year come the bigger kinds, and the famous one is **hallabong** (한라봉). It has a bump on top, and Koreans say it looks like **Hallasan**, the mountain in the middle of Jeju. That is where the name comes from. In America the same fruit is sold as **Sumo citrus**.',
+      },
+      {
+        type: 'p',
+        text: 'Its main harvest starts in **January**, and a lot of it is sold before **Seollal** (설날), the Lunar New Year, when people give boxes as gifts. You will also see **cheonhyehyang** (천혜향), whose name means "a scent from heaven", and **redhyang** (레드향), with a deep red-orange skin that peels easily.',
+      },
+      {
+        type: 'p',
+        text: 'One thing to know: eat them in Korea. Most countries, the US and the EU countries too, do not let travellers bring in fresh fruit, so a box in your suitcase will be taken at the airport.',
+      },
+      {
+        type: 'p',
+        text: 'I still like eating gyul the old way best, on a warm floor under a blanket, with the box close by.',
+      },
+    ],
+  },
+  {
     id: '2026-12-11-1729',
     title: 'Ice skating in Seoul: the Seoul Plaza rink for ₩1,000, open past midnight',
     description:
