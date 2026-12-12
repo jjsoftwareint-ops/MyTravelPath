@@ -1494,7 +1494,7 @@ export const cities: City[] = [
         seoDescription:
           'Four Busan walks on one map: the Igidae cliff path to Oryukdo Skywalk, Huinnyeoul to the Taejongdae lighthouse, the Songdo cloud bridge and the Geumjeongsanseong hike.',
         duration: '1–4h each',
-        updated: '2026-12-02',
+        updated: '2026-12-12',
         tags: [{ icon: 'hiking', label: 'Trekking' }],
         image: 'busan-coast.jpg',
         imageCredit: 'Photo: travel oriented · CC BY-SA 2.0',
@@ -1556,6 +1556,7 @@ export const cities: City[] = [
               title: 'Igidae coastal path, 4.7 km',
               places: [
                 "[[Dongsaengmal viewpoint|부산 이기대 동생말전망대]], the start, with Gwangan Bridge across the water. Bus 20, 22, 24, 27, 39 or 131 from Kyungsung Univ.–Pukyong Natl. Univ. Station (line 2) to the Igidae entrance stop.",
+                "[[Baengnyeonsa Temple|부산 용호동 백련사]], a small, quiet temple on the cliffs just above the start, looking across to Gwangalli Beach and Gwangan Bridge.",
                 "[[Eoulmadang|부산 이기대어울마당]], flat rocks by the sea and the classic photo of the bridge and the Haeundae towers.",
                 "[[Oryukdo Haemaji Park|부산 오륙도해맞이공원]], the clifftop park at the end, facing the Oryukdo islets, with daffodils in March. Buses 24, 27 and 131 stop here.",
                 "[[Oryukdo Skywalk|부산 오륙도스카이워크]], a glass-floored walkway 35 m above the sea. Oryukdo means 'five or six islands'.",
@@ -3281,7 +3282,7 @@ export const cities: City[] = [
         image: 'yangyang.jpg',
         imageCredit: 'Photo: EasyKL · CC BY-SA 3.0',
         imageWhole: true,
-        updated: '2026-10-31',
+        updated: '2026-12-12',
         keywords: ['Yangyang', 'Gangwon', 'Surfing', 'YangriDanGil', 'InkuBeach', 'JukdoBeach', 'Hajodae', 'Naksan', 'KoreaTravel'],
         whyVisit: [
           "A hip beach town where **the nights are as lively as the days**: surf shops, pubs, cocktails and espresso bars in the same few lanes behind the sand.",
@@ -3317,7 +3318,7 @@ export const cities: City[] = [
             "[[Hajodae Beach|양양 하조대해수욕장]] (하조대해수욕장) and Seobi Beach (서피비치), the busiest beach and the beach club beside it.",
             "[[Namae Port|양양 남애항]] (남애항) and its free skywalk lookout, Dongho Beach (동호해변) with its wide sand, and Hyuhyuam Temple (휴휴암) on the sea, where you can feed the fish.",
             "[[Mulchi Beach|양양 물치해수욕장]] (물치해수욕장), where the electric surfboards are rented, then Naksan Beach (낙산해수욕장), where the Namdaecheon river meets the sea, and the Namdaecheon eco-trail (남대천 생태관찰로), drawn approximately.",
-            "[[Naksansa Temple|양양 낙산사]] (낙산사) and Uisangdae Pavilion (의상대), the cliff-edge pavilion and sunrise spot.",
+            "[[Naksansa Temple|양양 낙산사]] (낙산사) and Uisangdae Pavilion (의상대), the cliff-edge pavilion and sunrise spot. Just past it, Hongryeonam (홍련암) is a small hermitage built over a sea cave, with a hole in the floor where you see the waves below.",
             "[[Jujeongol valley|양양 주전골]] (주전골), 2.5 km one way from Osaek Spring (오색약수터) to Yongso Falls (용소폭포).",
             "[[Songi Valley zipline|양양 송이밸리 짚라인]] (송이밸리) and Solbeach Yangyang (쏠비치 양양), the beach resort.",
             "Restaurants (맛집): fourteen places, from Naksan abalone and Beombau buckwheat noodles to Yangyang's silk-clam soup and the shellfish and pork bars on Yangri-dan-gil.",
@@ -3343,7 +3344,7 @@ export const cities: City[] = [
         image: 'donghae-mukho.jpg',
         imageCredit: 'Photo: Cho Yungkwon · KOGL Type 1',
         imageWhole: true,
-        updated: '2026-12-02',
+        updated: '2026-12-12',
         keywords: ['Donghae', 'Gangwon', 'Mukho', 'NongolDamgil', 'MukhoLighthouse', 'DojjaebigolSkyValley', 'Chotdaebawi', 'MureungValley', 'KoreaTravel'],
         whyVisit: [
           "Mural lanes on a fishing-village hill, a white lighthouse at the top and **a glass floor high over the East Sea** right beside it.",
@@ -3390,6 +3391,7 @@ export const cities: City[] = [
             "[[Mukho Lighthouse|동해 묵호등대]], white and on the hilltop, with a wide view over the harbour and the sea.",
             "[[Dojjaebigol Skyvalley|동해 도째비골 스카이밸리]], a glass-floor skywalk over the valley beside the lighthouse, with a sky cycle and a giant slide down the hill.",
             "[[Haerang Observatory|동해 도째비골 해랑전망대]], a walkway that runs out over the sea below the Skyvalley.",
+            "[[Gamchusa Temple|동해 감추사]], a small temple on the cliffs at the very edge of the sea. You reach it over a footbridge across the coastal railway.",
             "[[Chuam Chotdaebawi|동해 추암 촛대바위]], the candlestick rock standing in the sea, with a 72 m suspension bridge and a short cliff path beside it.",
             "[[Mureung Byeolyucheonji|동해 무릉별유천지]], an old limestone quarry turned into a park with emerald lakes, a luge and a zip line. Lavender fills it in June.",
             "[[Mureung Valley and Samhwasa Temple|동해 무릉계곡]], a rocky valley with a wide flat rock, waterfalls further up and an old temple near the entrance.",
