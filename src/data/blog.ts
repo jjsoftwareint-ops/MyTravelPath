@@ -39,6 +39,119 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-13-1834',
+    title: 'Seollal food: what Koreans eat at Lunar New Year, from tteokguk to jeon',
+    description:
+      'What Koreans eat at Seollal, the Lunar New Year: tteokguk that makes you a year older, plates of fried jeon, and where to taste them in Seoul.',
+    teaser: 'The whole house smells of frying oil.',
+    icon: 'steaming_bowl',
+    date: '2026-12-13',
+    updated: '2026-12-13',
+    keywords: ['Seollal', 'SeollalFood', 'KoreanNewYearFood', 'Tteokguk', 'Jeon', 'LunarNewYear', 'KoreanFood', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'women-frying-bindaetteok.jpg',
+        alt: 'Two women in red aprons frying round pancakes on a big griddle at a market stall',
+        caption: 'Women frying bindaetteok (빈대떡), mung bean pancakes, at Gwangjang Market in Seoul.',
+        href: 'https://commons.wikimedia.org/wiki/File:Women_pan-frying_Korean_pancakes-01.jpg',
+        credit: { author: 'Pfc. Bo Park, US Army', license: 'Public domain', licenseUrl: 'https://commons.wikimedia.org/wiki/File:Women_pan-frying_Korean_pancakes-01.jpg', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: '**Seollal** (설날), the Lunar New Year, is the biggest food day of the Korean year. In 2027 it falls on Sunday 7 February. Families travel home for it, and the table is a big part of why: a bowl of **tteokguk** (떡국) in the morning and plates and plates of fried **jeon** (전).',
+      },
+      {
+        type: 'p',
+        text: 'When I was a kid, our relatives came to our home for Seollal. My mom and my grandma cooked for everyone, and my brother helped them. The whole house smelled of oil.',
+      },
+      {
+        type: 'p',
+        text: 'After breakfast came **sebae** (세배), the deep New Year bow to the grown-ups. I did it in my normal clothes, no hanbok, and said **saehae bok mani badeuseyo** (새해 복 많이 받으세요), "receive a lot of luck in the new year". Then came the envelope of New Year money, **sebaetdon** (세뱃돈). Of course that was the part I waited for.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'steaming_bowl', text: 'Tteokguk: one bowl, one year older' },
+      {
+        type: 'img',
+        src: 'seollal-tteokguk-table.jpg',
+        alt: 'A bowl of tteokguk with sliced rice cakes, beef and yellow egg strips, with side dishes behind it',
+        caption: 'A bowl of tteokguk, the rice cake soup of Seollal morning.',
+        href: 'https://commons.wikimedia.org/wiki/File:Tteokguk.jpg',
+        credit: { author: 'soscs', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'Tteokguk is a clear soup with thin oval slices of rice cake, usually with beef, strips of egg and a little seaweed on top. Almost every family eats it on Seollal morning.',
+      },
+      {
+        type: 'p',
+        text: 'Every part of it means something. The rice cake starts as a long white stick, **garaetteok** (가래떡), for a long life. Sliced into rounds, it looks like old coins, for money in the new year. And it is white, for a clean start.',
+      },
+      {
+        type: 'p',
+        text: 'People also say you only get a year older once you have eaten your tteokguk, the old [Korean age](https://koreatravelpath.com/blog/2026-11-28-1730/) way of counting. In the north of the country many families eat **manduguk** (만둣국), dumpling soup, instead, or put rice cakes and dumplings in one bowl.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'fire', text: 'Jeon: a whole morning at the pan' },
+      {
+        type: 'p',
+        text: 'Jeon are slices of vegetables, fish or meat dipped in flour and egg and fried in a pan. For Seollal most families make a few kinds:',
+      },
+      {
+        type: 'list',
+        items: [
+          '**hobak-jeon** (호박전), round slices of zucchini',
+          '**donggeurang-ttaeng** (동그랑땡), little patties of minced meat and tofu',
+          '**dongtae-jeon** (동태전), thin fillets of pollock',
+          '**sanjeok** (산적), skewers of beef, spring onion and other things',
+        ],
+      },
+      {
+        type: 'img',
+        src: 'hobak-jeon.jpg',
+        alt: 'Round slices of zucchini fried golden in egg batter on a white plate',
+        caption: 'Hobak-jeon (호박전), zucchini slices fried in egg.',
+        href: 'https://commons.wikimedia.org/wiki/File:Hobak-jeon.jpg',
+        credit: { author: 'hyun chun kim', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'It takes hours, and in most homes it is the women who stand at the pan. In ours it was my mom and my grandma, with my brother next to them, and the rest of us took the hot ones off the plate when nobody was looking.',
+      },
+      {
+        type: 'p',
+        text: 'This is changing. In 2022 the Confucian academy **Sungkyunkwan** (성균관) said fried food does not have to go on the holiday ancestor table at all. And more families now buy their jeon ready-made, from markets and department stores, and even as a small pack at the convenience store.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'shopping_bags', text: 'Where to taste it on a trip' },
+      {
+        type: 'p',
+        text: 'You do not need a Korean family to try these. Tteokguk is on the menu at many Korean restaurants all year, and most of all in winter.',
+      },
+      {
+        type: 'p',
+        text: 'For jeon, go to a traditional market. At **Gwangjang Market** (광장시장) in Seoul, women fry bindaetteok and other jeon at the stalls all day, and you sit right there to eat them. In the weeks before Seollal, markets all over the country sell jeon by the box to families who do not fry at home.',
+      },
+      {
+        type: 'img',
+        src: 'jeongseon-market-jeon.jpg',
+        alt: 'A woman in an apron frying jeon at a market stall, with trays of finished pancakes and skewers in front',
+        caption: 'Jeon and skewers fresh from the pan at the market in Jeongseon, Gangwon-do.',
+        href: 'https://commons.wikimedia.org/wiki/File:Korea-Jeongseon-Making_Korean_pancakes_(jeon)_at_a_market-01.jpg',
+        credit: { author: 'Junho Jung', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'If you are in Korea over Seollal itself, many small restaurants and market stalls close for a day or two, so go a few days before or after.',
+      },
+      {
+        type: 'p',
+        text: 'Now I live far away, so on Seollal morning I call my parents. I still miss that smell of oil in the house.',
+      },
+    ],
+  },
+  {
     id: '2026-12-12-1820',
     title: 'Tangerine picking on Jeju, and why every Korean home has a box of gyul in winter',
     description:
