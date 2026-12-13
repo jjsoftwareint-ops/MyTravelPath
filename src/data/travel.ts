@@ -3207,7 +3207,7 @@ export const cities: City[] = [
         image: 'sokcho.jpg',
         imageCredit: 'Photo: Bernard Gagnon · CC0',
         imageWhole: true,
-        updated: '2026-12-02',
+        updated: '2026-12-13',
         keywords: ['Sokcho', 'Gangwon', 'Seoraksan', 'SeoulToSokcho', 'AbaiVillage', 'GaetbaeFerry', 'SokchoBeach', 'DaepoPort', 'KoreaTravel'],
         whyVisit: [
           "The endless blue of the East Sea, and Seoraksan Mountain, counted among the **finest mountain scenery in Korea**.",
@@ -3256,7 +3256,7 @@ export const cities: City[] = [
             "[[Sokcho Express Bus Terminal|속초 고속버스터미널]], Sokcho Beach and the Sokcho Eye Ferris wheel.",
             "[[Oeongchi Beach and Port on the closed Bada-hyanggi-ro|속초 외옹치항 바다향기로]], then Daepo Port, known for its fried-seafood alley, and Seorak Port.",
             "[[Nohak-dong|속초 노학동]]: Sokcho City Museum, the quiet Nori Forest path and the National Mountaineering Museum.",
-            "[[Seorak Chaek bookshop|속초 설악산책 서점]], the Seoraksan Native Plant Garden, Hagsapyeong soft-tofu village and a free outdoor foot bath at Cheoksan Hot Spring.",
+            "[[Seorak Chaek bookshop|속초 설악산책 서점]], the Seoraksan Native Plant Garden, Hagsapyeong soft-tofu village and a free outdoor foot bath at Cheoksan Hot Spring. [[Seorak Waterpia|속초 설악워터피아]], a hot-spring water park with outdoor warm pools facing the Seoraksan ridges, is a short taxi ride further.",
             "[[Sangdomun stone-wall village|속초 상도문 돌담마을]] (상도문 돌담마을): old hanok and low stone walls with stone-art sparrows and dogs, an approximate stroll through the lanes.",
             "[[Seoraksan|속초 설악산국립공원]]: Seorak-hyanggi-ro from Sogongwon and the park gate, then Sinheungsa temple and its Unification Buddha, the Seorak Cable Car and the short path up to the Gwongeumseong fortress site.",
             "Restaurants (맛집): sixteen local favourites, like sundae-guk, tonkatsu and dak-gangjeong near the terminals, and west of Cheongcho Lake the Meokgeori food street, where the raw-fish, grilled-pork and gopchang places line up.",
