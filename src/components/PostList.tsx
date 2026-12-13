@@ -5,7 +5,7 @@ import { formatMonth } from '../dates'
 import { useLastRead } from '../lastRead'
 import { useNewPostsAtLoad } from '../newPosts'
 
-// Title list of every post, grouped by month; used on /blog/ and under each post.
+// Title list of every post, grouped by month; used on /blog/ (a post shows RelatedPosts instead).
 export default function PostList({ currentId }: { currentId?: string }) {
   const lastRead = useLastRead()
   const fresh = useNewPostsAtLoad()

@@ -81,7 +81,7 @@ export default function Home() {
       showBlog
     >
       <p className="home-intro">
-        Walking routes for Korea, drawn stop by stop on a map by a Korean, with the story of each place.
+        Walking routes for Korea, drawn stop by stop on a map by a Korean, plus a diary about Korean food, customs and seasons.
       </p>
 
       <WeekCard />
@@ -98,6 +98,7 @@ export default function Home() {
           return (
             <li
               key={city.id}
+              id={`city-${city.id}`}
               className={`group${open ? " open" : ""}${city.image ? " has-image" : ""}`}
             >
               {city.image && (

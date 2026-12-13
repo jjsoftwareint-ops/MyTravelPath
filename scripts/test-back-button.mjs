@@ -21,6 +21,7 @@ const PATH = '/incheon/yeongjongdo/'
 const CITY = '/incheon/'
 const LINKED_PATH = '/seoul/seongsu-dong/' // its tips link the Olive Young guide
 const LINKED_POST = '/blog/2026-11-01-2013/'
+const LINKED_POST_NEXT = '/blog/2026-11-02-1940/' // its newer neighbour, linked under it (posts no longer list every post)
 
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.json': 'application/json', '.xml': 'application/xml' }
 const server = createServer(async (req, res) => {
@@ -96,6 +97,28 @@ async function back() {
   if (!ok) throw new Error(`no back button on ${await where()}`)
   await settle()
 }
+/** Tap an entry in the site menu under the header (SiteNav). */
+async function menu(path) {
+  const ok = await evaluate(`(() => {
+    const a = [...document.querySelectorAll('.site-nav a[href]')].find((a) => new URL(a.href).pathname === ${JSON.stringify(path)})
+    if (!a) return false
+    a.click()
+    return true
+  })()`)
+  if (!ok) throw new Error(`no menu link to ${path} on ${await where()}`)
+  await sleep(1000)
+}
+/** After a menu tap to a region: its card sits right under the sticky header (or the page is scrolled as far as it goes). */
+const atCard = () =>
+  evaluate(`(() => {
+    const id = location.pathname.split('/').filter(Boolean)[0]
+    const card = document.getElementById('city-' + id)
+    if (!card) return location.pathname + ' no card'
+    const header = document.querySelector('header').getBoundingClientRect().bottom
+    const top = card.getBoundingClientRect().top
+    const end = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2
+    return location.pathname + (Math.abs(top - header - 8) <= 4 || (end && top >= header) ? ' at card' : ' card at ' + Math.round(top - header))
+  })()`)
 const where = () => evaluate('location.pathname')
 /** Scroll the page down, the way a reader does before tapping a link. */
 async function scrollDown() {
@@ -153,7 +176,7 @@ const cases = [
   },
   {
     name: 'path → blog post → another post → back → back returns to the path page',
-    run: async () => [await open(LINKED_PATH), await click(LINKED_POST), await click(POST_B), await back(), await back()],
+    run: async () => [await open(LINKED_PATH), await click(LINKED_POST), await click(LINKED_POST_NEXT), await back(), await back()],
     expect: LINKED_PATH,
   },
   {
@@ -162,7 +185,7 @@ const cases = [
     run: async () => [
       await open(LINKED_PATH),
       await click(LINKED_POST),
-      await click(POST_B),
+      await click(LINKED_POST_NEXT),
       await click('/blog/'),
       await back(),
     ],
@@ -186,6 +209,37 @@ const cases = [
     run: async () => [await open('/blog/'), await scrollDown(), await click(POST_B)],
     measure: place,
     expect: POST_B + ' top',
+  },
+  {
+    // 2026-12-13: a region in the site menu opened the list where it was, not at that region.
+    name: 'path scrolled → menu Busan → Busan card under the header',
+    run: async () => [await open(PATH), await scrollDown(), await menu('/busan/')],
+    measure: atCard,
+    expect: '/busan/ at card',
+  },
+  {
+    name: 'home scrolled → menu Gangwon-do → its card under the header',
+    run: async () => [await open('/'), await scrollDown(), await scrollDown(), await menu('/gangwon-do/')],
+    measure: atCard,
+    expect: '/gangwon-do/ at card',
+  },
+  {
+    name: 'events → menu Seoul → Seoul card under the header',
+    run: async () => [await open('/this-week/'), await scrollDown(), await menu('/seoul/')],
+    measure: atCard,
+    expect: '/seoul/ at card',
+  },
+  {
+    name: 'home → menu Themes (last card) → its card in view',
+    run: async () => [await open('/'), await menu('/theme/')],
+    measure: atCard,
+    expect: '/theme/ at card',
+  },
+  {
+    name: 'path scrolled → menu Events opens at the top',
+    run: async () => [await open(PATH), await scrollDown(), await menu('/this-week/')],
+    measure: place,
+    expect: '/this-week/ top',
   },
 ]
 

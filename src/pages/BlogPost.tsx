@@ -6,7 +6,7 @@ import { PostBookmarkToggle } from '../components/BookmarkButton'
 import ImagePopup, { type PopupPage } from '../components/ImagePopup'
 import InstallButton from '../components/InstallButton'
 import Layout from '../components/Layout'
-import PostList from '../components/PostList'
+import RelatedPosts from '../components/RelatedPosts'
 import RichText from '../components/RichText'
 import SajuToday from '../components/SajuToday'
 import ShareLink from '../components/ShareLink'
@@ -250,8 +250,8 @@ export default function BlogPost() {
         </nav>
       </article>
       <section className="blog-wrap all-posts">
-        <h2>All posts</h2>
-        <PostList currentId={post.id} />
+        <h2>More stories</h2>
+        <RelatedPosts currentId={post.id} />
         <p className="emoji-credit">Emoji: OpenMoji (CC BY-SA 4.0)</p>
       </section>
       {popup && <ImagePopup {...popup} onClose={closePopup} />}

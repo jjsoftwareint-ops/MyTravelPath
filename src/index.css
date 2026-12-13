@@ -105,6 +105,46 @@ a:focus-visible {
   border-bottom: 1px solid var(--border);
 }
 
+/* Site menu under the header: one row of region links, sideways scroll on a phone, not sticky */
+.site-nav {
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.site-nav::-webkit-scrollbar {
+  display: none;
+}
+.site-nav ul {
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  padding: 6px 12px;
+  list-style: none;
+  white-space: nowrap;
+}
+.site-nav a {
+  display: block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: none;
+}
+.site-nav a:active {
+  background: var(--press);
+}
+.site-nav a[aria-current="page"] {
+  background: var(--pill);
+  color: var(--accent);
+}
+@media (min-width: 760px) {
+  .site-nav ul {
+    flex-wrap: wrap;
+    padding: 6px 20px;
+  }
+}
+
 .back {
   flex: 0 0 44px;
   height: 44px;
@@ -223,7 +263,11 @@ a:focus-visible {
 
 /* ── Content ─────────────────────────────────────────────── */
 .content {
-  padding: 0 16px 16px; /* no top padding: the content sits right on the visit pet's grass */
+  padding: 0 16px 16px; /* no top padding: on blog pages the content sits right on the visit pet's grass */
+}
+/* Every other page has no pet (user, 2026-12-13): give the first line air under the menu */
+.site-nav + .content {
+  padding-top: 14px;
 }
 
 .list {
@@ -465,6 +509,10 @@ a:focus-visible {
 }
 
 /* ── City card: photo on top, sticky name row, then the paths ─────── */
+/* A menu tap scrolls the card to just under the sticky header */
+.list > .group {
+  scroll-margin-top: calc(var(--header-h, 64px) + 8px);
+}
 .group-head {
   flex-direction: column;
   align-items: stretch;
@@ -1079,7 +1127,7 @@ a:focus-visible {
 
 /* One line at the top of the home page saying what the site is (first thing a reader or reviewer sees). */
 .home-intro {
-  margin: 0 2px 12px;
+  margin: 0 2px 12px; /* the air above it comes from .site-nav + .content */
   font-size: 14.5px;
   line-height: 1.5;
   color: var(--text-soft);
@@ -2065,6 +2113,15 @@ button.cta {
 .all-posts h2 {
   margin: 0 0 8px;
   font-size: 15px;
+}
+.all-posts-link {
+  display: inline-block;
+  margin: 6px 0 4px;
+  padding: 8px 4px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
 }
 @media (max-width: 480px) {
   .post-nav {

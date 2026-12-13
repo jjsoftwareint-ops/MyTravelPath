@@ -7,7 +7,8 @@ import { BookmarkLink } from './BookmarkButton'
 import ThemeToggle from './ThemeToggle'
 import { stepsBackSkipping } from '../historyTrail'
 import BlogThemePicker from './BlogThemePicker'
-import VisitPet from './VisitPet'
+import VisitPet, { PetCounter } from './VisitPet'
+import SiteNav from './SiteNav'
 
 type Props = {
   title: string
@@ -110,8 +111,11 @@ export default function Layout({ title, titleImage, subtitle, backTo: backToProp
         {blogTheme ? <BlogThemePicker /> : <ThemeToggle />}
         {actions}
       </header>
-      {/* The visit pet: an egg that grows on each day the visitor comes back (src/pet.ts). */}
-      <VisitPet />
+      {/* Site menu on every page, the blog included (user, 2026-12-13, for the AdSense review). */}
+      <SiteNav />
+      {/* The visit pet: an egg that grows on each day the visitor comes back (src/pet.ts). Shown on blog pages only,
+          under the menu (user, 2026-12-13); every other page just counts the visit. */}
+      {blogTheme ? <VisitPet /> : <PetCounter />}
       <main className="content">{children}</main>
       {/* Same footer on every page so the policy pages are one tap away anywhere. */}
       <footer className="footer">

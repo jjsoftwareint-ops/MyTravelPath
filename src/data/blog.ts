@@ -7758,6 +7758,33 @@ export function neighbours(id: string) {
   return { newer: i > 0 ? posts[i - 1] : undefined, older: i >= 0 ? posts[i + 1] : undefined }
 }
 
+/**
+ * Posts that share the most specific hashtags with this one (a tag on few posts counts more than #KoreaTravel),
+ * closest in date on a tie. Leaves out the post itself and its newer/older neighbours, which the post already links.
+ * Shown under a post instead of the whole archive: the full list repeated on every post made 3/4 of each blog page
+ * the same text (AdSense "low value content", 2026-12-13).
+ */
+export function relatedPosts(id: string, count = 5) {
+  const post = findPost(id)
+  if (!post) return []
+  const { newer, older } = neighbours(id)
+  const skip = new Set([id, newer?.id, older?.id])
+  const uses = new Map<string, number>()
+  for (const p of posts) for (const k of p.keywords) uses.set(k.toLowerCase(), (uses.get(k.toLowerCase()) ?? 0) + 1)
+  const mine = new Set(post.keywords.map((k) => k.toLowerCase()))
+  const day = (d: string) => Date.parse(d) / 86400000
+  return posts
+    .filter((p) => !skip.has(p.id))
+    .map((p) => ({
+      p,
+      score: p.keywords.reduce((s, k) => (mine.has(k.toLowerCase()) ? s + 1 / (uses.get(k.toLowerCase()) ?? 1) : s), 0),
+      gap: Math.abs(day(p.date) - day(post.date)),
+    }))
+    .sort((a, b) => b.score - a.score || a.gap - b.gap)
+    .slice(0, count)
+    .map((r) => r.p)
+}
+
 /** Posts grouped by month, keeping the newest-first order. */
 export function postsByMonth() {
   const groups: { month: string; posts: Post[] }[] = []

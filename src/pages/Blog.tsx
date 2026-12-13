@@ -2,8 +2,6 @@ import { useEffect } from 'react'
 import InstallButton from '../components/InstallButton'
 import Layout from '../components/Layout'
 import PostList from '../components/PostList'
-import { blogUpdated } from '../data/blog'
-import { formatDate } from '../dates'
 import ShareLink from '../components/ShareLink'
 import { markBlogSeen } from '../newPosts'
 import { usePageMeta } from '../seo'
@@ -27,9 +25,6 @@ export default function Blog() {
       actions={<ShareLink compact title="My Travel Path Blog" text="Stories about Korea, on My Travel Path" />}
     >
       <div className="blog-wrap">
-        <time className="updated blog-updated" dateTime={blogUpdated}>
-          Updated {formatDate(blogUpdated)}
-        </time>
         <PostList />
         <p className="emoji-credit">Emoji: OpenMoji (CC BY-SA 4.0)</p>
       </div>

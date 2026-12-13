@@ -325,6 +325,24 @@ function Creature({
   )
 }
 
+/** Count today's visit and reward a first look at a path page or blog post. Runs on every page: the strip
+ *  itself (VisitPet) on blog pages, the invisible PetCounter everywhere else. */
+function notePage(): Visit {
+  const v = countVisit()
+  presents()
+  const page = window.location.pathname.replace(/\/+$/, '')
+  if (/^\/blog\/[^/]+$/.test(page) || (/^\/[^/]+\/[^/]+$/.test(page) && !page.startsWith('/blog/'))) rewardNewPage(page)
+  return v
+}
+
+/** The pet is shown on blog pages only (user, 2026-12-13); on other pages it still counts visits and presents. */
+export function PetCounter() {
+  useEffect(() => {
+    notePage()
+  }, [])
+  return null
+}
+
 export default function VisitPet() {
   // Same empty strip on the server and in the first client render; the visit fills in after mount.
   const [visit, setVisit] = useState<Visit | null>(() => countedVisit())
@@ -343,11 +361,7 @@ export default function VisitPet() {
       setSim(0)
       return
     }
-    let v = countVisit()
-    presents()
-    // Every page mounts its own strip, so a first look at a path page or blog post is caught here.
-    const page = window.location.pathname.replace(/\/+$/, '')
-    if (/^\/blog\/[^/]+$/.test(page) || (/^\/[^/]+\/[^/]+$/.test(page) && !page.startsWith('/blog/'))) rewardNewPage(page)
+    let v = notePage()
     const pr = presents()
     if (p && /^\d{1,4}$/.test(p)) {
       v = { days: Number(p), away: Number(q.get('away') ?? 0), fedToday: q.get('fed') !== '0', streak: Number(q.get('streak') ?? 1) }
