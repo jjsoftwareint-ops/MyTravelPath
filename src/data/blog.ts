@@ -39,6 +39,96 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-14-1709',
+    title: 'We Are All Trying Here review: a K-drama about envy, pride and how hard Korean life can be',
+    description:
+      'My review of We Are All Trying Here, the 2026 K-drama by the writer of My Mister: what it is about, and what it shows about comparing and pride in Korea.',
+    teaser: 'Twenty years, eight friends and one man still waiting for his first film.',
+    icon: 'clapper_board',
+    date: '2026-12-14',
+    updated: '2026-12-14',
+    keywords: ['WeAreAllTryingHere', 'KDrama', 'KDramaReview', 'Netflix', 'KooKyoHwan', 'GoYounJung', 'ParkHaeYoung', 'KoreanCulture', 'LifeInKorea', 'KoreaTravel'],
+    body: [
+      {
+        type: 'p',
+        text: "My pick this week is **We Are All Trying Here**. I binge-watched all 12 episodes. I laughed out loud, and a few episodes later I was crying. It reminded me that life in Korea is not easy.",
+      },
+      {
+        type: 'p',
+        text: "The Korean title is much longer: **Moduga jasinui mugachihamgwa ssaugo itda** (모두가 자신의 무가치함과 싸우고 있다), \"everyone is fighting their own worthlessness\". Koreans just call it **Mojamussa** (모자무싸). It aired on JTBC in April and May, about 70 minutes an episode, and it's on Netflix in many countries.",
+      },
+      {
+        type: 'video',
+        id: '2W9wOtwEWE8',
+        title: 'We Are All Trying Here | Official Trailer | Netflix',
+        caption: 'The official trailer with English subtitles. Video: Netflix K-Content on YouTube.',
+      },
+      { type: 'space' },
+      { type: 'h', text: 'What it is about', icon: 'clapper_board' },
+      {
+        type: 'p',
+        text: "**Hwang Dong-man** (Koo Kyo-hwan) has wanted to direct a film for twenty years. He never made one. He was in a university film club with seven friends, the **Group of Eight**, and now they are directors, producers and company bosses. He is the only one still waiting for his first film.",
+      },
+      {
+        type: 'p',
+        text: "He lives in his older brother's small flat, teaches and does part-time jobs, and still goes to every meeting of the eight. There he talks too much and criticises everyone, older or younger. You want to stop him, and you also understand him.",
+      },
+      {
+        type: 'img',
+        src: 'we-are-all-trying-here-koo-kyo-hwan.jpg',
+        alt: 'Four actors in black outfits standing in a row at a film press event in Seoul',
+        caption: 'Koo Kyo-hwan (left), who plays Hwang Dong-man, at a film press event in September 2026.',
+        href: 'https://commons.wikimedia.org/wiki/File:Cast_of_%22Reawaken_Man_-_The_Red%22_at_the_press_preview,_16_September_2026.png',
+        credit: { author: 'K-POPIT', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "Then he meets **Byeon Eun-a** (Go Youn-jung), a producer at a film company. She reads scripts so harshly that people call her **Dokki** (도끼), \"the axe\". She looks calm, but she carries a lot inside. The two first stand side by side at a railway crossing, waiting for the barrier to go up.",
+      },
+      {
+        type: 'p',
+        text: "It's written by **Park Hae-young**, who wrote My Mister and My Liberation Notes, so you know there will be tears. But it's funny too. It started slowly in Korea and then came first in its time slot almost every week to the end.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', text: 'Why Korean life is not easy', icon: 'thinking_face' },
+      {
+        type: 'p',
+        text: "Korea is a place where people compare a lot. As a kid you hear about **eomchina** (엄친아), \"mom's friend's son\", the perfect boy who studies better and gets the better job. When you grow up, it doesn't stop. At a reunion the questions come fast: where do you work, where do you live, when are you getting married?",
+      },
+      {
+        type: 'p',
+        text: "That is the Group of Eight. They meet as friends, but every meeting is also a ranking. Dong-man is at the bottom, and the others feel a bit better about themselves next to him. Watching it, I recognised so many dinners from my own life. It wasn't nice to watch, but it's true.",
+      },
+      {
+        type: 'p',
+        text: "Since I left Korea, I notice the difference more. People ask me what I like doing, not how much I earn. In Korea a slow start feels like falling behind, and everyone can see it.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Pride, the Korean way', icon: 'red_heart' },
+      {
+        type: 'p',
+        text: "The word to know is **jajonsim** (자존심), pride or self-respect. In Korea it is a big thing. You protect it, you don't show you are hurting, and you keep **chemyeon** (체면), your face in front of others. Dong-man shouts and criticises because that is how he protects his. Even his successful friend, the director **Park Gyeong-se** (Oh Jung-se), is secretly jealous of him. Nobody in the show is really fine.",
+      },
+      {
+        type: 'p',
+        text: "One line stayed with me. Dong-man asks: **Nae insaengi wae ne maeume deureoya haneundeyo?** (내 인생이 왜 네 마음에 들어야 하는데요?), \"Why does my life have to please you?\" I think many Koreans wanted to say that at least once.",
+      },
+      {
+        type: 'p',
+        text: "There is also a small sign on the barrier at that railway crossing: **Gachyeosseul ttae dolpahaseyo** (갇혔을 때 돌파하세요), \"if you are trapped, break through\". It's a real safety sign for cars stuck between the barriers, but in the drama it sounds like advice to Dong-man and Eun-a.",
+      },
+      {
+        type: 'p',
+        text: "All 12 episodes come to about 14 hours, so a binge takes a whole weekend. In Korea it aired on Saturday and Sunday nights, one episode each night, so Korean viewers waited a whole week for the next two.",
+      },
+      {
+        type: 'p',
+        text: "Give it two or three episodes, keep some tissues close, and if you liked [Our Blues](https://koreatravelpath.com/blog/2026-11-08-2329/), you will like this one. I finished it feeling a bit lighter.",
+      },
+    ],
+  },
+  {
     id: '2026-12-13-1834',
     title: 'Seollal food: what Koreans eat at Lunar New Year, from tteokguk to jeon',
     description:
