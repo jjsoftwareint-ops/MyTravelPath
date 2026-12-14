@@ -3136,3 +3136,98 @@ button.cta {
   font-size: 18px !important;
   font-weight: 600;
 }
+
+/* Hashtag search above the blog list (src/components/TagSearch.tsx) */
+.tag-search {
+  position: relative;
+  margin: 10px 0 12px; /* air under the pet strip above it */
+}
+.tag-search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--muted);
+}
+.tag-search-box:focus-within {
+  border-color: var(--accent);
+}
+.tag-search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 16px; /* 16px or more: iOS does not zoom in on focus */
+}
+.tag-search-list {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
+}
+.tag-search-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 10px;
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 15px;
+  cursor: pointer;
+}
+.tag-search-list li.hi {
+  background: var(--pill);
+  color: var(--accent);
+}
+.tag-search-count {
+  color: var(--muted);
+  font-size: 13px;
+}
+.tag-search-list li.tag-search-none {
+  color: var(--muted);
+  cursor: default;
+}
+.tag-search-active {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 2px 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.tag-search-active button.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tag-search-clear {
+  margin-left: auto;
+  padding: 4px 2px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}

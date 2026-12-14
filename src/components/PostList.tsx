@@ -6,10 +6,13 @@ import { useLastRead } from '../lastRead'
 import { useNewPostsAtLoad } from '../newPosts'
 
 // Title list of every post, grouped by month; used on /blog/ (a post shows RelatedPosts instead).
-export default function PostList({ currentId }: { currentId?: string }) {
+// `tag` (lower case) keeps only the posts carrying that hashtag; months left empty drop out.
+export default function PostList({ currentId, tag }: { currentId?: string; tag?: string }) {
   const lastRead = useLastRead()
   const fresh = useNewPostsAtLoad()
   const groups = postsByMonth()
+    .map((g) => ({ ...g, posts: tag ? g.posts.filter((p) => p.keywords.some((k) => k.toLowerCase() === tag)) : g.posts }))
+    .filter((g) => g.posts.length > 0)
   return (
     <div className="post-list">
       {groups.map((g) => (
