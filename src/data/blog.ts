@@ -74,14 +74,6 @@ export const posts: Post[] = [
         text: "He lives in his older brother's small flat, teaches and does part-time jobs, and still goes to every meeting of the eight. There he talks too much and criticises everyone, older or younger. You want to stop him, and you also understand him.",
       },
       {
-        type: 'img',
-        src: 'we-are-all-trying-here-koo-kyo-hwan.jpg',
-        alt: 'Four actors in black outfits standing in a row at a film press event in Seoul',
-        caption: 'Koo Kyo-hwan (left), who plays Hwang Dong-man, at a film press event in September 2026.',
-        href: 'https://commons.wikimedia.org/wiki/File:Cast_of_%22Reawaken_Man_-_The_Red%22_at_the_press_preview,_16_September_2026.png',
-        credit: { author: 'K-POPIT', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0', via: 'Wikimedia Commons' },
-      },
-      {
         type: 'p',
         text: "Then he meets **Byeon Eun-a** (Go Youn-jung), a producer at a film company. She reads scripts so harshly that people call her **Dokki** (도끼), \"the axe\". She looks calm, but she carries a lot inside. The two first stand side by side at a railway crossing, waiting for the barrier to go up.",
       },
