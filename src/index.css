@@ -1885,8 +1885,8 @@ button.cta {
 .post-list a {
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  padding: 14px 4px;
+  gap: 4px;
+  padding: 16px 4px;
   color: var(--text);
   text-decoration: none;
   letter-spacing: 0;
@@ -1900,15 +1900,22 @@ button.cta {
 .post-list strong {
   font-size: 17px;
   font-weight: 700;
+  line-height: 1.35;
 }
 .post-list span {
-  font-size: 14px;
+  font-size: 13.5px;
   color: var(--muted);
 }
-.post-list span.post-list-tags {
-  font-size: 10px;
-  color: var(--muted);
-  opacity: 0.55;
+/* Three levels (user, 2026-12-14: "readability is still low"): the topic before the colon is the
+   headline, the rest of the title its own softer line, then the small teaser. */
+.post-list strong .post-list-rest {
+  display: block;
+  margin-top: 2px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--text);
+  opacity: 0.8;
 }
 .post-list em.pill {
   align-self: flex-start;

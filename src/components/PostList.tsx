@@ -5,6 +5,20 @@ import { formatMonth } from '../dates'
 import { useLastRead } from '../lastRead'
 import { useNewPostsAtLoad } from '../newPosts'
 
+// "Seollal food: what Koreans eat…": the topic before the first colon is the bold headline and the rest
+// a softer line under it, colon dropped (user, 2026-12-14), so the eye catches the topic first.
+// Titles without a colon stay all bold.
+function Title({ text }: { text: string }) {
+  const i = text.indexOf(': ')
+  if (i < 0) return <>{text}</>
+  return (
+    <>
+      {text.slice(0, i)}{' '}
+      <span className="post-list-rest">{text.charAt(i + 2).toUpperCase() + text.slice(i + 3)}</span>
+    </>
+  )
+}
+
 // Title list of every post, grouped by month; used on /blog/ (a post shows RelatedPosts instead).
 // `tag` (lower case) keeps only the posts carrying that hashtag; months left empty drop out.
 export default function PostList({ currentId, tag }: { currentId?: string; tag?: string }) {
@@ -23,9 +37,10 @@ export default function PostList({ currentId, tag }: { currentId?: string; tag?:
             {g.posts.map((p) => (
               <li key={p.id}>
                 <Link to={`/blog/${p.id}/`} aria-current={p.id === currentId ? 'page' : undefined}>
-                  <strong>{p.title}</strong>
+                  <strong>
+                    <Title text={p.title} />
+                  </strong>
                   <span>{p.teaser}</span>
-                  <span className="post-list-tags">{p.keywords.map((k) => `#${k}`).join(' ')}</span>
                   {p.id === lastRead && p.id !== currentId && <em className="pill">
                       <IoBookOutline aria-hidden="true" /> Continue reading
                     </em>}

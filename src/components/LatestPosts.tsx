@@ -7,9 +7,12 @@ const SHOWN = 4
 // Each tap counts one anonymous GoatCounter event, so the dashboard shows whether the strip brings readers.
 export const STRIP_EVENT = 'home-blog-strip'
 
-/** The post's first photo (Commons or our own), or undefined for a text-only post. */
+/** The post's first photo (Commons or our own), else its video's YouTube thumbnail (as the share image in
+ *  seo.ts), or undefined for a text-only post. */
 function cover(post: Post): { src: string; alt: string } | undefined {
-  for (const b of post.body) if (b.type === 'img' || b.type === 'photo') return { src: b.src, alt: b.alt }
+  const base = import.meta.env.BASE_URL
+  for (const b of post.body) if (b.type === 'img' || b.type === 'photo') return { src: `${base}blog/${b.src}`, alt: b.alt }
+  for (const b of post.body) if (b.type === 'video') return { src: `https://i.ytimg.com/vi/${b.id}/maxresdefault.jpg`, alt: b.title }
   return undefined
 }
 
@@ -38,7 +41,7 @@ export default function LatestPosts() {
               <Link to={`/blog/${p.id}/`} className="latest-post" onClick={countTap}>
                 <span className="latest-post-image">
                   {img ? (
-                    <img src={`${base}blog/${img.src}`} alt={img.alt} loading="lazy" decoding="async" />
+                    <img src={img.src} alt={img.alt} loading="lazy" decoding="async" />
                   ) : (
                     <img className="latest-post-emoji" src={`${base}emoji/${p.icon}.png`} alt="" width="56" height="56" />
                   )}

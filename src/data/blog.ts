@@ -75,7 +75,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Then he meets **Byeon Eun-a** (Go Youn-jung), a producer at a film company. She reads scripts so harshly that people call her **Dokki** (도끼), \"the axe\". She looks calm, but she carries a lot inside. The two first stand side by side at a railway crossing, waiting for the barrier to go up.",
+        text: "Then he meets **Byeon Eun-a** (Go Youn-jung), a producer at a film company. She reads scripts so harshly that people call her **Dokki** (도끼), \"the axe\". She looks calm, but she carries a lot inside. The two first stand side by side at a [railway crossing](https://www.google.com/search?tbm=isch&q=%EB%AA%A8%EC%9E%90%EB%AC%B4%EC%8B%B8%20%EC%8B%A0%ED%9D%A5%EB%8F%99%20%EA%B8%B0%EC%B0%BB%EA%B8%B8), waiting for the barrier to go up. The crossing comes back again and again. It's a real one, in **Singheung-dong** (신흥동), Gwangju, right in front of the neighbourhood office and about five minutes' walk from Songjeong Park station.",
       },
       {
         type: 'p',
@@ -1024,8 +1024,7 @@ export const posts: Post[] = [
   {
     id: '2026-12-05-2010',
     title: 'Skiing in Korea without a car: shuttle buses from Seoul and which resort to pick',
-    description:
-      'How to go skiing from Seoul without a car: the train to Elysian Gangchon, shuttle buses to Vivaldi Park, the KTX to Yongpyong, day tours and first-day tips.',
+    description: 'How to go skiing from Seoul without a car: the train to Elysian Gangchon, shuttle buses to Vivaldi Park, the KTX to Yongpyong and first-day tips.',
     teaser: 'I learned one move on my first day: make an A.',
     icon: 'skier',
     date: '2026-12-05',
@@ -1364,13 +1363,12 @@ export const posts: Post[] = [
   },
   {
     id: '2026-12-02-1831',
-    title: 'Christmas cake in Korea: why the cake is the main event',
-    description:
-      'Why Koreans buy a Christmas cake instead of a Christmas dinner: the strawberry cake, how to pre-order and pick it up, and what it costs this year.',
+    title: 'Christmas cake in Korea: why there is no Christmas dinner',
+    description: 'Why Koreans buy a Christmas cake instead of a Christmas dinner: which cake to get, how to pre-order it for less, and the hotel cakes that sell out.',
     teaser: 'In Korea, Christmas is about the cake.',
     icon: 'shortcake',
     date: '2026-12-02',
-    updated: '2026-12-03',
+    updated: '2026-12-14',
     keywords: ['ChristmasCake', 'KoreanChristmas', 'ChristmasInKorea', 'StrawberryCake', 'KoreanBakery', 'KoreanDessert', 'SeoulChristmas', 'KoreaTravel'],
     body: [
       {
@@ -1565,8 +1563,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-30-2002',
     title: '100 Days of Deception on Netflix, and the real Seoul house behind it',
-    description:
-      "The house in 100 Days of Deception is based on Dilkusha, a real 1920s house in Seoul. Free entry, opening days, closing days and how to get there by subway.",
+    description: 'The house in 100 Days of Deception is based on Dilkusha, a real 1920s house in Seoul. Free entry, closing days and the subway there.',
     teaser: 'A pickpocket, a spy mission and a 100-day clock.',
     icon: 'clapper_board',
     date: '2026-11-30',
@@ -1680,8 +1677,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-29-1627',
     title: 'Hotteok: the Korean sweet pancake you should not bite too fast',
-    description:
-      'What hotteok is, the fillings to try, how to eat it without burning your mouth, what it costs, where to find it in Seoul and Busan, and how to make it at home.',
+    description: 'What hotteok is, the fillings to try, how to eat it without burning your mouth, and where to find it in Seoul and Busan.',
     teaser: 'Start at the edge, and give it a minute.',
     icon: 'pancakes',
     date: '2026-11-29',
@@ -2260,8 +2256,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-25-2027',
     title: "Korea's first sunrise of the year: what it means and where to watch it in 2027",
-    description:
-      "Why Koreans watch the first sunrise on 1 January, 2027 sunrise times in Seoul, Jeongdongjin, Busan and Jeju, how to get there without a car and what to wear.",
+    description: 'Why Koreans watch the first sunrise on 1 January, and the 2027 sunrise times in Seoul, Jeongdongjin, Busan and Jeju, all reached without a car.',
     teaser: 'The real New Year party starts at 7:30 in the morning.',
     icon: 'sunrise',
     date: '2026-11-25',
@@ -2377,8 +2372,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-24-1702',
     title: 'Lovely Runner filming locations: the blue gate, the bridge and the pond',
-    description:
-      "Lovely Runner filming locations in Suwon and Seoul: Sol's house, the blue gate, Hwahongmun, the pond and a stream, with the bus, subway and best time to go.",
+    description: 'Lovely Runner filming locations in Suwon and Seoul: Sol\'s house, the blue gate and Hwahongmun, with the bus, subway and best time to go.',
     teaser: 'A family still lives behind the blue gate.',
     icon: 'umbrella_with_rain_drops',
     date: '2026-11-24',
@@ -2473,8 +2467,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-23-1651',
     title: 'Jeju Olle trail in winter: which route to walk',
-    description:
-      'Jeju Olle trail in winter: walk routes 5, 6 and 7 on the warmer, calmer south coast. Daylight, weather, buses to the start, the Olle passport and what to pack.',
+    description: 'Jeju Olle trail in winter: routes 5, 6 and 7 on the warmer south coast. Daylight, buses to the start, the Olle passport and what to pack.',
     teaser: 'The island has two winters.',
     icon: 'tangerine',
     date: '2026-11-23',
@@ -2780,8 +2773,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-20-1713',
     title: 'Garden of Morning Calm lights: worth the trip from Seoul without a car?',
-    description:
-      'Garden of Morning Calm lights, 4 Dec 2026 to 14 Mar 2027: hours, the ₩11,000 ticket, and the train and bus 30-6 from Seoul without a car, plus the last bus.',
+    description: 'Garden of Morning Calm lights, 4 Dec 2026 to 14 Mar 2027: hours, the ₩11,000 ticket, and the train and bus 30-6 from Seoul, plus the last bus.',
     teaser: 'The last bus leaves before the garden closes.',
     icon: 'sparkles',
     date: '2026-11-20',
@@ -3024,8 +3016,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-19-1639',
     title: 'Strawberry season in Korea: when it is, where to pick and eat them',
-    description:
-      'Strawberry season in Korea runs from about December to April. Main kinds, this winter\'s prices, picking farms by subway, hotel buffets and Seongsu bakeries.',
+    description: 'Strawberry season in Korea runs from about December to April. This winter\'s prices, picking farms by subway, hotel buffets and Seongsu bakeries.',
     teaser: 'Here they ripen in the snow.',
     icon: 'strawberry',
     date: '2026-11-19',
@@ -3149,8 +3140,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-18-1652',
     title: 'Where to see snow in Korea without hiking up a mountain',
-    description:
-      'Easy places to see deep snow in Korea: Seoraksan and Balwangsan by cable car, a birch forest, the Goblin fir path. Best months, forecasts, trains and buses.',
+    description: 'Easy places to see deep snow in Korea: Seoraksan and Balwangsan by cable car, a birch forest and the Goblin fir path, with trains and buses.',
     teaser: 'The cable car does the climbing.',
     icon: 'snowflake',
     date: '2026-11-18',
@@ -3258,13 +3248,12 @@ export const posts: Post[] = [
   },
   {
     id: '2026-11-17-1720',
-    title: 'What the first snow means in Korea: a date with no time and no place',
-    description:
-      'What the first snow means in Korea: the date with no time, why seeing it together means love, the nail-dye wish, the Goblin song and how to say it in Korean.',
+    title: 'First snow meaning in Korea: a date with no time and no place',
+    description: 'First snow meaning in Korea, from a Korean: the promise to meet when it falls, the text everyone sends, the nail wish and the Goblin song.',
     teaser: 'You call when the flakes come.',
     icon: 'snowflake',
     date: '2026-11-17',
-    updated: '2026-12-03',
+    updated: '2026-12-14',
     keywords: ['FirstSnow', 'FirstSnowMeaning', 'KoreanRomance', 'KoreanCulture', 'LearnKorean', 'KDrama', 'Goblin', 'SeoulWinter'],
     body: [
       {
@@ -3452,8 +3441,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-15-1720',
     title: 'Roasted sweet potatoes: the snack Korea cannot stop buying this winter',
-    description:
-      'Roasted sweet potato (gun-goguma) is the snack of the Korean winter. What it tastes like, the two kinds, what to eat it with, where to buy one and what to say.',
+    description: 'Roasted sweet potato (gun-goguma) is the snack of the Korean winter. The two kinds, what to eat it with, where to buy one and what to say.',
     teaser: 'Chewy skin, a creamy middle and a bowl of cold radish water.',
     icon: 'roasted_sweet_potato',
     date: '2026-11-15',
@@ -3830,8 +3818,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-12-1825',
     title: 'Is a hanok stay worth the price? What a night costs in Seoul and Jeonju',
-    description:
-      'Is a hanok stay worth it? What a night costs in Jeonju and Bukchon, sleeping on a heated floor, the Bukchon curfew, how to get there and what to check first.',
+    description: 'Is a hanok stay worth it? What a night costs in Jeonju and Bukchon, sleeping on a heated floor, the Bukchon curfew and what to check first.',
     teaser: 'You pay hotel money to sleep on the floor.',
     icon: 'house_with_garden',
     date: '2026-11-12',
@@ -4052,8 +4039,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-11-0011',
     title: 'Bungeoppang season: Korean fish bread, from ₩1,000 to Dubai pistachio',
-    description:
-      "Korea's winter fish bread is back on the street. What bungeoppang is, red bean or custard, what it costs, how to find a cart and what to say when you order.",
+    description: 'Korea\'s winter fish bread is back on the street. Red bean or custard, what it costs, how to find a cart and what to say when you order.',
     teaser: 'Red bean or custard? Choose carefully.',
     icon: 'fish',
     date: '2026-11-11',
@@ -4417,8 +4403,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-08-2329',
     title: 'Our Blues on Jeju: the filming locations and the drama that walks with you',
-    description:
-      'Where Our Blues was filmed on Jeju: the five-day market, Seongsan Port, Woljeong beach and Gapado, how to get there by bus, and why the drama stays with you.',
+    description: 'Where Our Blues was filmed on Jeju: the five-day market, Seongsan Port, Woljeong beach and Gapado by bus, and why the drama stays with you.',
     teaser: 'Some shows you finish. This one came along on the trail.',
     icon: 'blue_heart',
     date: '2026-11-08',
@@ -4525,8 +4510,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-08-1956',
     title: 'Things to do near Seoul Station before your train',
-    description:
-      'Two hours at Seoul Station? Walk the garden on an old overpass, see the old station hall, leave your bag in a locker and stroll to Namdaemun and Myeong-dong.',
+    description: 'Two hours at Seoul Station? Walk the garden on an old overpass, leave your bag in a locker and stroll to Namdaemun and Myeong-dong.',
     teaser: 'Your train can wait. There is a garden on top of the road.',
     icon: 'train',
     date: '2026-11-08',
@@ -5560,8 +5544,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-03-1842',
     title: 'Gyeongju in autumn and winter: hanbok by day, a glowing bridge by night',
-    description:
-      'Gyeongju in autumn and winter: rent a hanbok, walk the royal tombs and Hwangnidan-gil, see the bridge and Wolji pond lit up, with hours and trains from Seoul.',
+    description: 'Gyeongju in autumn and winter: rent a hanbok, walk the royal tombs and Hwangnidan-gil, and see Wolji pond lit up, with trains from Seoul.',
     teaser: 'The town works two shifts.',
     icon: 'fallen_leaf',
     date: '2026-11-03',
@@ -5882,8 +5865,7 @@ export const posts: Post[] = [
   {
     id: '2026-11-01-2013',
     title: 'Why tourists queue outside a Korean drugstore at 9 am',
-    description:
-      'Why people queue outside Olive Young before it opens: the free skin tests, the passport rule at the till, the sale months, and what the staff are trained to answer.',
+    description: 'Why people queue outside Olive Young before it opens: the free skin tests, the passport rule at the till and the sale months.',
     teaser: 'Bring your passport for the tax refund.',
     icon: 'shopping_bags',
     date: '2026-11-01',
@@ -6191,8 +6173,7 @@ export const posts: Post[] = [
   {
     id: '2026-10-30-0845',
     title: 'Is Nami Island a country? Its passport, money and flag explained',
-    description:
-      "In 2006 a tourist island east of Seoul declared \"cultural independence\" from South Korea. It still issues its own passports and currency today, flag and all.",
+    description: 'In 2006 a tourist island east of Seoul declared "cultural independence" from South Korea. It still issues its own passports and currency.',
     teaser: 'It has its own flag, its own money, and a passport you can actually buy.',
     icon: 'passport_control',
     date: '2026-10-30',
@@ -6379,8 +6360,7 @@ export const posts: Post[] = [
   {
     id: 'seoul-put-zombies-on-the-tour-bus',
     title: 'Seoul put zombies on the sightseeing bus',
-    description:
-      'The city tour bus runs a zombie outbreak through downtown Seoul this Halloween: vaccine kits, an emergency broadcast, actors in fake blood climbing aboard. Sold out, naturally. What it is and why it fits Korea perfectly.',
+    description: 'The Seoul city tour bus runs a zombie outbreak downtown at Halloween: vaccine kits, an emergency broadcast and actors in fake blood climbing aboard.',
     teaser: 'Sold out before Halloween, naturally.',
     icon: 'jack-o-lantern',
     date: '2026-10-29',
@@ -6461,8 +6441,7 @@ export const posts: Post[] = [
   {
     id: 'danpung-nori-korea-goes-to-the-mountains',
     title: 'Danpung-nori: the week Korea goes to the mountains',
-    description:
-      'Autumn leaves are a national event in Korea, with forecast maps, chartered buses and daily visitor caps. When the colour peaks in 2026, where to see it in Seoul, and how to avoid the crowd.',
+    description: 'Autumn leaves are a national event in Korea. When the colour peaks, where to see it in Seoul and how to avoid the crowd.',
     teaser: 'The leaves have a forecast, like the weather.',
     icon: 'maple_leaf',
     date: '2026-10-29',
@@ -6737,8 +6716,7 @@ export const posts: Post[] = [
   {
     id: 'bugaksan-opens-after-58-years',
     title: '58 years later, the mountain behind the Blue House is open',
-    description:
-      'The last locked trail on Bugaksan, behind Cheong Wa Dae, opened on 17 October 2026, after 58 years and nine months. What opened and what we could not confirm.',
+    description: 'The last locked trail on Bugaksan, behind Cheong Wa Dae, opened on 17 October 2026 after 58 years and nine months. What opened, and where it goes.',
     teaser: 'It is open round the clock.',
     icon: 'mountain',
     date: '2026-10-27',
@@ -7368,8 +7346,7 @@ export const posts: Post[] = [
   {
     id: 'why-young-koreans-love-pansori',
     title: 'Why is a centuries-old song style suddenly cool?',
-    description:
-      'Pansori is old Korean storytelling in song, and the crowd is meant to shout. Why young people love it now, the tiger song everyone hummed, and where to see it live.',
+    description: 'Pansori is old Korean storytelling in song, and the crowd is meant to shout. Why young people love it now and where to see it live.',
     teaser: 'Plus the tiger song everyone hummed.',
     icon: 'drum',
     date: '2026-10-23',
@@ -7485,8 +7462,7 @@ export const posts: Post[] = [
   {
     id: 'palace-dates-and-museum-shops',
     title: 'The hottest date spot in Seoul is 600 years old',
-    description:
-      'Koreans in their 20s and 30s are swapping trendy cafés for palaces and museums: palace staycations, cute museum goods and a royal tea room you win by lottery. Why, and how to join in.',
+    description: 'Young Koreans are swapping trendy cafés for palaces and museums: palace staycations, cute museum goods and a royal tea room you win by lottery.',
     teaser: 'Why Koreans now go on dates in palaces.',
     icon: 'red_paper_lantern',
     date: '2026-10-23',
@@ -7605,8 +7581,7 @@ export const posts: Post[] = [
   {
     id: 'korea-falls-back-in-love-with-pens',
     title: 'Why Korea is falling back in love with pens',
-    description:
-      'Copying books by hand, decorating diaries and shoes, writing real letters: the analog hobbies that Korea cannot stop talking about, and how to try them on your trip.',
+    description: 'Copying books by hand, decorating diaries, writing real letters: the analog hobbies Korea cannot stop talking about, and how to try them on a trip.',
     teaser: 'What is bringing people back to the pen?',
     icon: 'pen',
     date: '2026-10-23',

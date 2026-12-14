@@ -32,8 +32,11 @@ function postImage(post: NonNullable<ReturnType<typeof findPost>>): string {
   const first = post.body.find((b) => b.type === "img" || b.type === "photo");
   if (first) return `${SITE_URL}/blog/${first.src}`;
   // A post whose only picture is a video: its YouTube thumbnail beats the default hanok card.
+  // maxresdefault is the full 1280×720 frame; hqdefault is 480×360 with black bars. Old low-res
+  // uploads have no maxresdefault (YouTube serves a grey 120×90 stand-in), so curl it once when
+  // adding a video-only post.
   for (const b of post.body) {
-    if (b.type === "video") return `https://i.ytimg.com/vi/${b.id}/hqdefault.jpg`;
+    if (b.type === "video") return `https://i.ytimg.com/vi/${b.id}/maxresdefault.jpg`;
   }
   for (const b of post.body) {
     if (b.type !== "route") continue;
