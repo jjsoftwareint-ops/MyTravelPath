@@ -39,6 +39,123 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-15-1637',
+    title: "What to buy at Olive Young for Korea's dry winter",
+    description:
+      "Korean winter air is dry outside and in. What to buy at Olive Young for it: one barrier cream, lip and hand care, sheet masks, and when the sales are.",
+    teaser: 'The warm floor is lovely. The air it leaves is not.',
+    icon: 'lotion_bottle',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    keywords: ['OliveYoung', 'KoreanSkincare', 'WinterSkincare', 'KBeauty', 'KoreaWinter', 'DrySkin', 'SeoulShopping', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'olive-young-skincare-aisle.jpg',
+        alt: 'A long, bright aisle of skincare shelves inside an Olive Young shop',
+        caption: 'The skincare aisle of an Olive Young shop in Wonju.',
+        href: 'https://commons.wikimedia.org/wiki/File:2020-04-17_22.19.24_%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC%EC%A0%90.jpg',
+        credit: { author: 'Choi Kwang-mo', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'When winter starts in Korea, my skin feels it first. My face feels tight after washing, my lips crack, and the backs of my hands go rough.',
+      },
+      {
+        type: 'p',
+        text: "So in December I end up at **Olive Young** (올리브영), the drugstore chain you find on almost every corner. This is what I'd put in a winter basket, and when to buy it.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'snowflake', text: 'Why winter here dries you out' },
+      {
+        type: 'p',
+        text: 'Korean winters are cold and very dry. The wind comes down from Siberia, and on clear days the air outside has almost no water in it.',
+      },
+      {
+        type: 'p',
+        text: "Inside it's dry too. Korean homes heat the floor, **ondol** (온돌), and offices, cafés and hotels keep the heating high. Sitting on a warm floor is the best feeling in winter, but the air in the room gets very dry.",
+      },
+      {
+        type: 'p',
+        text: "I really don't like dry air. Wherever I live, the humidifier goes on as soon as the heating does. In a hotel room without one, a wet towel over a chair helps a little.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'lotion_bottle', text: 'Start with one good cream' },
+      {
+        type: 'p',
+        text: "Every year Olive Young names award winners from what people actually bought. This year's list came from about 190 million receipts. In the cream category, [Aestura Atobarrier 365 Cream](https://www.google.com/search?tbm=isch&q=%EC%97%90%EC%8A%A4%ED%8A%B8%EB%9D%BC%20%EC%95%84%ED%86%A0%EB%B2%A0%EB%A6%AC%EC%96%B4365%20%ED%81%AC%EB%A6%BC) keeps coming first.",
+      },
+      {
+        type: 'p',
+        text: "It's a **ceramide** cream for dry, sensitive skin, the kind that helps your skin hold on to its own water. It was on my list in [the Olive Young queue post](https://koreatravelpath.com/blog/2026-11-01-2013/) too, and in winter it's the one I'd pick first.",
+      },
+      {
+        type: 'p',
+        text: 'If your skin is oily, a light gel cream is fine in the morning. Use the rich one at night, when the heating runs longest.',
+      },
+      {
+        type: 'p',
+        text: "For the body, [Illiyoon Ceramide Ato Lotion](https://www.google.com/search?tbm=isch&q=%EC%9D%BC%EB%A6%AC%EC%9C%A4%20%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C%20%EC%95%84%ED%86%A0%20%EB%A1%9C%EC%85%98) won the body moisturiser prize in 2025. It comes in a big pump bottle that lasts the whole winter.",
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'droplet', text: 'Lips, hands and a mask at night' },
+      {
+        type: 'p',
+        text: 'Lips crack first. [Torriden Solid-In Ceramide Lip Essence](https://www.google.com/search?tbm=isch&q=%ED%86%A0%EB%A6%AC%EB%93%A0%20%EC%86%94%EB%A6%AC%EB%93%9C%EC%9D%B8%20%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C%20%EB%A6%BD%20%EC%97%90%EC%84%BC%EC%8A%A4) topped the lip care list in the 2025 awards. Put a thick layer on before bed.',
+      },
+      {
+        type: 'p',
+        text: 'For hands, the 2025 winner was [Beyond Classic Hand Cream Deep Moisture](https://www.google.com/search?tbm=isch&q=%EB%B9%84%EC%9A%98%EB%93%9C%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%ED%95%B8%EB%93%9C%ED%81%AC%EB%A6%BC%20%EB%94%A5%20%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98). Keep a small tube in your coat pocket. Cold wind after washing your hands is what dries them most.',
+      },
+      {
+        type: 'p',
+        text: "Then sheet masks. I buy mine at Olive Young when there's a **1+1** offer, buy one and get one more, and I stock up. In winter I put one on at night, when my face feels tight after a whole day in the heating.",
+      },
+      {
+        type: 'p',
+        text: "**Mediheal** and **Torriden** masks are always near the top of the bestseller list. Leave it on for the time on the pack, pat in what's left, then put cream on top so the water doesn't just dry out again.",
+      },
+      {
+        type: 'img',
+        src: 'olive-young-shelves.jpg',
+        alt: 'Shelves of skincare bottles and boxes with promotion signs inside an Olive Young shop',
+        caption: 'Promotion shelves at the front of the shop.',
+        href: 'https://commons.wikimedia.org/wiki/File:2020-04-17_22.17.55_%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC%EC%A0%90.jpg',
+        credit: { author: 'Choi Kwang-mo', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'calendar', text: 'When to buy' },
+      {
+        type: 'p',
+        text: "The big sale, **olyeong-seil** (올영세일), comes four times a year: March, June, September and December. This December's ended on 6 December, so the next big one is in March.",
+      },
+      {
+        type: 'p',
+        text: "You don't have to wait for it. A smaller sale, **olyeong-dei** (올영데이), runs on the 25th to the 27th of most months, and there are **1+1** offers on the shelf all year. This month's should be 25 to 27 December, so if you are in Korea at Christmas, that's a good day to go. Dates can move, so check the app first.",
+      },
+      {
+        type: 'p',
+        text: 'If you are visiting, bring your passport. Many branches take the tax off right at the till once you spend ₩15,000 or more. [My queue post](https://koreatravelpath.com/blog/2026-11-01-2013/) explains how it works.',
+      },
+      {
+        type: 'table',
+        head: ['For', 'What to look for'],
+        rows: [
+          ['Face', 'a ceramide barrier cream'],
+          ['Body', 'a big pump lotion'],
+          ['Lips', 'a thick lip essence for the night'],
+          ['Hands', 'a small tube for your pocket'],
+          ['Tired skin', 'sheet masks, on a 1+1 day'],
+        ],
+      },
+      {
+        type: 'p',
+        text: "And if you stay in Korea for the winter, get a small humidifier too. The cream works much better when the room isn't so dry.",
+      },
+    ],
+  },
+  {
     id: '2026-12-14-1709',
     title: 'We Are All Trying Here review: a K-drama about envy, pride and how hard Korean life can be',
     description:
