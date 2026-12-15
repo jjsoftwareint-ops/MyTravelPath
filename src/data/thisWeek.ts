@@ -96,8 +96,7 @@ export const thisWeek: ThisWeek = {
           text: 'A seaside **Christmas village** with a lit tree zone and photo spots, first on Hamdeok Beach, then by the harbour in Seogwipo.',
           todo: [
             'Walk the lit tree zone on the beach after dark.',
-            'Sun 13 Dec, 13:00 to 18:00 at Hamdeok: a Christmas market, Jeju food tasting and a pet-friendly market.',
-            'Sat 19 and Sun 20 Dec, 13:00 to 18:00 at Jaguri: a market of local makers and family programmes.',
+            'Sat 19 Dec from 17:30 at Jaguri: a children\'s choir, then a live winter concert.',
           ],
           tip: '🚌 Bus from Jeju City to Hamdeok Beach; Jaguri is in central Seogwipo, by the harbour.',
           href: { label: 'Organiser on Instagram ↗', url: 'https://www.instagram.com/the_jeju_fourseasons/' },
