@@ -1105,11 +1105,11 @@ export const cities: City[] = [
         seoDescription:
           'Walk from Seoul Station to Myeong-dong: the 1925 station hall, the Seoullo 7017 sky garden, the Shinsegae media facade and Myeong-dong streets.',
         duration: '2–3h',
-        updated: '2026-12-02',
+        updated: '2026-12-15',
         tags: [{ icon: 'hot', label: 'Hot place' }, { icon: 'art', label: 'Urban art' }],
         whyVisit: [
           "Most visitors only change trains at Seoul Station, and walk straight past **a garden on an old highway overpass**, high above the traffic.",
-          "Right beside it, **a 100-year-old station hall** now holds exhibitions under its dome.",
+          "Right beside it stands **a 100-year-old red-brick station** under a green dome, an exhibition hall whenever a show is on.",
           "Walk on into Myeong-dong as the lights come on: the shopping lanes, the street-food stalls and **a department store whose whole front turns into a screen**.",
         ],
         story: {
@@ -1121,12 +1121,12 @@ export const cities: City[] = [
         },
         notices: [
           {
-            icon: '⏰',
+            icon: '🚫',
             at: 'Culture Station Seoul 284',
-            title: 'Culture Station Seoul 284: open daily to 9 December',
-            body: "The free **Unfold X 2026** art and technology show runs until **9 December 2026**, **11:00 to 19:00** every day, Mondays included; last entry 30 minutes before closing. After that the hall {red:closes until the next exhibition}, and none is announced yet. Outside this show it is usually {red:closed on Mondays}. Check before you go.",
-            since: 'Checked 2 December 2026.',
-            source: 'Opening hours on Naver Map (place 20757885), checked 22 November 2026; on 8 November Naver showed 10:00–18:00. The hours follow each exhibition. 2 December 2026: seoul284.org (Unfold X 2026, 26 November to 9 December, 11:00–19:00, no closing day; no later programme listed) and Naver Map (open 11:00–19:00 through Monday 7 December; closed between exhibitions); free entry per the Yonhap report via koreancenter.or.kr.',
+            title: 'Culture Station Seoul 284: Unfold X ended 9 December — hall closed until the next exhibition',
+            body: "The free **Unfold X 2026** art and technology show ended on **9 December 2026**. The hall is {red:closed until the next exhibition}, and none is announced yet. When a show is on, it is usually {red:closed on Mondays}. Check before you go.",
+            since: 'Checked 15 December 2026.',
+            source: 'Opening hours on Naver Map (place 20757885), checked 22 November 2026; on 8 November Naver showed 10:00–18:00. The hours follow each exhibition. 2 December 2026: seoul284.org (Unfold X 2026, 26 November to 9 December, 11:00–19:00, no closing day; no later programme listed) and Naver Map (open 11:00–19:00 through Monday 7 December; closed between exhibitions); free entry per the Yonhap report via koreancenter.or.kr. 15 December 2026: Seoul City media hub (mediahub.seoul.go.kr/archives/2020231) gives 9 December as the last day of Unfold X; Naver Map shows the hall closed today; no next exhibition found in searches.',
           },
           {
             icon: '🚫',
@@ -1151,11 +1151,11 @@ export const cities: City[] = [
         keywords: ['Seoul', 'SeoulStation', 'Seoullo7017', 'CultureStationSeoul284', 'Myeongdong', 'MyeongdongStreetFood', 'ShinsegaeMediaFacade', 'MyeongdongCathedral', 'KPopAlbums', 'HiddenGemSeoul', 'KoreaTravel'],
         guide: {
           intro: [
-            "🌿 I'd start at Seoul Station in the afternoon: the old station hall first, then up onto Seoullo and along the deck to the east end. **Come down at Hoehyeon as it gets dark**, and you reach the Shinsegae screen and Myeong-dong's street stalls just as they light up.",
+            "🌿 I'd start at Seoul Station in the afternoon: the old red-brick station first (inside only while a show is on), then up onto Seoullo and along the deck to the east end. **Come down at Hoehyeon as it gets dark**, and you reach the Shinsegae screen and Myeong-dong's street stalls just as they light up.",
             "It's about 3 km, flat apart from the climb onto the deck, and two or three hours with time inside. You can walk it the other way too, and nobody will mind if Myeong-dong takes the whole evening.",
           ],
           route: [
-            "[[Culture Station Seoul 284|문화역서울284]], the red-brick station of 1925 beside Seoul Station, now an exhibition hall. The dome and the old waiting hall are worth the visit on their own.",
+            "[[Culture Station Seoul 284|문화역서울284]], the red-brick station of 1925 beside Seoul Station, now an exhibition hall that opens only while a show is on. Inside, the dome and the old waiting hall are worth the visit on their own; when it is {red:closed between shows}, the front and the dome are still worth a look from the square.",
             "[[Seoullo 7017|서울로7017]], the garden on the old station overpass: planters, small trees and benches along the whole deck, with the trains and the traffic underneath. The west end runs to Malli-dong Plaza, the east end comes down at Hoehyeon.",
             "[[Shinsegae media facade|신세계백화점 본점]], seen from the Bank of Korea corner, about ten minutes on foot from Hoehyeon: the front of the department store becomes one big screen after dark.",
             "[[Myeong-dong|명동거리]], the grid of shopping lanes between Euljiro 1-ga and Myeong-dong stations: cosmetics and fashion shops all day, street-food stalls along the main lanes from late afternoon. K-pop fans can pick up albums and photocards at [[WITHMUU|서울 명동 위드뮤 명동점]], one of the album shops in the lanes.",

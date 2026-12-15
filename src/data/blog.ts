@@ -4514,7 +4514,7 @@ export const posts: Post[] = [
     teaser: 'Your train can wait. There is a garden on top of the road.',
     icon: 'train',
     date: '2026-11-08',
-    updated: '2026-12-03',
+    updated: '2026-12-15',
     keywords: ['ThingsToDoNearSeoulStation', 'SeoulStation', 'Seoullo7017', 'CultureStationSeoul284', 'NamdaemunMarket', 'SeoulLayover', 'ThingsToDoInSeoul', 'KoreaTravel'],
     body: [
       {
@@ -4556,7 +4556,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Below the deck stands [Culture Station Seoul 284](https://www.google.com/search?tbm=isch&q=%EB%AC%B8%ED%99%94%EC%97%AD%EC%84%9C%EC%9A%B8284) (문화역서울284), the old red-brick station with the green dome. It is a free exhibition hall now, and the old waiting hall alone is worth the detour. It's open 10:00 to 18:00, to 19:00 on Wednesdays. {red:It is closed on Mondays} and between shows. Until 9 December an art and technology show, **Unfold X 2026**, is on every day, Mondays included.",
+        text: "Below the deck stands [Culture Station Seoul 284](https://www.google.com/search?tbm=isch&q=%EB%AC%B8%ED%99%94%EC%97%AD%EC%84%9C%EC%9A%B8284) (문화역서울284), the old red-brick station with the green dome. It is a free exhibition hall now, and the old waiting hall alone is worth the detour. {red:It is closed right now}: the art and technology show **Unfold X 2026** ended on 9 December, and the next show is not announced yet. The red-brick front and the dome are still worth a look from the square. When a show is on, it usually opens 10:00 to 18:00, to 19:00 on Wednesdays, and {red:is closed on Mondays}.",
       },
       {
         type: 'img',
@@ -4586,7 +4586,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "For a layover, I'd do Seoullo at sunset, the old station hall, then walk into Myeong-dong for street food and the light show. If you don't know which train to book home, my [Korean trains post](https://koreatravelpath.com/blog/2026-11-07-1245/) explains them.",
+        text: "For a layover, I'd do Seoullo at sunset, the old station (go inside if a show is on), then walk into Myeong-dong for street food and the light show. If you don't know which train to book home, my [Korean trains post](https://koreatravelpath.com/blog/2026-11-07-1245/) explains them.",
       },
       {
         type: 'route',
