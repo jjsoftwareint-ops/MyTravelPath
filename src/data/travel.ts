@@ -555,7 +555,7 @@ export const cities: City[] = [
         seoDescription:
           'Climb Inwangsan along the Seoul fortress wall for views over Gyeongbokgung and the whole city. Free map with the route, pins and tips.',
         duration: '2.5h',
-        updated: '2026-12-02',
+        updated: '2026-12-15',
         tags: [
           { icon: 'hiker', label: 'Hiking' },
           { icon: 'sunset', label: 'Evening walk' },
@@ -837,7 +837,7 @@ export const cities: City[] = [
         seoDescription:
           'Dulle-gil trails 1 to 3 around Bukhansan: 9.3 km from Ui-dong over the Pine Forest, Pilgrimage and White Cloud paths. Toilets and cafés pinned.',
         duration: '4h',
-        updated: '2026-12-03',
+        updated: '2026-12-15',
         tags: [{ icon: 'hiking', label: 'Trekking' }],
         image: 'bukhansan.jpg',
         imageCredit: 'Photo: Korea.net / KOCIS · CC BY-SA 2.0',
@@ -1029,7 +1029,7 @@ export const cities: City[] = [
         seoDescription:
           'What to do in Seoul when it rains or freezes: a botanic-park greenhouse, malls, museums, the Han River Bus and a jjimjilbang. Cafés and restaurants checked, map included.',
         duration: 'Full day',
-        updated: '2026-12-02',
+        updated: '2026-12-15',
         tags: [{ icon: 'rainy', label: 'Rainy day' }],
         whyVisit: [
           "A rainy day in Seoul with **a greenhouse in the middle of the city, eight big museums and a sauna in the woods** on the same map.",
@@ -1245,7 +1245,7 @@ export const cities: City[] = [
         seoDescription:
           'The real KPop Demon Hunters filming locations in Seoul on one map: N Seoul Tower, Bukchon, the Naksan wall and COEX, with Lotte World for kids.',
         duration: '2 days',
-        updated: '2026-12-02',
+        updated: '2026-12-15',
         tags: ['👨‍👩‍👧 With kids', '🎬 KPop Demon Hunters'],
         image: 'seoul-with-kids.jpg',
         imageCredit: 'Photo: kallerna · CC BY-SA 4.0',
@@ -1925,7 +1925,7 @@ export const cities: City[] = [
         seoDescription:
           'Hallasan in winter on one map: the Yeongsil and Eorimok snow trails to Witse Oreum, the 1100 Highland boardwalk, Saryeoni forest and camellia gardens, with buses and entry times.',
         duration: 'Half day per trail',
-        updated: '2026-12-02',
+        updated: '2026-12-15',
         tags: [{ icon: 'snow', label: 'Snow walks' }, { icon: 'hiking', label: 'Trekking' }],
         image: 'hallasan-winter.jpg',
         imageCredit: 'Photo: Jeju Content Agency · KOGL 1',
@@ -2849,7 +2849,7 @@ export const cities: City[] = [
         tags: [{ icon: 'dmz', label: 'DMZ' }, { icon: 'art', label: 'Art village' }],
         image: 'paju.jpg',
         imageCredit: 'Photo: 한국문화관광연구원 · CC0',
-        updated: '2026-12-02',
+        updated: '2026-12-15',
         keywords: ['Paju', 'Gyeonggi', 'DayTripFromSeoul', 'DMZ', 'DMZTrain', 'Imjingak', 'HeyriArtVillage', 'PajuBookCity', 'GamaksanSuspensionBridge', 'MajangLake', 'PajuPremiumOutlets', 'KoreaTravel'],
         whyVisit: [
           "**A gondola over the Imjin River, a walk down into the 3rd Tunnel, and a window straight into Kaesong.** All of it is an hour from Seoul.",
@@ -3416,7 +3416,7 @@ export const cities: City[] = [
         seoDescription:
           'Easy snow walks and cable cars in Gangwon-do: Seoraksan, the Goblin fir forest at Odaesan, the Balwangsan skywalk, Wondae-ri birch forest, sheep farms and hot springs.',
         duration: 'Day trips, 1–2 days',
-        updated: '2026-12-06',
+        updated: '2026-12-15',
         tags: [{ icon: 'snow', label: 'Snow walks' }, { icon: 'cablecar', label: 'Cable cars' }],
         image: 'gangwon-winter.jpg',
         imageCredit: 'Photo: Sohyeon Bak · CC BY-SA 3.0',
@@ -3780,7 +3780,7 @@ export const cities: City[] = [
         seoDescription:
           'Walk Jeonju Hanok Village: Gyeonggijeon, Jeondong Cathedral, Omokdae and the mural village, plus Deokjin Park, the rail bike and six cherry blossom spots.',
         duration: '2 days',
-        updated: '2026-12-03',
+        updated: '2026-12-15',
         tags: [{ icon: 'village', label: 'Traditional' }, { icon: 'blossom', label: 'Cherry blossom' }, { icon: 'railbike', label: 'Rail bike' }],
         whyVisit: [
           "There are too many people in the hanok village, but I really enjoyed **Gyeonggijeon** and the bibimbap.",
@@ -4421,7 +4421,7 @@ export const cities: City[] = [
         seoTitle: "Korea's German village, Petite France and more",
         seoDescription:
           'Korean places that feel like somewhere else: European villages, a Swiss theme park, an Alps ice festival, Japanese sites and China Towns. 24 places.',
-        updated: '2026-12-02',
+        updated: '2026-12-15',
         image: 'abroad.jpg',
         imageCredit: 'Photo: Choi2451 · CC0',
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1Bbj7tkaIr9_-vF7Y9NRViJcr3pulbGQ',
