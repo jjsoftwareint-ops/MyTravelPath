@@ -777,12 +777,12 @@ a:focus-visible {
   flex-wrap: wrap;
 }
 /* Route page byline under the tags: who publishes the page and when it changed (links the About page). */
-.byline {
+.page-credit {
   margin: 8px 0 0;
   font-size: 12px;
   color: var(--muted);
 }
-.byline a {
+.page-credit a {
   color: inherit;
   font-weight: 600;
   text-decoration: underline;
@@ -3258,34 +3258,34 @@ button.cta {
 }
 
 /* "About the author" at the end of blog posts and route pages (src/components/AuthorBox.tsx) */
-.author-box {
+.writer-note {
   margin: 24px 0 16px;
   padding: 14px 16px;
   border: 1px solid var(--border);
   border-radius: 14px;
   background: var(--card);
 }
-.post .author-box {
+.post .writer-note {
   background: transparent;
   border-color: var(--paper-line);
 }
-.author-box h2 {
+.writer-note h2 {
   margin: 0 0 6px;
   font-size: 15px;
   font-weight: 700;
 }
-.author-box p {
+.writer-note p {
   margin: 0 0 8px;
   font-size: 14px;
   line-height: 1.55;
   color: var(--text-soft);
 }
-.author-box-link {
+.writer-note-link {
   font-size: 13px;
   font-weight: 600;
   color: var(--accent);
   text-decoration: none;
 }
-.post-byline {
+.post-credit {
   margin: 0;
 }

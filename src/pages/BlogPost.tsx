@@ -208,7 +208,7 @@ export default function BlogPost() {
       <article className="card post">
         <header className="post-head">
           <div className="post-head-row">
-            <p className="byline post-byline">
+            <p className="page-credit post-credit">
               By <Link to="/about">Jin</Link> ·{' '}
               <time dateTime={post.updated}>Updated {formatDate(post.updated)}</time>
             </p>
@@ -219,14 +219,17 @@ export default function BlogPost() {
             <img className="title-emoji" src={`${import.meta.env.BASE_URL}emoji/${post.icon}.png`} alt="" width="32" height="32" />
           </h1>
         </header>
-        <div className="post-body">{post.body.map((b, i) => renderBlock(b, i, pathname, showImages, setPopup))}</div>
+        <div className="post-body">
+          {post.body.map((b, i) => renderBlock(b, i, pathname, showImages, setPopup))}
+          {/* Inside the text block, so reader-mode tools that keep only the post body keep it too. */}
+          <AuthorBox />
+        </div>
         <AdSlot slot="below" />
         <ul className="hashtags" aria-label="Tags">
           {post.keywords.map((k) => (
             <li key={k}>#{k}</li>
           ))}
         </ul>
-        <AuthorBox />
         <nav className="post-nav" aria-label="More posts">
           {older ? (
             <Link to={`/blog/${older.id}/`} rel="prev">
