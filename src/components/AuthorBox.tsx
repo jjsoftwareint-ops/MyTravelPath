@@ -7,7 +7,7 @@ export default function AuthorBox() {
     <aside className="author-box" aria-labelledby="author-box-title">
       <h2 id="author-box-title">About the author</h2>
       <p>
-        I'm a Korean software developer. I have lived in Korea for 33 years and first saw most of these places as a
+        I'm Jin, a Korean software developer. I have lived in Korea for 33 years and first saw most of these places as a
         student. I publish this site through my small business, JJ SOFTWARE, draw every map myself and check the facts
         on each page.
       </p>

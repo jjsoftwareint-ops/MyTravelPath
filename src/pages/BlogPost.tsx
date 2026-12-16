@@ -209,7 +209,7 @@ export default function BlogPost() {
         <header className="post-head">
           <div className="post-head-row">
             <p className="byline post-byline">
-              By <Link to="/about">JJ SOFTWARE</Link> ·{' '}
+              By <Link to="/about">Jin</Link> ·{' '}
               <time dateTime={post.updated}>Updated {formatDate(post.updated)}</time>
             </p>
             <PostBookmarkToggle postId={post.id} />

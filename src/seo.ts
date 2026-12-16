@@ -14,6 +14,8 @@ const HOME_DESCRIPTION =
   "Free walking trails in Korea: Seoul, Busan, Jeju, Incheon and more. Google My Maps files with Naver Map links, public toilets and short histories. No sign-up.";
 const DEFAULT_IMAGE = `${SITE_URL}/og.jpg?v=7`;
 const PUBLISHER = { "@type": "Organization", name: "JJ SOFTWARE", url: SITE_URL };
+// The person in the byline of every post and route page (user, 2026-12-16).
+const AUTHOR = { "@type": "Person", name: "Jin", url: `${SITE_URL}/about/` };
 
 export type PageMeta = {
   path: string; // canonical path with trailing slash, e.g. "/seoul/hanok-villages/"
@@ -187,7 +189,7 @@ export function pageMeta(pathname: string): PageMeta {
               datePublished: post.date,
               dateModified: post.updated,
               mainEntityOfPage: SITE_URL + path,
-              author: PUBLISHER,
+              author: AUTHOR,
               publisher: PUBLISHER,
               keywords: post.keywords.join(", "),
             },
@@ -258,7 +260,7 @@ export function pageMeta(pathname: string): PageMeta {
             image,
             dateModified: p.updated,
             mainEntityOfPage: SITE_URL + path,
-            author: PUBLISHER,
+            author: AUTHOR,
             publisher: PUBLISHER,
             keywords: (p.keywords ?? []).join(", "),
           },

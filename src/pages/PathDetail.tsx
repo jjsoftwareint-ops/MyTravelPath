@@ -228,7 +228,7 @@ export default function PathDetail() {
             </div>
             {/* Who stands behind the page, and when it last changed (user, 2026-12-16, for the AdSense review). */}
             <p className="byline">
-              By <Link to="/about">JJ SOFTWARE</Link> ·{" "}
+              By <Link to="/about">Jin</Link> ·{" "}
               <time dateTime={path.updated}>Updated {formatDate(path.updated)}</time>
             </p>
             {path.description && (

@@ -11,7 +11,7 @@ export default function About() {
       <section className="prose">
         <h2>Who makes it</h2>
         <p>
-          I'm a Korean software developer, and this site is my own project. I
+          I'm Jin, a Korean software developer, and this site is my own project. I
           have lived in Korea for 33 years, and I first saw most of the places
           on these pages as a student. The paths started as the routes I sent to friends visiting Korea for the
           first time: where to walk, in which order, and what not to miss. I
