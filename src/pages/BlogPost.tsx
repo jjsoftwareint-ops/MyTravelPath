@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState, type MouseEvent } from 'react'
 import { Navigate, useLocation, useParams } from 'react-router-dom'
+import AuthorBox from '../components/AuthorBox'
 import Link from '../components/Link'
 import AdSlot from '../components/AdSlot'
 import { PostBookmarkToggle } from '../components/BookmarkButton'
@@ -207,9 +208,10 @@ export default function BlogPost() {
       <article className="card post">
         <header className="post-head">
           <div className="post-head-row">
-            <time className="updated post-updated" dateTime={post.updated}>
-              Updated {formatDate(post.updated)}
-            </time>
+            <p className="byline post-byline">
+              By <Link to="/about">JJ SOFTWARE</Link> ·{' '}
+              <time dateTime={post.updated}>Updated {formatDate(post.updated)}</time>
+            </p>
             <PostBookmarkToggle postId={post.id} />
           </div>
           <h1>
@@ -224,6 +226,7 @@ export default function BlogPost() {
             <li key={k}>#{k}</li>
           ))}
         </ul>
+        <AuthorBox />
         <nav className="post-nav" aria-label="More posts">
           {older ? (
             <Link to={`/blog/${older.id}/`} rel="prev">

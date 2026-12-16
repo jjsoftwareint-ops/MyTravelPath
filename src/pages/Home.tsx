@@ -87,9 +87,20 @@ export default function Home() {
       icon={<BrandMark />}
       showBlog
     >
-      <p className="home-intro">
-        Walking routes for Korea, drawn stop by stop on a map by a Korean, plus a diary about Korean food, customs and seasons.
-      </p>
+      {/* Who is behind the site and what is on it, before anything else (user, 2026-12-16, for the AdSense review). */}
+      <div className="home-intro">
+        <p>
+          Walking routes for Korea, drawn stop by stop on a map by a Korean. I have lived in Korea for 33 years and first
+          saw most of these places as a student, and each route is the day I would plan for a friend visiting for the
+          first time.
+        </p>
+        <p>
+          Every path has its own map with numbered stops and a Naver Map link on each pin, plus why it is worth the
+          trip, a little history and the opening hours to check. The <Link to="/blog/">blog</Link> is my diary about
+          Korean food, customs and seasons, and the <Link to="/this-week/">events page</Link> shows what is on in the
+          next two weeks.
+        </p>
+      </div>
 
       <WeekCard />
 

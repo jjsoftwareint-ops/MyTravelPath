@@ -1138,6 +1138,12 @@ a:focus-visible {
 }
 
 /* One line at the top of the home page saying what the site is (first thing a reader or reviewer sees). */
+.home-intro p {
+  margin: 0 0 8px;
+}
+.home-intro a {
+  color: var(--accent);
+}
 .home-intro {
   margin: 0 2px 12px; /* the air above it comes from .site-nav + .content */
   font-size: 14.5px;
@@ -3249,4 +3255,37 @@ button.cta {
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
+}
+
+/* "About the author" at the end of blog posts and route pages (src/components/AuthorBox.tsx) */
+.author-box {
+  margin: 24px 0 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--card);
+}
+.post .author-box {
+  background: transparent;
+  border-color: var(--paper-line);
+}
+.author-box h2 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.author-box p {
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-soft);
+}
+.author-box-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+.post-byline {
+  margin: 0;
 }
