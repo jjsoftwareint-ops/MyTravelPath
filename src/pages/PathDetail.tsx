@@ -9,6 +9,7 @@ import Emoji from "../components/Emoji";
 import FollowTipDialog from "../components/FollowTipDialog";
 import ImagePopup, { type PopupPage } from "../components/ImagePopup";
 import InstallButton from "../components/InstallButton";
+import Link from "../components/Link";
 import RichText from "../components/RichText";
 import Layout from "../components/Layout";
 import MapOverlay from "../components/MapOverlay";
@@ -223,10 +224,12 @@ export default function PathDetail() {
           <div className="card-body">
             <div className="meta-row">
               <Tags tags={path.tags} duration={path.duration} />
-              <time className="updated" dateTime={path.updated}>
-                Updated {formatDate(path.updated)}
-              </time>
             </div>
+            {/* Who stands behind the page, and when it last changed (user, 2026-12-16, for the AdSense review). */}
+            <p className="byline">
+              By <Link to="/about">JJ SOFTWARE</Link> ·{" "}
+              <time dateTime={path.updated}>Updated {formatDate(path.updated)}</time>
+            </p>
             {path.description && (
               <p className="card-desc">
                 <RichText text={path.description} onLink={setPopup} />

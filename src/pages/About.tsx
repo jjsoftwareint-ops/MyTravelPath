@@ -9,6 +9,15 @@ export default function About() {
   return (
     <Layout title="About" subtitle="Who makes My Travel Path" backTo="/">
       <section className="prose">
+        <h2>Who makes it</h2>
+        <p>
+          I'm a Korean software developer, and this site is my own project. I
+          have lived in Korea for 33 years, and I first saw most of the places
+          on these pages as a student. The paths started as the routes I sent to friends visiting Korea for the
+          first time: where to walk, in which order, and what not to miss. I
+          draw the maps, check the facts and edit everything you read here.
+        </p>
+
         <h2>What this site is</h2>
         <p>
           My Travel Path is a collection of walking routes for travellers in
@@ -20,7 +29,8 @@ export default function About() {
         </p>
         <p>
           The routes cover Seoul, Busan, Jeju, Incheon, Gyeonggi-do,
-          Gangwon-do, Gyeongju, Gongju, Jeonju and Asan, plus a few themed
+          Gangwon-do, Gyeongju, Gongju and Jeonju, smaller towns and islands
+          such as Gunsan, Mokpo, Suncheon and Yeosu, plus a few themed
           collections such as K-drama filming spots. There is also a{" "}
           <Link className="link" to="/blog">
             blog
@@ -34,7 +44,7 @@ export default function About() {
 
         <h2>The maps are my own work</h2>
         <p>
-          Every map on this site, about 50 of them, is one I made myself. Google
+          Every map on this site, more than 50 of them, is one I made myself. Google
           My Maps only gives me the blank base map. Everything on top of it is
           mine: the route line traced along real footpaths and stairs, the
           numbered stops in walking order, the note and Naver Map link on each
@@ -49,18 +59,6 @@ export default function About() {
           the current version.
         </p>
 
-        <h2>Who runs it</h2>
-        <p>
-          The site is published by JJ SOFTWARE, a small registered business in
-          Guro-gu, Seoul, represented by Uijin Lee. I am a Korean software
-          developer, and the paths started as the routes I sent to friends visiting Korea for
-          the first time. Company details are in the{" "}
-          <Link className="link" to="/imprint">
-            imprint
-          </Link>
-          .
-        </p>
-
         <h2>How the paths are made</h2>
         <p>
           Most paths are walks I have done myself, on my own trips around
@@ -73,13 +71,13 @@ export default function About() {
 
         <h2>How the texts are written</h2>
         <p>
-          I choose the places and draw the routes myself. The texts on the path
-          pages, the blog and the events page are drafted with an AI writing
-          assistant, from my maps and notes and from official pages and Korean
-          news, and published under my name. Facts that change, such as hours,
-          prices and event dates, come from the official page or two
-          independent sources, and the date of the check is on the page. If
-          something is wrong, I want to hear about it.
+          I choose the places, draw every route and check the facts. English
+          is not my first language, so an AI writing assistant helps me turn my
+          notes, maps and sources into clear sentences. I read and edit every
+          text before it goes up, and I stand behind every word. Facts that
+          change, such as hours, prices and event dates, come from the official
+          page or two independent sources, and the date of the check is on the
+          page. If something is wrong, I want to hear about it.
         </p>
 
         <h2>Photos and credits</h2>
@@ -107,6 +105,16 @@ export default function About() {
           explains what that means for your data.
         </p>
 
+        <h2>The business behind it</h2>
+        <p>
+          The site is published by JJ SOFTWARE, my small registered business in
+          Guro-gu, Seoul, represented by Uijin Lee. Company details are in the{" "}
+          <Link className="link" to="/imprint">
+            imprint
+          </Link>
+          .
+        </p>
+
         <h2>Corrections and suggestions</h2>
         <p>
           A closed place, a wrong turn, a walk you think belongs here: please{" "}
@@ -117,7 +125,7 @@ export default function About() {
           days.
         </p>
 
-        <p className="muted">This page was last updated on 3 December 2026.</p>
+        <p className="muted">This page was last updated on 16 December 2026.</p>
       </section>
     </Layout>
   );

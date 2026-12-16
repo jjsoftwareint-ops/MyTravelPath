@@ -1,6 +1,6 @@
 import { useEffect, useState, type MouseEvent } from "react";
-import { useNavigate, useParams } from "react-router-dom";
-import Link, { withSlash } from "../components/Link";
+import { useParams } from "react-router-dom";
+import Link from "../components/Link";
 import BrandMark from "../components/BrandMark";
 import Layout from "../components/Layout";
 import RichText from "../components/RichText";
@@ -18,44 +18,51 @@ import { FaCalendarDays } from "react-icons/fa6";
 import { useHydrated } from "../hooks";
 import { usePageMeta } from "../seo";
 
-// The city opened last lives in the URL (/:cityId), so its page has its own address and coming back from a
-// path's detail page lands on the list with that city still open. Several cards can be open at once: the
-// others are kept in this tab's sessionStorage, so they stay open too when the visitor comes back.
-const OPEN_KEY = "openCities";
+// Every region card starts open, so the paths and each region's intro are on the page for readers, search and ad
+// reviewers alike (user, 2026-12-16; before, only the city in the URL was open). A card the visitor folds stays
+// folded in this tab (sessionStorage). A region's own address (/seoul/, from search or the menu) opens that card
+// and scrolls to it.
+const CLOSED_KEY = "closedCities";
 
 export default function Home() {
   const { cityId } = useParams();
-  const navigate = useNavigate();
-  const [extra, setExtra] = useState<string[]>([]);
-  useEffect(() => {
+  const [closed, setClosed] = useState<string[]>([]);
+  const saveClosed = (ids: string[]) => {
+    setClosed(ids);
     try {
-      const saved = JSON.parse(sessionStorage.getItem(OPEN_KEY) || "[]");
-      if (Array.isArray(saved)) setExtra(saved.filter((id) => cities.some((c) => c.id === id)));
+      sessionStorage.setItem(CLOSED_KEY, JSON.stringify(ids));
     } catch {
-      /* storage blocked: only the URL city opens */
-    }
-  }, []);
-  const saveExtra = (ids: string[]) => {
-    setExtra(ids);
-    try {
-      sessionStorage.setItem(OPEN_KEY, JSON.stringify(ids));
-    } catch {
-      /* ignore */
+      /* storage blocked: folding lasts until the page is left */
     }
   };
-  // Opening a card keeps the others open; closing one closes only that one.
+  useEffect(() => {
+    let saved: string[] = [];
+    try {
+      const raw = JSON.parse(sessionStorage.getItem(CLOSED_KEY) || "[]");
+      if (Array.isArray(raw)) saved = raw.filter((id) => cities.some((c) => c.id === id));
+    } catch {
+      /* storage blocked: everything open */
+    }
+    if (cityId) saved = saved.filter((id) => id !== cityId);
+    setClosed(saved);
+  }, [cityId]);
+  // Landing on a region's address from outside (search, a shared link): go to its card. Menu taps inside the site
+  // are scrolled by ScrollToTop; back/forward keeps the browser's own position.
+  useEffect(() => {
+    const idx = (window.history.state as { idx?: number } | null)?.idx;
+    if (!cityId || (idx ?? 0) > 0 || window.scrollY > 0) return;
+    const go = () => document.getElementById(`city-${cityId}`)?.scrollIntoView({ block: "start" });
+    const frame = requestAnimationFrame(go);
+    const late = window.setTimeout(go, 400);
+    return () => {
+      cancelAnimationFrame(frame);
+      clearTimeout(late);
+    };
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps -- once, on the first render only
+  // Tapping a region folds or unfolds it in place; the address does not change.
   const toggle = (e: MouseEvent, id: string) => {
     e.preventDefault();
-    if (id === cityId) {
-      navigate("/", { replace: true });
-      return;
-    }
-    if (extra.includes(id)) {
-      saveExtra(extra.filter((x) => x !== id));
-      return;
-    }
-    saveExtra(cityId ? [...extra.filter((x) => x !== cityId && x !== id), cityId] : extra);
-    navigate(withSlash(`/${id}`), { replace: true });
+    saveClosed(closed.includes(id) ? closed.filter((x) => x !== id) : [...closed, id]);
   };
   usePageMeta();
   const [mapOpen, setMapOpen] = useState(false);
@@ -94,7 +101,7 @@ export default function Home() {
 
       <ul className="list">
         {cities.map((city) => {
-          const open = city.id === cityId || extra.includes(city.id);
+          const open = !closed.includes(city.id);
           return (
             <li
               key={city.id}
@@ -103,8 +110,7 @@ export default function Home() {
             >
               {city.image && (
                 <Link
-                  to={open ? "/" : `/${city.id}`}
-                  replace
+                  to={`/${city.id}`}
                   onClick={(e) => toggle(e, city.id)}
                   className="card group-head"
                   tabIndex={-1}
@@ -141,8 +147,7 @@ export default function Home() {
               )}
               {/* The name row sticks under the page header while this city's paths scroll past. */}
               <Link
-                to={open ? "/" : `/${city.id}`}
-                replace
+                to={`/${city.id}`}
                 onClick={(e) => toggle(e, city.id)}
                 className="group-row"
                 aria-expanded={open}

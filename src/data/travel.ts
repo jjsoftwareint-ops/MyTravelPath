@@ -1437,7 +1437,7 @@ export const cities: City[] = [
         seoDescription:
           'A 9.5 km Busan coast walk in three parts: Dongbaek Island, Haeundae Beach, the Blueline Park cliffs, Daritdol skywalk and Songjeong Beach. Free map.',
         duration: 'Half day',
-        updated: '2026-12-02',
+        updated: '2026-12-16',
         image: 'haeundae.jpg',
         imageCredit: 'Photo: VN.NguyenDucDuy · CC BY-SA 4.0',
         liveCam: {
@@ -1446,6 +1446,7 @@ export const cities: City[] = [
         },
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1gKDREXR2sVQ1HEIZyf-iAgOvJPGFgHY',
         whyVisit: [
+          "I walked part of this coastal path myself, not the whole 9.5 km.",
           "Korea's most famous beach, with **a camellia island at one end and an old railway line along the cliffs** beyond it.",
           "A boardwalk round the APEC House with the Gwangan Bridge across the water, **sky capsules gliding beside the path**, twin lighthouses at Cheongsapo.",
           "9.5 km that splits into three, so stop wherever your legs give out and ride the beach train back.",
@@ -1494,11 +1495,12 @@ export const cities: City[] = [
         seoDescription:
           'Four Busan walks on one map: the Igidae cliff path to Oryukdo Skywalk, Huinnyeoul to the Taejongdae lighthouse, the Songdo cloud bridge and the Geumjeongsanseong hike.',
         duration: '1–4h each',
-        updated: '2026-12-12',
+        updated: '2026-12-16',
         tags: [{ icon: 'hiking', label: 'Trekking' }],
         image: 'busan-coast.jpg',
         imageCredit: 'Photo: travel oriented · CC BY-SA 2.0',
         whyVisit: [
+          "I have been to Busan, but these treks are still on my own list for next time.",
           "Cliff paths right on the sea, with **Gwangan Bridge and the Haeundae towers across the water** at Igidae and a glass skywalk over the waves at the end.",
           "On Yeongdo the white houses of Huinnyeoul sit above the path, and Taejongdae ends at **a white lighthouse on the cliffs** with a wide rock shelf below it.",
           "On a day away from the sea, walk **the old fortress wall along the ridge of Geumjeongsan**, then down stone steps to a great mountain temple.",
@@ -1831,7 +1833,7 @@ export const cities: City[] = [
         seoDescription:
           "Jinhae Gunhangje from Busan: the Yeojwacheon stream, Gyeonghwa Station and Jehwangsan Park in blossom, plus Marine Park and the footbridge to Udo all year.",
         duration: '1 day',
-        updated: '2026-12-02',
+        updated: '2026-12-16',
         tags: [
           { icon: 'blossom', label: 'Cherry blossom' },
           { icon: 'village', label: 'Island day trip' },
@@ -1839,6 +1841,7 @@ export const cities: City[] = [
         image: 'jinhae.jpg',
         imageCredit: 'Photo: Sam Ng · CC BY-SA 2.0',
         whyVisit: [
+          "I still haven't made it to Jinhae in blossom week. The town is packed, and the trains were sold out when I tried, so book your seat as early as you can.",
           "Every spring a whole town turns pink for **Korea's most famous cherry blossom festival**, with the trees leaning over the Yeojwacheon stream from both banks.",
           "Stand on the old railway at Gyeonghwa Station, where **the blossoms meet over the tracks**.",
           "Out of season the seaside half still works: a lookout high over Jinhae Bay, then **a footbridge to a tiny island village**.",
@@ -2760,9 +2763,10 @@ export const cities: City[] = [
         tags: [{ icon: 'village', label: 'Island day trip' }, { icon: 'railbike', label: 'Rail bike' }, { icon: 'hiking', label: 'Trekking' }],
         image: 'gapyeong.jpg',
         imageCredit: 'Photo: Katsujiro Maekawa · CC0',
-        updated: '2026-12-02',
+        updated: '2026-12-16',
         keywords: ['Gapyeong', 'Gyeonggi', 'DayTripFromSeoul', 'NamiIsland', 'NamiIslandFerry', 'PetiteFrance', 'MorningCalmArboretum', 'JatForest', 'JaraIsland', 'RailPark', 'CheongpyeongLake', 'ViewCafe', 'JadeGarden', 'BukhanRiver', 'GangchonTrail', 'KoreaTravel'],
         whyVisit: [
+          "Nami Island is one of Korea's classic date spots, and I went there on a date too.",
           "A lake valley an hour east of Seoul with **a French village, an Italian one and a pine-nut forest** on the same shore.",
           "Rail bikes on an old line, view cafés over Cheongpyeong Lake, and a five-minute ferry to **the tree-lined avenue of Winter Sonata**.",
           "Pick two or three stops, or walk the 17 km river trail to Gangchon and finish with charcoal dakgalbi.",
@@ -2943,9 +2947,10 @@ export const cities: City[] = [
         seoDescription:
           'Walk the 5.6 km Hwaseong Fortress wall in Suwon, then find the Lovely Runner filming spots: Sol\'s house, the blue gate, Hwahongmun. 51 pins on the map.',
         duration: '3h',
-        updated: '2026-12-02',
+        updated: '2026-12-16',
         tags: [{ icon: 'village', label: 'Old town' }],
         whyVisit: [
+          "I have been to Hwaseong myself. What stays with you is how the old wall runs right through a living city, past houses and cafés.",
           "A **UNESCO fortress you can walk right round in three hours**: 5.7 km of wall, four gates, and a hilltop command post with a night view over Suwon.",
           "A king built it in two years for the father he could not save, and after the war the whole thing was rebuilt from the original construction record.",
           "Inside the wall is a palace of 576 rooms, and in late autumn **silver grass and yellow ginkgo along the pond**.",
@@ -3578,9 +3583,10 @@ export const cities: City[] = [
         seoDescription:
           "Walk Gyeongju's Silla centre: Daereungwon tombs, Hwangnidan-gil, Cheomseongdae and Wolji at night. Map with sights, toilets and cafés.",
         duration: '2 days',
-        updated: '2026-12-02',
+        updated: '2026-12-16',
         tags: [{ icon: 'village', label: 'Traditional' }, { icon: 'moon', label: 'Night walk' }],
         whyVisit: [
+          "Gyeongju is the classic Korean high school field trip, and I came here on mine too.",
           "Gyeongju is called **a museum without a roof**: the glory and the stories of the Silla kings are in every place you step.",
           "Behind the stone-wall lanes, trendy cafés and gift shops sit right beside the old tombs.",
           "After dark the lights come on at Wolji pond and Woljeonggyo bridge, **the best night view in Gyeongju**.",
@@ -4343,12 +4349,13 @@ export const cities: City[] = [
         seoTitle: 'K-drama filming locations in Korea: 20 spots on a map',
         seoDescription:
           'Where Korean dramas were filmed: Mr. Sunshine, The Glory, Goblin, Winter Sonata, Jumong and more. Over 20 sets and locations on one map, with the drama behind each place.',
-        updated: '2026-11-30',
+        updated: '2026-12-16',
         image: 'kdrama.jpg',
         imageCredit: 'Photo: Choi2451 · CC BY-SA 4.0',
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1EYhgxfPiltP6Ns7IbUJQiuwoBN6ha2U',
         keywords: ['Korea', 'KDrama', 'FilmingLocations', 'MrSunshine', 'TheGlory', 'Goblin', 'WinterSonata', 'NamiIsland', 'KoreanFolkVillage', 'Mungyeong', 'Nonsan', 'KoreaTravel'],
         whyVisit: [
+          "I have stood on two of these sets myself, the Dae Jang Geum set and the Mr. Sunshine street. Walking into a place you know from the screen feels a little unreal.",
           "For the drama you finished at 2 a.m. and now want to **stand inside**.",
           "Nine whole towns were built for television, from the Mr. Sunshine street to a Joseon royal court. The rest are real places a drama made famous, like **the breakwater where a goblin was summoned**.",
           "Some of it is an hour from Seoul; the rest is a road trip.",
