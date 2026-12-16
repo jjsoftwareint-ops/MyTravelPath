@@ -1105,7 +1105,7 @@ export const cities: City[] = [
         seoDescription:
           'Walk from Seoul Station to Myeong-dong: the 1925 station hall, the Seoullo 7017 sky garden, the Shinsegae media facade and Myeong-dong streets.',
         duration: '2–3h',
-        updated: '2026-12-15',
+        updated: '2026-12-16',
         tags: [{ icon: 'hot', label: 'Hot place' }, { icon: 'art', label: 'Urban art' }],
         whyVisit: [
           "Most visitors only change trains at Seoul Station, and walk straight past **a garden on an old highway overpass**, high above the traffic.",
@@ -1121,12 +1121,12 @@ export const cities: City[] = [
         },
         notices: [
           {
-            icon: '🚫',
+            icon: '📅',
             at: 'Culture Station Seoul 284',
-            title: 'Culture Station Seoul 284: Unfold X ended 9 December — hall closed until the next exhibition',
-            body: "The free **Unfold X 2026** art and technology show ended on **9 December 2026**. The hall is {red:closed until the next exhibition}, and none is announced yet. When a show is on, it is usually {red:closed on Mondays}. Check before you go.",
-            since: 'Checked 15 December 2026.',
-            source: 'Opening hours on Naver Map (place 20757885), checked 22 November 2026; on 8 November Naver showed 10:00–18:00. The hours follow each exhibition. 2 December 2026: seoul284.org (Unfold X 2026, 26 November to 9 December, 11:00–19:00, no closing day; no later programme listed) and Naver Map (open 11:00–19:00 through Monday 7 December; closed between exhibitions); free entry per the Yonhap report via koreancenter.or.kr. 15 December 2026: Seoul City media hub (mediahub.seoul.go.kr/archives/2020231) gives 9 December as the last day of Unfold X; Naver Map shows the hall closed today; no next exhibition found in searches.',
+            title: 'Culture Station Seoul 284: Christmas market 18–20 December',
+            body: "**Unfold X** ended on 9 December. The Christmas market **Secret Christmas Station** (비밀의 성탄역) runs **18–20 December** in the old station hall and the RTO hall next to it. Entry is free; some shows and workshops cost extra. The main hall is open **12:00–18:00**, on Sunday **12:00–17:00**; the RTO opens at **11:00**. After 20 December the hall is {red:closed until the next exhibition}. When a show is on, it is usually {red:closed on Mondays}.",
+            since: 'Checked 16 December 2026.',
+            source: 'Opening hours on Naver Map (place 20757885), checked 22 November 2026; on 8 November Naver showed 10:00–18:00. The hours follow each exhibition. 2 December 2026: seoul284.org (Unfold X 2026, 26 November to 9 December, 11:00–19:00, no closing day; no later programme listed) and Naver Map (open 11:00–19:00 through Monday 7 December; closed between exhibitions); free entry per the Yonhap report via koreancenter.or.kr. 15 December 2026: Seoul City media hub (mediahub.seoul.go.kr/archives/2020231) gives 9 December as the last day of Unfold X; Naver Map shows the hall closed today; no next exhibition found in searches. 16 December 2026: seoul284.org lists the Christmas market 비밀의 성탄역 2026 for 2026-12-18 to 2026-12-20; newstap.co.kr 340293 and slist.kr 790314: main hall from 12:00, RTO from 11:00, both close 18:00 on 18–19 December and 17:00 on 20 December; entry free, some shows and workshops paid; about 120 teams; hosted by the Ministry of Culture and the Korea Heritage Service, run by KCDF.',
           },
           {
             icon: '🚫',
