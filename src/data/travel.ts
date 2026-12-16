@@ -445,7 +445,7 @@ export const cities: City[] = [
           },
           {
             icon: '🔗',
-            title: 'Other palace tours: the Royal Palaces booking page',
+            title: 'Royal Palaces tour booking',
             body: "Guided tours and events at **Gyeongbokgung**, **Deoksugung**, **Changgyeonggung** and **Jongmyo** are booked on the [Royal Palaces booking page](https://royal.khs.go.kr/ENG/contents/R601000000.do). Each programme has its own booking window, so open its details before you book. The Secret Garden at Changdeokgung is not on it: it has its own booking page, linked under Changdeokgung below.",
             since: 'Checked 16 December 2026.',
             source: 'Royal Palaces and Tombs Center, central booking page (royal.khs.go.kr R601000000): programmes listed per palace and Jongmyo, each with its own booking period; Changdeokgung Secret Garden bookings and cancellations sent to their own site. Checked 16 December 2026.',
