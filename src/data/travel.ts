@@ -381,7 +381,7 @@ export const cities: City[] = [
         seoDescription:
           'Walk Gyeongbokgung stop by stop on the official course, then Changdeokgung, Changgyeonggung, Deoksugung and Gyeonghuigung. Guard ceremony times, hours, night tours.',
         duration: 'Full day',
-        updated: '2026-12-03',
+        updated: '2026-12-16',
         tags: [{ icon: 'village', label: 'Traditional' }, { icon: 'moon', label: 'Night walk' }],
         whyVisit: [
           "I took my wedding photos at **Changgyeonggung**. We were lucky: the cherry blossoms were out and there were hardly any people.",
@@ -417,9 +417,9 @@ export const cities: City[] = [
             icon: '🌳',
             title: 'The Secret Garden needs a booking',
             at: 'Changdeokgung',
-            body: "**Huwon**, the Secret Garden, is seen on a guided tour only, with its own ticket. Bookings open at **10:00, six days before** the date, on the [Royal Palaces booking page](https://royal.khs.go.kr/ENG/contents/R601000000.do), and tours fill fast in autumn.",
-            since: 'Checked 12 November 2026.',
-            source: 'Royal Palaces office booking page (royal.khs.go.kr). Checked 12 November 2026.',
+            body: "**Huwon**, the Secret Garden, is seen on a guided tour only, with its own ticket on top of the Changdeokgung ticket. Book on the [Secret Garden booking page](https://ticket.uforus.co.kr/web/main?shopEncode=&lang=en) from **10:00, six days before** the date, up to the day before. Tours in English run at set times, up to 5 tickets a day, card payment only. Tours fill fast in autumn.",
+            since: 'Checked 16 December 2026.',
+            source: 'Changdeokgung booking page (ticket.uforus.co.kr), English version: booking from 10:00 six days before until the day before, tour language by session, the general ticket bought separately, up to 5 tickets a day, credit card only. Checked 12 November and 16 December 2026.',
           },
           {
             icon: '🌙',
@@ -442,6 +442,13 @@ export const cities: City[] = [
             body: "Gyeongbokgung and Changdeokgung **₩3,000**, Changgyeonggung and Deoksugung **₩1,000**; the Secret Garden costs extra. Gyeonghuigung has no ticket. Visitors in hanbok, and foreigners aged 18 or under or 65 and over, go in without a ticket. A price rise planned for **1 January 2027** is on hold: no new prices or date have been announced, and free entry in hanbok is under review.",
             since: 'Checked 2 December 2026.',
             source: 'News reports of May and August 2026 on prices. The Korea Times (8 October 2026) and SBS Biz: the Korea Heritage Service lists the rise and its timing as undecided; no announcement found by 2 December 2026.',
+          },
+          {
+            icon: '🔗',
+            title: 'Other palace tours: the Royal Palaces booking page',
+            body: "Guided tours and events at **Gyeongbokgung**, **Deoksugung**, **Changgyeonggung** and **Jongmyo** are booked on the [Royal Palaces booking page](https://royal.khs.go.kr/ENG/contents/R601000000.do). Each programme has its own booking window, so open its details before you book. The Secret Garden at Changdeokgung is not on it: it has its own booking page, linked under Changdeokgung below.",
+            since: 'Checked 16 December 2026.',
+            source: 'Royal Palaces and Tombs Center, central booking page (royal.khs.go.kr R601000000): programmes listed per palace and Jongmyo, each with its own booking period; Changdeokgung Secret Garden bookings and cancellations sent to their own site. Checked 16 December 2026.',
           },
           {
             icon: '📅',
