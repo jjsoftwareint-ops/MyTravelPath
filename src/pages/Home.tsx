@@ -11,6 +11,7 @@ import LatestPosts from "../components/LatestPosts";
 import SocialLinks from "../components/SocialLinks";
 import VisitorCount from "../components/VisitorCount";
 import WeekCard from "../components/WeekCard";
+import PathSearch from "../components/PathSearch";
 import InstallButton from "../components/InstallButton";
 import { cities, hasMap } from "../data/travel";
 import { eventCount, todayInSeoul } from "../data/thisWeek";
@@ -87,28 +88,21 @@ export default function Home() {
       icon={<BrandMark />}
       showBlog
     >
-      {/* Who is behind the site and what is on it, before anything else (user, 2026-12-16, for the AdSense review). */}
-      <div className="home-intro">
-        <p>
-          Walking routes for Korea, drawn stop by stop on a map by a Korean. I have lived in Korea for 33 years and first
-          saw most of these places as a student, and each route is the day I would plan for a friend visiting for the
-          first time.
-        </p>
-        <p>
-          Every path has its own map with numbered stops and a Naver Map link on each pin, plus why it is worth the
-          trip, a little history and the opening hours to check. The <Link to="/blog/">blog</Link> is my diary about
-          Korean food, customs and seasons, and the <Link to="/this-week/">events page</Link> shows what is on in the
-          next two weeks.
-        </p>
-      </div>
+      {/* A one-line tagline and the search first, then what is new, then every region open (they stay open for
+          readers and the AdSense review alike, user 2026-12-16 and 2026-12-17). Who is behind the site is the
+          "About me" section at the bottom, with the map and the visitor count (user, 2026-12-17: the long intro at
+          the top made the page look disorganised). */}
+      <p className="home-tagline">
+        Walking routes for Korea, drawn stop by stop on a map by a Korean.
+      </p>
+
+      <PathSearch />
 
       <WeekCard />
 
       <NewPosts />
 
       <LatestPosts />
-
-      <VisitorCount />
 
       <ul className="list">
         {cities.map((city) => {
@@ -205,6 +199,20 @@ export default function Home() {
         })}
       </ul>
 
+      <section className="home-about" aria-labelledby="home-about-title">
+        <h2 id="home-about-title" className="new-posts-label">About me</h2>
+        <p>
+          I have lived in Korea for 33 years and first saw most of these places as a student, and each route is the day
+          I would plan for a friend visiting for the first time.
+        </p>
+        <p>
+          Every path has its own map with numbered stops and a Naver Map link on each pin, plus why it is worth the
+          trip, a little history and the opening hours to check. The <Link to="/blog/">blog</Link> is my diary about
+          Korean food, customs and seasons, and the <Link to="/this-week/">events page</Link> shows what is on in the
+          next two weeks. <Link to="/about/">More about me</Link>
+        </p>
+      </section>
+
       <button
         type="button"
         className="korea-map-trigger"
@@ -220,6 +228,8 @@ export default function Home() {
           decoding="async"
         />
       </button>
+
+      <VisitorCount />
 
       <SocialLinks />
 

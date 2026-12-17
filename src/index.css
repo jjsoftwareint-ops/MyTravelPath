@@ -1138,17 +1138,31 @@ a:focus-visible {
 }
 
 /* One line at the top of the home page saying what the site is (first thing a reader or reviewer sees). */
-.home-intro p {
-  margin: 0 0 8px;
-}
-.home-intro a {
-  color: var(--accent);
-}
-.home-intro {
-  margin: 0 2px 12px; /* the air above it comes from .site-nav + .content */
+/* Home: one line under the menu, then the search (the air above it comes from .site-nav + .content) */
+.home-tagline {
+  margin: 0 2px 2px;
   font-size: 14.5px;
   line-height: 1.5;
   color: var(--text-soft);
+}
+/* Home: who is behind the site, under the regions, above the map */
+.home-about {
+  margin: 28px 2px 0;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+.home-about h2 {
+  margin: 0 0 8px;
+}
+.home-about p {
+  margin: 0 0 8px;
+}
+.home-about a {
+  color: var(--accent);
+}
+.korea-map-trigger + .visitors {
+  margin-top: 24px;
 }
 
 /* ── Poster download page: compact preview, then the button ─ */
@@ -3160,6 +3174,23 @@ button.cta {
 .post-body .saju-star {
   font-size: 18px !important;
   font-weight: 600;
+}
+
+/* Path search on the home page (src/components/PathSearch.tsx): the blog's search box and list, one path per row */
+.path-search {
+  margin: 8px 0 14px;
+}
+.path-search .tag-search-list li {
+  align-items: baseline;
+}
+.path-search .tag-search-count {
+  flex-shrink: 0;
+  max-width: 45%;
+  text-align: right;
+}
+.path-search-soon {
+  color: var(--muted);
+  font-size: 13px;
 }
 
 /* Hashtag search above the blog list (src/components/TagSearch.tsx) */
