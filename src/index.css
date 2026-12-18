@@ -1161,9 +1161,6 @@ a:focus-visible {
 .home-about a {
   color: var(--accent);
 }
-.korea-map-trigger + .visitors {
-  margin-top: 24px;
-}
 
 /* ── Poster download page: compact preview, then the button ─ */
 .prose[lang="ko"] {

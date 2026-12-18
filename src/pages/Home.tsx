@@ -90,8 +90,8 @@ export default function Home() {
     >
       {/* A one-line tagline and the search first, then what is new, then every region open (they stay open for
           readers and the AdSense review alike, user 2026-12-16 and 2026-12-17). Who is behind the site is the
-          "About me" section at the bottom, with the map and the visitor count (user, 2026-12-17: the long intro at
-          the top made the page look disorganised). */}
+          "About me" section at the bottom, with the map (user, 2026-12-17: the long intro at the top made the page
+          look disorganised). The visitor count sits between the blog strip and the regions (user, 2026-12-18). */}
       <p className="home-tagline">
         Walking routes for Korea, drawn stop by stop on a map by a Korean.
       </p>
@@ -103,6 +103,8 @@ export default function Home() {
       <NewPosts />
 
       <LatestPosts />
+
+      <VisitorCount />
 
       <ul className="list">
         {cities.map((city) => {
@@ -228,8 +230,6 @@ export default function Home() {
           decoding="async"
         />
       </button>
-
-      <VisitorCount />
 
       <SocialLinks />
 
