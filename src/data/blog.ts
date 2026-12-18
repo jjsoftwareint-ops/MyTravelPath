@@ -39,6 +39,147 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-18-1752',
+    title: 'Year of the Sheep 2027 in Korea: find your zodiac animal',
+    description:
+      'Year of the Sheep 2027 in Korea: when it starts, a table to find your own animal, why Koreans ask your tti, and where to see the 12 animals.',
+    teaser: 'In Korea, your animal tells people your age.',
+    icon: 'ewe',
+    date: '2026-12-18',
+    updated: '2026-12-18',
+    keywords: ['YearOfTheSheep', 'KoreanZodiac', 'Tti', 'Seollal', 'LunarNewYear', 'KoreanCulture', 'Gyeongju', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'zodiac-sheep-feeding.jpg',
+        alt: 'A woolly sheep drinking from a small blue cup held out by a visitor at a farm',
+        caption: 'Feeding a sheep at a farm in Korea.',
+        href: 'https://commons.wikimedia.org/wiki/File:Feeding_the_sheep_in_the_farm.jpg',
+        credit: { author: 'Pauloleong2002', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "In a few weeks Korea starts talking about sheep. 2027 is the **Year of the Sheep**, and you'll see the same soft animal on New Year cards, in fortune apps and on TV.",
+      },
+      {
+        type: 'p',
+        text: 'Koreans call it **jeongmi-nyeon** (정미년), the year of the red sheep. 2026 was the year of the red horse, and the horse now hands over to the sheep.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'calendar', text: 'When the Year of the Sheep starts' },
+      {
+        type: 'p',
+        text: 'Not on 1 January. The zodiac year changes at **Seollal** (설날), the Lunar New Year, and in 2027 that is **Sunday 7 February**. The holiday runs from 6 to 9 February, so book trains early if you travel around then.',
+      },
+      {
+        type: 'p',
+        text: 'Fortune tellers often use another day, **ipchun** (입춘), the first day of spring in the old calendar, around 4 February. So if you were born in January or early February, check twice. You may belong to the animal of the year before.',
+      },
+      {
+        type: 'p',
+        text: 'Why red? Every year also has one of five elements, and 2027 is fire. Fire is red, so it is the red sheep.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'crystal_ball', text: 'Find your animal' },
+      {
+        type: 'p',
+        text: 'There are twelve animals, always in the same order, and each comes back every twelve years. Find the year you were born:',
+      },
+      {
+        type: 'table',
+        head: ['Animal', 'In Korean', 'Born in'],
+        rows: [
+          ['Rat', 'jwi-tti (쥐띠)', '1984, 1996'],
+          ['Ox', 'so-tti (소띠)', '1985, 1997'],
+          ['Tiger', 'horangi-tti (호랑이띠)', '1986, 1998'],
+          ['Rabbit', 'tokki-tti (토끼띠)', '1987, 1999'],
+          ['Dragon', 'yong-tti (용띠)', '1988, 2000'],
+          ['Snake', 'baem-tti (뱀띠)', '1989, 2001'],
+          ['Horse', 'mal-tti (말띠)', '1990, 2002, 2026'],
+          ['Sheep', 'yang-tti (양띠)', '1991, 2003, 2027'],
+          ['Monkey', 'wonsungi-tti (원숭이띠)', '1980, 1992'],
+          ['Rooster', 'dak-tti (닭띠)', '1981, 1993'],
+          ['Dog', 'gae-tti (개띠)', '1982, 1994'],
+          ['Pig', 'dwaeji-tti (돼지띠)', '1983, 1995'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Sheep people are said to be gentle, kind and a little artistic, and also shy and slow to decide. That is what the fortune books say, anyway.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'thinking_face', text: 'Why Koreans ask your tti (띠)' },
+      {
+        type: 'p',
+        text: 'In Korea, **mueun tti-yeyo?** (무슨 띠예요?), "what is your animal?", is a soft way to ask someone\'s age. Asking straight out can feel rude. The animal gives the year, and the year tells people how politely to speak to you.',
+      },
+      {
+        type: 'p',
+        text: "The first time I visited my best friend's home, the grandmother asked my tti before anything else. I told her, and she nodded. She knew my age and how to talk to me in one second.",
+      },
+      {
+        type: 'p',
+        text: 'Two people with the same animal, twelve years apart, are **ttidonggap** (띠동갑). People say it with a laugh when a couple, or a boss and a new colleague, turn out to share an animal.',
+      },
+      {
+        type: 'p',
+        text: "Me? If you ask about the stars, I'm a Taurus. I don't really believe in any zodiac. But the animals are our tradition, and I like that every year has its own animal.",
+      },
+      {
+        type: 'p',
+        text: "For personality, Koreans looked at something else. When I was younger it was **blood type**. In school, friends tried to guess mine from how I acted, and there was even a film called [My Boyfriend Is Type B](https://www.google.com/search?tbm=isch&q=B%ED%98%95%20%EB%82%A8%EC%9E%90%EC%B9%9C%EA%B5%AC%20%EC%98%81%ED%99%94). Now of course it's **MBTI**. At dinners with colleagues, people ask your four letters long before your animal.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'round_pushpin', text: 'Where to see the twelve animals' },
+      {
+        type: 'img',
+        src: 'zodiac-fortune-machines.jpg',
+        alt: 'A row of wooden capsule machines under a tiled roof, each marked with a zodiac animal sign',
+        caption: 'Zodiac fortune machines in Gyeongju: pick your animal, get your fortune in a capsule.',
+        href: 'https://commons.wikimedia.org/wiki/File:Wooden_vending_machines_delivering_capsules_of_Chinese_zodiac_fortune-telling_in_Gyeongju_South_Korea.jpg',
+        credit: { author: 'Basile Morin', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'In **Gyeongju**, the old Silla capital, the twelve animals guard the tomb of **General Kim Yu-sin** (김유신). They are carved in stone around its base, each with an animal head and a weapon, dressed in plain clothes instead of armour. The sheep has big curled horns.',
+      },
+      {
+        type: 'p',
+        text: 'I went to Gyeongju on a school trip in high school, like most Korean students. We walked past big round tombs all day, but nobody showed us these animals. Next time I want to find my own one in the stone.',
+      },
+      {
+        type: 'img',
+        src: 'zodiac-sheep-relief.jpg',
+        alt: 'A stone relief of a standing figure with a sheep head and curled horns, holding a weapon',
+        caption: 'The sheep among the twelve guardians around General Kim Yu-sin’s tomb, Gyeongju.',
+        href: 'https://commons.wikimedia.org/wiki/File:Tomb_of_General_Kim_Yusin_05.JPG',
+        credit: { author: 'Lawinc82', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'In Seoul, the twelve animals stand in a circle next to the **National Folk Museum of Korea**, on the Gyeongbokgung grounds. Find yours and take a photo with it.',
+      },
+      {
+        type: 'img',
+        src: 'zodiac-statues-seoul.jpg',
+        alt: 'Twelve grey stone statues of the zodiac animals standing in a circle on a wet plaza',
+        caption: 'The zodiac circle next to the National Folk Museum in Seoul.',
+        href: 'https://commons.wikimedia.org/wiki/File:Chinese_Zodiac_statues_in_Seoul.jpg',
+        credit: { author: 'Christophe95', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'The hour you were born has an animal too. My [saju café post](https://koreatravelpath.com/blog/2026-11-16-1634/) explains how fortune tellers read it.',
+      },
+      { type: 'route', cityId: 'seoul', pathId: 'seoul-palaces', text: 'Our palace walk ends at the National Folk Museum, right by the zodiac circle' },
+      {
+        type: 'p',
+        text: 'On Seollal I will call my parents and say **saehae bok mani badeuseyo** (새해 복 많이 받으세요), like every year. This time it is the year of the sheep.',
+      },
+    ],
+  },
+  {
     id: '2026-12-15-1637',
     title: "What to buy at Olive Young for Korea's dry winter",
     description:
