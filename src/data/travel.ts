@@ -3072,7 +3072,7 @@ export const cities: City[] = [
     name: 'Gangwon-do',
     seoTitle: 'Gangwon-do trips: Sokcho, Gangneung, Seoraksan in snow',
     seoDescription:
-      "Free maps for Gangwon-do: winter snow walks and cable cars at Seoraksan, Balwangsan and the birch forest, Chuncheon's lake, Gangneung, Sokcho, Yangyang's surf beaches and Donghae's Mukho lanes.",
+      "Free maps for Gangwon-do: snow walks and cable cars at Seoraksan and Balwangsan, Cheorwon's Hantan River walk on the water, Chuncheon's lake, Gangneung, Sokcho, Yangyang and Donghae.",
     intro: [
       "Korea's mountain and coast province, split by the Taebaek range into a quiet inland of valleys and ski resorts and an east coast of beach towns. **Chuncheon** and **Gangneung** are its best-known cities; **Pyeongchang** hosted the 2018 Winter Olympics.",
       "**Seoraksan**, the country's most dramatic national park, rises over **Sokcho**, and the coast road south from there strings together Gangneung's coffee street, Jeongdongjin's sunrise beach and Gangwon's cold-noodle and squid-ink towns, down to the lighthouse lanes of Mukho in **Donghae**, a direct KTX ride from Seoul.",
@@ -3564,6 +3564,92 @@ export const cities: City[] = [
             "🔔 Bring a small light to **Silver Bell Church** after dark: it makes the photos glow. The rope for the bell is heavier than it looks.",
             "🍽️ Daegwallyeong's two dishes are **osam bulgogi**, squid and pork in spicy gochujang sauce with rice fried in the pan at the end, and **hwangtae**, dried pollack. Hoenggye has a whole lane of osam bulgogi places, a short walk from the Snow Festival.",
             "🔗 Nami Island has its own walk on the Gapyeong page, and the Sokcho and Gangneung maps on this site cover the coast.",
+          ],
+        },
+      },
+      {
+        id: 'hantan-river-mulwitgil',
+        name: 'Cheorwon: Hantan River Water Trail & Cliff Walkway',
+        seoTitle: 'Hantan River Water Trail (Mulwitgil), Cheorwon',
+        seoDescription:
+          'Cheorwon in winter: the Hantan River Water Trail (Mulwitgil) on floating bridges past Jiktang Falls, basalt cliffs and Seungil Bridge, then the cliff walkway.',
+        duration: 'Day trip',
+        updated: '2026-12-20',
+        tags: [{ icon: 'snow', label: 'Winter only' }, { icon: 'hiking', label: 'Trekking' }],
+        image: 'cheorwon-hantan.jpg',
+        imageCredit: 'Photo: My Travel Path',
+        whyVisit: [
+          "Walk on floating bridges right on the river, between **walls of basalt columns** that rise 30 m on both sides.",
+          "In winter, waterfalls freeze on the cliffs, and beside Seungil Bridge **a huge wall of ice** hangs over the water.",
+          "The floating path is laid only for the cold months, so this is a walk you can only do in winter.",
+          "At the end, climb onto the cliff walkway and look down on the same gorge from high above.",
+        ],
+        story: {
+          title: 'A river of lava, a bridge of two Koreas',
+          text: [
+            "Around 540,000 years ago, lava from **Orisan**, a volcano now in North Korea, flowed down this valley and filled it with basalt. The Hantan River then cut its way back down through the rock and left the column cliffs you walk under. In 2020 the river became a **UNESCO Global Geopark**.",
+            "After 1945 Cheorwon lay north of the 38th parallel, so **North Korea** began building Seungil Bridge. The war stopped the work, and **South Korea** finished it after the area changed hands. The bridge carries the story of both sides.",
+          ],
+        },
+        notices: [
+          {
+            icon: '🚫',
+            title: 'Closed on Tuesdays, and only open in winter',
+            body: "{red:Both trails are closed every Tuesday}, on 1 January and on Seollal and Chuseok day. **The floating path runs from October to March only.** This season the full 8.5 km opened on **12 December 2026**. Ice, high water or works can close parts of it, so check before you go (Cheorwon Culture Foundation, 033-455-7072).",
+            since: 'Checked 20 December 2026.',
+            source: 'news-wa 30 Nov 2026 (stages: 31 Oct 1.5 km, 14 Nov 4 km, 21 Nov 5.2 km, 5 Dec 6.9 km, 12 Dec full 8.5 km; Tue, 1 Jan, Seollal/Chuseok closed); telltrip and ardentnews (12 Dec full opening); foxcg (Cheorwon Culture Foundation 033-455-7072). Cliff walkway closures: Naver place pages of both ticket offices (freeText), 20 Dec 2026.',
+          },
+          {
+            icon: '🎟️',
+            title: 'Two trails, two tickets',
+            body: "Each trail has its own ticket: **10,000 won** for an adult, and you get **5,000 won** back in Cheorwon gift vouchers for local cafés and restaurants. The water trail is open **09:00–17:00**, last tickets **16:00**. The cliff walkway is open **09:00–16:00** in winter, last entry about **15:00**. One ticket lets you in and out all day.",
+            since: 'Checked 20 December 2026.',
+            source: 'news-wa 30 Nov 2026 and foxcg (river path 10,000 won, 5,000 won vouchers, 09:00-17:00, last tickets 16:00); source video AMfVvVcg-dw (same price, in and out all day). Cliff walkway: ktriptips 2760361 (10,000 won, 5,000 back); Naver ticket office pages 1078127051 and 1395250492 list 09:00-16:00 and 09:00-15:00 (winter, last entry 15:00), checked 20 Dec 2026.',
+          },
+        ],
+        mapUrl: 'https://www.google.com/maps/d/viewer?mid=1QDl_VtF5PUWQwHsMnnmefprnWKIBIjs',
+        keywords: ['Cheorwon', 'Gangwon', 'KoreaWinter', 'HantanRiver', 'Mulwitgil', 'JusangjeolliGil', 'JiktangFalls', 'Goseokjeong', 'KoreaTravel'],
+        guide: {
+          intro: [
+            "🥾 Start at Taebong Bridge in the morning and walk downstream: Jiktang Falls first, then the cliffs, Seungil Bridge and Goseokjeong, about three hours to Sundam. **Go on a Saturday or Sunday**, when a free shuttle links the ticket offices and you can ride back instead of walking.",
+            "If you still have the legs at Sundam, buy the second ticket and carry on along the cliff walkway to Deureuni, about an hour and a half more. You can also start halfway at Goseokjeong and walk just one half, which is plenty on a cold day.",
+          ],
+          groups: [
+            {
+              title: 'Hantan River Water Trail (Mulwitgil)',
+              places: [
+                "[[Taebong Bridge entrance|철원 태봉대교 물윗길 겨울]], the start and the first ticket office. The path mixes floating bridges on the water with rocky riverbank.",
+                "[[Jiktang Falls|철원 직탕폭포 겨울]], a stepped waterfall across the whole river, about 80 m wide and 3 m high, called the Niagara of Korea. A short there-and-back from the start.",
+                "[[Songdaeso|철원 송대소 겨울]], the tallest basalt columns on the river, which you look up at from a floating bridge. Small waterfalls freeze on the cliffs in winter.",
+                "[[Eunhasu Bridge|철원 은하수교 겨울]], a 180 m suspension bridge high over Songdaeso with see-through floor panels, and a second ticket office.",
+                "[[Madang Rock|철원 한탄강 마당바위 겨울]], a wide, flat granite rock in the dark basalt gorge, a good place to sit down. Reeds taller than you follow.",
+                "[[Seungil Bridge and the ice wall|철원 승일교 빙벽 겨울]], an arched bridge beside a wall of ice that hangs from the cliff, with pine trees on top.",
+                "[[Goseokjeong|철원 고석정 겨울]], a pavilion on the cliff and a 10 m rock standing in the river, Cheorwon's best-known sight. The outlaw Im Kkeok-jeong is said to have hidden in a cave here. Ticket office, and the bus stop for Seoul.",
+                "[[Sundam Valley|철원 순담계곡 겨울]], white water rushing between old cliffs, the end of the water trail.",
+              ],
+            },
+            {
+              title: 'Jusangjeolli-gil cliff walkway',
+              places: [
+                "[[Sundam ticket office|철원 한탄강 주상절리길 순담매표소 겨울]], the start, up a long flight of stairs from the river.",
+                "[[Cliff walkway|철원 한탄강 주상절리길 잔도 겨울]], 3.6 km of steel walkway fixed to the basalt cliffs high above the river.",
+                "[[Durumi Bridge|철원 두루미교 겨울]], the bridge at the Deureuni end, looking back up the gorge.",
+                "[[Deureuni ticket office|철원 주상절리길 드르니매표소 겨울]], the end of the walk.",
+              ],
+            },
+          ],
+          tips: [
+            "🚌 Getting there: intercity bus from **Dong Seoul Bus Terminal** to **Goseokjeong** (about 11,700 won), or to **Dongsong** for more departures (about 12,300 won), then a taxi to Taebong Bridge.",
+            "⏰ Get there early on a weekend. By 10:00 the Taebong Bridge ticket office is already busy, and people queue for the photo spot under Songdaeso. Step back a few metres from it: the cliffs fit in the frame just as well.",
+            "👟 Wear hiking shoes. The floating bridges are slipperier than they look, and the riverbank is rocky.",
+            "🌊 The floating bridges feel wobbly for the first few minutes, and then you get used to the rhythm. Where the river has not frozen they sway more when crowded, so slow down there.",
+            "📸 Do not skip Jiktang Falls. It looks small in photos and much bigger when you stand beside it.",
+            "❄️ Watch for the Seungil Bridge ice wall as you come round the bend: it looks best from a distance first, then walk up close under the pines.",
+            "✂️ Walking only the cliff walkway? Start at Deureuni. The Sundam end begins with a long climb of stairs.",
+            "🚕 On weekdays there is no shuttle, so take a taxi back to the start or on to the bus.",
+            "🍜 Spend your gift vouchers on lunch. The pink pin on the map is a noodle-soup place right by the Deureuni ticket office.",
+            "📅 The Hantan River Ice Trekking Festival is held on this path, listed for 16 January to 14 February 2027, with shows and winter games under Seungil Bridge.",
+            "🔗 Seoraksan, Balwangsan and the birch forest are on the Gangwon Winter Trekking page.",
           ],
         },
       },
