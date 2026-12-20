@@ -39,6 +39,136 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-20-1815',
+    title: 'Daeboreum in Korea: nuts, five-grain rice and moon fires',
+    description:
+      'Daeboreum in Korea on 21 February 2027: why Koreans crack nuts, eat five-grain rice and burn a moon house, and where to see it in Seoul and Busan.',
+    teaser: 'My mom still calls to tell me to look at the moon.',
+    icon: 'full_moon',
+    date: '2026-12-20',
+    updated: '2026-12-20',
+    keywords: ['Daeboreum', 'JeongwolDaeboreum', 'FullMoon', 'KoreanCulture', 'LunarNewYear', 'Busan', 'Seoul', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'daeboreum-full-moon-crowd.jpg',
+        alt: 'A full moon in the night sky above a crowd standing around a tall straw cone covered in white paper wishes',
+        caption: 'Under the full moon at a Daeboreum festival in Seoul. The straw moon house is covered in paper wishes.',
+        href: 'https://commons.wikimedia.org/wiki/File:Korea-Daeboreumnal-Full_Moon_Festival-04.jpg',
+        credit: { author: 'hojusaram', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'Two weeks after [Seollal](https://koreatravelpath.com/blog/2026-12-13-1834/), Korea has one more night for the moon. **Jeongwol Daeboreum** (정월대보름) is the first full moon of the lunar year, and in 2027 it falls on **Sunday 21 February**.',
+      },
+      {
+        type: 'p',
+        text: 'Last year my mom called me on Daeboreum. She didn\'t say much. Just: "Go outside and look at the moon tonight."',
+      },
+      {
+        type: 'p',
+        text: 'So I did, from my street in Berlin. The moon was very big, bright and so round. I stood there longer than I planned, and I felt a little closer to home.',
+      },
+      {
+        type: 'p',
+        text: "I think my grandma's generation did a lot more than look up. This is what the day is about, and where you can still join in.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'peanuts', text: 'Cracking nuts in the morning' },
+      {
+        type: 'p',
+        text: 'The day starts with **bureom** (부럼). Early in the morning you crack nuts with your teeth: walnuts, peanuts, chestnuts, pine nuts or ginkgo. The old belief is that it keeps your teeth strong and stops boils for the whole year. The loud crack is also said to scare bad spirits away.',
+      },
+      {
+        type: 'img',
+        src: 'daeboreum-bureom-nuts.jpg',
+        alt: 'A woven basket filled with walnuts, chestnuts, white ginkgo nuts and small brown nuts',
+        caption: 'A basket of bureom, the nuts for Daeboreum morning.',
+        href: 'https://commons.wikimedia.org/wiki/File:%EB%B6%80%EB%9F%BC_Bureom_00152150.jpg',
+        credit: { author: 'Seo Heon-gang', license: 'KOGL Type 1', licenseUrl: 'https://www.kogl.or.kr/info/licenseType1.do', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: "When I was a kid there was a bowl of peanuts and walnuts on the table that morning. My dad cracked a walnut with his teeth and laughed when I couldn't. In the end I used my hand.",
+      },
+      {
+        type: 'p',
+        text: 'In the week before, supermarkets and markets sell small bags of mixed nuts for it, so this is an easy custom to try on a trip.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'steaming_bowl', text: 'Five-grain rice and old vegetables' },
+      {
+        type: 'img',
+        src: 'daeboreum-ogokbap-namul.jpg',
+        alt: 'A stone bowl of reddish rice with beans, in front of five small plates of dried, seasoned vegetables',
+        caption: 'Ogokbap with dried namul, the Daeboreum meal.',
+        href: 'https://commons.wikimedia.org/wiki/File:Ogokbap(five-grain_rice)_boreum_namul.jpg',
+        credit: { author: 'jyleen21', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'The meal is **ogokbap** (오곡밥), rice cooked with five grains. Today that is usually sticky rice, millet, sorghum, red beans and black beans. It is a little chewy, and the beans turn it reddish.',
+      },
+      {
+        type: 'p',
+        text: 'Next to it come **mugeun namul** (묵은 나물), vegetables dried last year and soaked again, such as pumpkin, radish greens and bracken. Families share the rice with neighbours. An old saying goes that eating ogokbap from three houses with different family names brings you luck.',
+      },
+      {
+        type: 'p',
+        text: 'Some people also drink a small cup of cold rice wine in the morning, **gwibalgi-sul** (귀밝이술), "ear-brightening wine". The idea is that you will hear good news all year. If you don\'t drink, a warm tea is fine too.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'hot_face', text: 'Sell your summer heat' },
+      {
+        type: 'p',
+        text: 'My favourite custom is **deowi palgi** (더위팔기), selling your heat. On Daeboreum morning you call a friend\'s name. If they answer, you say **nae deowi sagara** (내 더위 사가라), "buy my heat", and now they will suffer the summer heat instead of you.',
+      },
+      {
+        type: 'p',
+        text: 'So the trick is not to answer anyone that morning. In primary school my best friend called my name across the classroom. I said "what?", and half the class shouted it at me. That summer was really hot, of course.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'fire', text: 'Burning the moon house' },
+      {
+        type: 'p',
+        text: 'At night comes the big one, **daljip taeugi** (달집태우기). People build a tall cone of straw and pine branches, the "moon house", and tie paper wishes to it. When the full moon rises, they set it on fire, and the smoke takes the wishes up and the bad luck away.',
+      },
+      {
+        type: 'p',
+        text: 'In the fields, kids used to swing tin cans of burning wood on a wire, [jwibul-nori](https://www.google.com/search?tbm=isch&q=%EC%A5%90%EB%B6%88%EB%86%80%EC%9D%B4) (쥐불놀이). Now you mostly see it at festivals, behind a safety rope.',
+      },
+      {
+        type: 'img',
+        src: 'daeboreum-haeundae-daljip.jpg',
+        alt: 'A huge bonfire on a sandy beach sending up a column of grey smoke, with a crowd along the sea behind it',
+        caption: 'The moon house on Haeundae Beach, Busan.',
+        href: 'https://commons.wikimedia.org/wiki/File:%EB%B6%80%EC%82%B0_%EB%8B%AC%EC%A7%91%ED%83%9C%EC%9A%B0%EA%B8%B0.jpg',
+        credit: { author: '히히히', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/', via: 'Wikimedia Commons' },
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'round_pushpin', text: 'Where to see it in 2027' },
+      {
+        type: 'p',
+        text: 'In **Busan**, the biggest fire is on **Haeundae Beach**, at the Haeundae Dalmaji festival. In 2026 it ran on the sand from 16:00 to 19:20, and the moon house was lit when the moon came up. **Gwangalli Beach** burns one the same evening.',
+      },
+      {
+        type: 'p',
+        text: 'In **Seoul**, **Namsangol Hanok Village** (남산골한옥마을) at Chungmuro holds a Daeboreum day every year, and from 2023 to 2025 it burned a moon house too.',
+      },
+      {
+        type: 'p',
+        text: 'These events have been free. The 2027 programmes come out only a few weeks before, so check the Haeundae and Namsangol pages in February.',
+      },
+      { type: 'route', cityId: 'busan', pathId: 'haeundae-coast', text: 'Our Haeundae coastal walk goes along the same beach' },
+      { type: 'route', cityId: 'seoul', pathId: 'hanok-villages', text: 'Namsangol is the calm extra stop on our hanok village walk' },
+      {
+        type: 'p',
+        text: 'This year I will look at the moon from Berlin again. Maybe I will buy a bag of walnuts at the Asia mart first, and then call my mom.',
+      },
+    ],
+  },
+  {
     id: '2026-12-18-1752',
     title: 'Year of the Sheep 2027 in Korea: find your zodiac animal',
     description:
