@@ -3318,13 +3318,18 @@ button.cta {
   margin: 0;
 }
 
-/* Seven-day weather over the city name on the home page (WeatherStrip, KMA forecast; Seoul, Busan, Jeju, Incheon).
-   Seven equal columns, the icon over the daytime high, so it fits a 320 px phone. */
+/* Seven-day weather beside the city name on the home page (WeatherStrip, KMA forecast; Seoul, Busan, Jeju,
+   Incheon): the name and path count keep their own width, the seven days share the rest of the row up to the
+   chevron (user, 2026-12-21), and the icons shrink with their column on a narrow phone. */
+.group-row:has(.weather) .card-body {
+  flex: 0 0 auto;
+}
 .weather {
-  margin-bottom: 4px;
+  flex: 1 1 auto;
+  min-width: 0;
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
-  max-width: 420px;
+  column-gap: 2px;
 }
 .weather-day {
   display: flex;
@@ -3335,11 +3340,13 @@ button.cta {
 }
 .weather-icon {
   display: block;
-  width: 34px;
-  height: 34px;
+  width: min(34px, 100%);
+  height: auto;
+  aspect-ratio: 1;
   margin: -3px 0 1px; /* OpenMoji draws inside a 72 × 72 box with some air around it */
 }
 .weather-label {
+  white-space: nowrap; /* "Today" may be wider than its column on a small phone; the next labels are empty */
   font-size: 11px;
   font-weight: 600;
   color: var(--accent);

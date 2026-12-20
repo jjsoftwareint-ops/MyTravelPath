@@ -163,13 +163,14 @@ export default function Home() {
                 aria-expanded={open}
               >
                 <span className="card-body">
-                  {!city.theme && <WeatherStrip data={weather} cityId={city.id} />}
                   <span className="card-title">{city.name}</span>
                   <span className="card-meta">
                     {city.paths.length}{" "}
                     {city.paths.length === 1 ? "path" : "paths"}
                   </span>
                 </span>
+                {/* Next to the name, filling the row up to the chevron (user, 2026-12-21). */}
+                {!city.theme && <WeatherStrip data={weather} cityId={city.id} />}
                 <span className="chevron caret">›</span>
               </Link>
               {open && (
