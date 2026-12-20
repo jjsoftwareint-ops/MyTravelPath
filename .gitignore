@@ -41,3 +41,6 @@ raw/
 # Social-post photos (Threads needs a public URL, so a chain's photos are pushed with `git add -f`,
 # posted, then removed from the remote again with `git rm --cached`; the local copies stay).
 assets/sns/
+
+# 7-day weather, fetched from KMA by scripts/fetch-weather.mjs in the deploy workflow; never committed.
+assets/weather.json

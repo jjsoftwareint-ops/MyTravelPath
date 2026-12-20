@@ -1,0 +1,6 @@
+OpenMoji, https://openmoji.org, by the OpenMoji contributors.
+Licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Weather icons on the home page's city cards (src/components/WeatherStrip.tsx): the original OpenMoji 15.1 "color"
+SVGs, renamed only, not otherwise changed (user, 2026-12-21: OpenMoji as it is, no colour changes).
+  sun.svg = 2600 ☀  mostly-cloudy.svg = 26C5 ⛅  overcast.svg = 2601 ☁  rain.svg = 1F327 🌧  showers.svg = 1F326 🌦
+  snow.svg = 1F328 🌨 (also rain and snow)  wind.svg = 1F32C 🌬  hot.svg = 1F321 🌡

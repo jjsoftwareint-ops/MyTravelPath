@@ -3317,3 +3317,43 @@ button.cta {
 .post-credit {
   margin: 0;
 }
+
+/* Seven-day weather over the city name on the home page (WeatherStrip, KMA forecast; Seoul, Busan, Jeju, Incheon).
+   Seven equal columns, the icon over the daytime high, so it fits a 320 px phone. */
+.weather {
+  margin-bottom: 4px;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  max-width: 420px;
+}
+.weather-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  line-height: 1;
+}
+.weather-icon {
+  display: block;
+  width: 34px;
+  height: 34px;
+  margin: -3px 0 1px; /* OpenMoji draws inside a 72 × 72 box with some air around it */
+}
+.weather-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 1px;
+}
+.weather-temp {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-soft);
+  font-variant-numeric: tabular-nums;
+}
+.weather-credit {
+  margin: 10px 4px 0;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--muted);
+}

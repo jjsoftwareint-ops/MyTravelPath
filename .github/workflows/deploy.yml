@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Every 3 hours (at :30 UTC = :30 KST, 09:30, 12:30 … 06:30) to refresh the 7-day weather on the home page.
+  # GitHub may start scheduled runs late; the page still shows the right days from an older file.
+  schedule:
+    - cron: '30 */3 * * *'
 
 permissions:
   contents: read
@@ -26,6 +30,11 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # KMA forecast (weather.go.kr, no key) into assets/weather.json, which the build copies to /weather.json.
+      # A KMA outage or page change must never stop the deploy: the home page then simply shows no weather.
+      - name: Fetch weather (KMA)
+        continue-on-error: true
+        run: node scripts/fetch-weather.mjs
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -49,6 +58,8 @@ jobs:
       # protocol). Google does not support IndexNow and has no automatic equivalent; new
       # posts still need "Request indexing" by hand in Search Console for faster Google pickup.
       - name: Ping IndexNow (Bing, Yandex)
+        # Not on the 3-hourly weather runs: the pages did not change, and pinging every URL 8 times a day is spam.
+        if: github.event_name != 'schedule'
         continue-on-error: true # a failed ping must never mark the deploy itself as failed
         env:
           URLS: ${{ needs.build.outputs.urls }}

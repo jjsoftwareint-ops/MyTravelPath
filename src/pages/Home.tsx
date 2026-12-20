@@ -13,6 +13,7 @@ import VisitorCount from "../components/VisitorCount";
 import WeekCard from "../components/WeekCard";
 import PathSearch from "../components/PathSearch";
 import InstallButton from "../components/InstallButton";
+import WeatherStrip, { useWeather } from "../components/WeatherStrip";
 import { cities, hasMap } from "../data/travel";
 import { eventCount, todayInSeoul } from "../data/thisWeek";
 import { FaCalendarDays } from "react-icons/fa6";
@@ -71,6 +72,8 @@ export default function Home() {
   const hydrated = useHydrated();
   const today = hydrated ? todayInSeoul() : undefined;
   const events = (cityId: string) => eventCount(cityId, today);
+  // Seven-day forecast over the name of Seoul, Busan, Jeju and Incheon, from /weather.json (KMA), after hydration.
+  const weather = useWeather();
 
   useEffect(() => {
     if (!mapOpen) return;
@@ -160,6 +163,7 @@ export default function Home() {
                 aria-expanded={open}
               >
                 <span className="card-body">
+                  {!city.theme && <WeatherStrip data={weather} cityId={city.id} />}
                   <span className="card-title">{city.name}</span>
                   <span className="card-meta">
                     {city.paths.length}{" "}
@@ -200,6 +204,21 @@ export default function Home() {
           );
         })}
       </ul>
+
+      {weather && (
+        <p className="weather-credit">
+          Weather: 7-day forecast (daytime high) from the Korea Meteorological Administration (KMA, weather.go.kr),
+          updated{" "}
+          {new Date(weather.updated).toLocaleString("en-GB", {
+            day: "numeric",
+            month: "short",
+            hour: "2-digit",
+            minute: "2-digit",
+            timeZone: "Asia/Seoul",
+          })}{" "}
+          KST. Weather icons: <a href="https://openmoji.org">OpenMoji</a> (CC BY-SA 4.0).
+        </p>
+      )}
 
       <section className="home-about" aria-labelledby="home-about-title">
         <h2 id="home-about-title" className="new-posts-label">About me</h2>
