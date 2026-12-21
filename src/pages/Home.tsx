@@ -13,7 +13,7 @@ import VisitorCount from "../components/VisitorCount";
 import WeekCard from "../components/WeekCard";
 import PathSearch from "../components/PathSearch";
 import InstallButton from "../components/InstallButton";
-import WeatherStrip, { useWeather } from "../components/WeatherStrip";
+import WeatherStrip, { useWeather, weatherDays } from "../components/WeatherStrip";
 import { cities, hasMap } from "../data/travel";
 import { eventCount, todayInSeoul } from "../data/thisWeek";
 import { FaCalendarDays } from "react-icons/fa6";
@@ -206,7 +206,8 @@ export default function Home() {
         })}
       </ul>
 
-      {weather && (
+      {/* The credit only when at least one city shows its weather. */}
+      {weather && cities.some((c) => !c.theme && weatherDays(weather, c.id)) && (
         <p className="weather-credit">
           Weather: 7-day forecast (daytime high) from the Korea Meteorological Administration (KMA, weather.go.kr),
           updated{" "}
