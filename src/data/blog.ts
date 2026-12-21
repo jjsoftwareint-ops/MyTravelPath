@@ -4210,7 +4210,7 @@ export const posts: Post[] = [
     teaser: 'You pay hotel money to sleep on the floor.',
     icon: 'house_with_garden',
     date: '2026-11-12',
-    updated: '2026-12-03',
+    updated: '2026-12-21',
     keywords: ['HanokStay', 'HanokStaySeoul', 'Bukchon', 'Jeonju', 'JeonjuHanokVillage', 'Ondol', 'KoreaTravel', 'SeoulTravel'],
     body: [
       {
@@ -4219,7 +4219,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "I was born and grew up in Seoul, and I've never actually stayed in one. They're pricey. I'd still like to try it once.",
+        text: "I was born and grew up in Seoul. As a kid I slept in my grandma's hanok, on her warm floor, but I've never paid for a hanok stay. They're pricey. I'd still like to try one once.",
       },
       {
         type: 'img',
