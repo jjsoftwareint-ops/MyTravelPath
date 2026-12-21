@@ -1112,7 +1112,7 @@ export const cities: City[] = [
         seoDescription:
           'Walk from Seoul Station to Myeong-dong: the 1925 station hall, the Seoullo 7017 sky garden, the Shinsegae media facade and Myeong-dong streets.',
         duration: '2–3h',
-        updated: '2026-12-16',
+        updated: '2026-12-21',
         tags: [{ icon: 'hot', label: 'Hot place' }, { icon: 'art', label: 'Urban art' }],
         whyVisit: [
           "Most visitors only change trains at Seoul Station, and walk straight past **a garden on an old highway overpass**, high above the traffic.",
@@ -1130,10 +1130,10 @@ export const cities: City[] = [
           {
             icon: '📅',
             at: 'Culture Station Seoul 284',
-            title: 'Culture Station Seoul 284: Christmas market 18–20 December',
-            body: "**Unfold X** ended on 9 December. The Christmas market **Secret Christmas Station** (비밀의 성탄역) runs **18–20 December** in the old station hall and the RTO hall next to it. Entry is free; some shows and workshops cost extra. The main hall is open **12:00–18:00**, on Sunday **12:00–17:00**; the RTO opens at **11:00**. After 20 December the hall is {red:closed until the next exhibition}. When a show is on, it is usually {red:closed on Mondays}.",
-            since: 'Checked 16 December 2026.',
-            source: 'Opening hours on Naver Map (place 20757885), checked 22 November 2026; on 8 November Naver showed 10:00–18:00. The hours follow each exhibition. 2 December 2026: seoul284.org (Unfold X 2026, 26 November to 9 December, 11:00–19:00, no closing day; no later programme listed) and Naver Map (open 11:00–19:00 through Monday 7 December; closed between exhibitions); free entry per the Yonhap report via koreancenter.or.kr. 15 December 2026: Seoul City media hub (mediahub.seoul.go.kr/archives/2020231) gives 9 December as the last day of Unfold X; Naver Map shows the hall closed today; no next exhibition found in searches. 16 December 2026: seoul284.org lists the Christmas market 비밀의 성탄역 2026 for 2026-12-18 to 2026-12-20; newstap.co.kr 340293 and slist.kr 790314: main hall from 12:00, RTO from 11:00, both close 18:00 on 18–19 December and 17:00 on 20 December; entry free, some shows and workshops paid; about 120 teams; hosted by the Ministry of Culture and the Korea Heritage Service, run by KCDF.',
+            title: 'Culture Station Seoul 284: closed between shows',
+            body: "The Christmas market ended on 20 December, and {red:the hall is closed until the next exhibition}; none is announced yet. The red-brick front and the dome are still worth a look from the square. When a show is on, it is usually {red:closed on Mondays}.",
+            since: 'Checked 21 December 2026.',
+            source: 'Opening hours on Naver Map (place 20757885), checked 22 November 2026; on 8 November Naver showed 10:00–18:00. The hours follow each exhibition. 2 December 2026: seoul284.org (Unfold X 2026, 26 November to 9 December, 11:00–19:00, no closing day; no later programme listed) and Naver Map (open 11:00–19:00 through Monday 7 December; closed between exhibitions); free entry per the Yonhap report via koreancenter.or.kr. 15 December 2026: Seoul City media hub (mediahub.seoul.go.kr/archives/2020231) gives 9 December as the last day of Unfold X; Naver Map shows the hall closed today; no next exhibition found in searches. 16 December 2026: seoul284.org lists the Christmas market 비밀의 성탄역 2026 for 2026-12-18 to 2026-12-20; newstap.co.kr 340293 and slist.kr 790314: main hall from 12:00, RTO from 11:00, both close 18:00 on 18–19 December and 17:00 on 20 December; entry free, some shows and workshops paid; about 120 teams; hosted by the Ministry of Culture and the Korea Heritage Service, run by KCDF. 21 December 2026: seoul284.org lists nothing after the market (18–20 December); searches find no next exhibition.',
           },
           {
             icon: '🚫',
@@ -1252,7 +1252,7 @@ export const cities: City[] = [
         seoDescription:
           'The real KPop Demon Hunters filming locations in Seoul on one map: N Seoul Tower, Bukchon, the Naksan wall and COEX, with Lotte World for kids.',
         duration: '2 days',
-        updated: '2026-12-15',
+        updated: '2026-12-21',
         tags: ['👨‍👩‍👧 With kids', '🎬 KPop Demon Hunters'],
         image: 'seoul-with-kids.jpg',
         imageCredit: 'Photo: kallerna · CC BY-SA 4.0',
@@ -1307,11 +1307,11 @@ export const cities: City[] = [
           },
           {
             icon: '🛷',
-            title: "The sledding hill opens on 24 December",
+            title: "The sledding hill opens on 31 December",
             at: 'HUNTR/X',
-            body: "The Ttukseom sledding hill was due on 18 December, but {red:the opening moved to 24 December} because the weather is too warm to make snow; the closing date is not final. Last winter it ran 10:00–17:00 for ₩6,000.",
-            since: 'Checked 15 December 2026.',
-            source: 'News report of 15 December 2026 (Nate news 20261215n01208): the Hangang Park office moved the Ttukseom and Yeouido sledding hills from 18 to 24 December for lack of artificial snow. Hangang Park office notice for 2025–26 (31 Dec–18 Feb, 10–17, ₩6,000). No official end date found for 2026–27.',
+            body: "{red:Too warm to make snow: the Ttukseom sledding hill now opens on 31 December}, a week later than planned, and the date can move again. Then it runs daily to **14 February**, **09:00–17:00**, and to **20:00 on 1–3 January**, for **₩6,000** at any age. {red:The slope closes for grooming for about an hour around midday.} Under 36 months get in free but cannot ride.",
+            since: 'Checked 21 December 2026.',
+            source: '21 December 2026: News1 (news1.kr/local/moi/6393773) and Kyunghyang (khan.co.kr/article/202612211432001): opening moved again from 24 to 31 December, artificial snow about 10% made, finish planned by 30 December; then daily 09:00–17:00 to 14 February, Ttukseom to 20:00 on 1–3 January; ₩6,000, under 36 months free (Kyunghyang); may change again with the weather. Vegan News 418021, 7 December 2026 (Hangang Park office): Ttukseom and Yeouido sledding hills 18 December to 14 February 2027, 09:00–17:00, slope closed 12:00–12:45, ₩6,000 for all ages, under 36 months free entry but no sledding; may change with weather or fine-dust measures. The Hangang Park facility page (probably the 2025–26 season) gives 13:00–14:00 for the grooming break, so the page says only "around midday". News report of 15 December 2026 (Nate news 20261215n01208): opening moved from 18 to 24 December for lack of artificial snow.',
           },
         ],
         guide: {
@@ -3428,7 +3428,7 @@ export const cities: City[] = [
         seoDescription:
           'Easy snow walks and cable cars in Gangwon-do: Seoraksan, the Goblin fir forest at Odaesan, the Balwangsan skywalk, Wondae-ri birch forest, sheep farms and hot springs.',
         duration: 'Day trips, 1–2 days',
-        updated: '2026-12-15',
+        updated: '2026-12-21',
         tags: [{ icon: 'snow', label: 'Snow walks' }, { icon: 'cablecar', label: 'Cable cars' }],
         image: 'gangwon-winter.jpg',
         imageCredit: 'Photo: Sohyeon Bak · CC BY-SA 3.0',
@@ -3467,9 +3467,9 @@ export const cities: City[] = [
             icon: '⏰',
             title: 'Cable cars stop in strong wind',
             at: 'Seorak cable car',
-            body: "All three cable cars **stop in strong wind**, and the Seorak cable car changes its hours day by day. Check the operator's website the day before, and go up in the morning. {red:Heavy snow closed every Seoraksan trail, Biseondae included, from 01:00 on 14 December 2026}, and trails reopen only after safety checks. **Check the Korea National Park Service closure page (knps.or.kr) that morning** before you go.",
-            since: 'Checked 15 December 2026.',
-            source: 'Vegan News (Seoraksan National Park office): all Seoraksan trails closed from 01:00 on 14 December 2026 under a heavy-snow warning, Heullimgol and Heundeulbawi included; KNPS listed 04:00 on 16 December as the planned end, subject to safety checks. Checked 15 December 2026. sorakcablecar.co.kr (about 5 min, round trip only); travel listings for Balwangsan and Samaksan (wind closures, hours disagree between resellers, so none given). Earlier: Seoraksan 2026 fire-season closure (15 Nov–15 Dec, 11 high sections; Sogongwon–Biseondae, Ulsanbawi and Jujeongol open): LG HelloVision news and supple.kr, plus the 2026 national-park closure list on hiking.kworks.co.kr, checked 2 December 2026.',
+            body: "All three cable cars **stop in strong wind**, and the Seorak cable car changes its hours day by day. Check the operator's website the day before, and go up in the morning. Heavy snow closed every Seoraksan trail on 14 December. Since **19 December** part of the park is open again, the **Biseondae** trail up to Daecheongbong among them; {red:other trails, such as Oseam to Bongjeongam and Madeungnyeong to Hangyeryeong, are still closed} until safety checks end. **Check the Korea National Park Service closure page (knps.or.kr) that morning** before you go.",
+            since: 'Checked 21 December 2026.',
+            source: 'Vegan News 425528, 19 December 2026 (Seoraksan National Park office): from 04:00 on 19 December Osaek–Daecheongbong, Biseondae–Huiungak–Jungcheong–Daecheongbong and Baekdamsa–Suryeomdong reopened; Oseam–Bongjeongam, Daeseung Falls–Daeseungnyeong, Madeungnyeong–Hangyeryeong and others stay closed; the 23 December 22:00 shown on the KNPS page is a system entry, not a reopening time. Earlier, Vegan News: all Seoraksan trails closed from 01:00 on 14 December 2026 under a heavy-snow warning, Heullimgol and Heundeulbawi included; KNPS listed 04:00 on 16 December as the planned end, subject to safety checks. Checked 15 December 2026. sorakcablecar.co.kr (about 5 min, round trip only); travel listings for Balwangsan and Samaksan (wind closures, hours disagree between resellers, so none given). Earlier: Seoraksan 2026 fire-season closure (15 Nov–15 Dec, 11 high sections; Sogongwon–Biseondae, Ulsanbawi and Jujeongol open): LG HelloVision news and supple.kr, plus the 2026 national-park closure list on hiking.kworks.co.kr, checked 2 December 2026.',
           },
           {
             icon: '⏰',
