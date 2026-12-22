@@ -40,9 +40,9 @@ export type Post = {
 export const posts: Post[] = [
   {
     id: '2026-12-22-1655',
-    title: 'Sebae: the Korean New Year bow, the money and yut nori',
+    title: 'Sebae in Korea: bow, sebaetdon and yut nori',
     description:
-      'Sebae, the Korean New Year bow: how to do it, what to say, how much sebaetdon kids get now, and the yut nori game families play after.',
+      'Learn sebae, the Korean New Year bow: the steps, the phrase to say, usual sebaetdon amounts and the yut nori game families play after.',
     teaser: 'I always picked my cutest toy as my game piece.',
     icon: 'person_bowing',
     date: '2026-12-22',
@@ -63,11 +63,11 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'In 2027 Seollal falls on Sunday 7 February, and the holiday runs from 6 to 9 February.',
+        text: 'In 2027 Seollal falls on Sunday 7 February, and the holiday runs from 6 to 9 February. The bow happens in the morning, before the [tteokguk](https://koreatravelpath.com/blog/2026-12-13-1834/) (떡국) and the rest of the day.',
       },
       {
         type: 'p',
-        text: 'At our place, relatives came to our home. After the [tteokguk](https://koreatravelpath.com/blog/2026-12-13-1834/) (떡국), the kids lined up in front of the grandparents, then the aunts and uncles. No hanbok for me, just my normal clothes. Then came the money, and after the money, the game.',
+        text: 'At my family home, relatives came in the morning. The kids lined up in front of the grandparents, then the aunts and uncles. No hanbok for me, just my normal clothes. My brother and I ate with the family, got our envelopes and went back to the living room for the game.',
       },
       { type: 'space' },
       { type: 'h', icon: 'person_bowing', text: 'How to do the New Year bow' },
@@ -89,7 +89,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'If a Korean friend invites you home for Seollal, nobody will check which hand is on top. A slow bow and that one phrase will make the grandparents smile.',
+        text: 'If a Korean friend invites you home for Seollal, nobody will check which hand is on top. A slow bow and the phrase will make the grandparents smile. Do not worry if you forget the exact floor position. Stand, bow and say **saehae bok mani badeuseyo** (새해 복 많이 받으세요) politely.',
       },
       { type: 'space' },
       { type: 'h', icon: 'red_envelope', text: 'Sebaetdon: the envelope' },
@@ -108,7 +108,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'The wishes are not always sweet. Many young Koreans dread Seollal for questions like "when are you getting married?", "did you find a job?" or "did you gain weight?". Newspapers write about it every year.',
+        text: 'The wishes are not always sweet. Many young Koreans dread Seollal for questions like "when are you getting married?", "did you find a job?" or "did you gain weight?". These are rude questions, not a visitor etiquette test, so you can give a short answer or change the subject.',
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
@@ -141,7 +141,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'We played with all the relatives after sebae. Sometimes we bet small money, 100 won, just to make it more fun. Everyone clapped and laughed and shouted at the sticks. And I never used the normal pieces. I went to my toys and picked the cutest figure I had as my player.',
+        text: 'My relatives and I played after sebae. Sometimes we bet small money, 100 won, just to make it more fun. Everyone clapped and laughed and shouted at the sticks. I never used the normal pieces. I went to my toys and picked the cutest figure I had as my player.',
       },
       {
         type: 'p',
@@ -1649,7 +1649,7 @@ export const posts: Post[] = [
     teaser: 'Nobody wants to be the princess this year.',
     icon: 'red_paper_lantern',
     date: '2026-12-04',
-    updated: '2026-12-04',
+    updated: '2026-12-22',
     keywords: ['Hanbok', 'JanggeumiHanbok', 'DaeJangGeum', 'Gyeongbokgung', 'HanbokRental', 'KDrama', 'SeoulTravel', 'KoreaTravel'],
     body: [
       {
@@ -1885,11 +1885,11 @@ export const posts: Post[] = [
   {
     id: '2026-12-02-1831',
     title: 'Christmas cake in Korea: why there is no Christmas dinner',
-    description: 'Why Koreans buy a Christmas cake instead of a Christmas dinner: which cake to get, how to pre-order it for less, and the hotel cakes that sell out.',
+    description: 'Christmas cake in Korea: strawberry or ice cream, what to order, typical prices, pre-order timing and the Korean phrase to collect it at the bakery.',
     teaser: 'In Korea, Christmas is about the cake.',
     icon: 'shortcake',
     date: '2026-12-02',
-    updated: '2026-12-14',
+    updated: '2026-12-22',
     keywords: ['ChristmasCake', 'KoreanChristmas', 'ChristmasInKorea', 'StrawberryCake', 'KoreanBakery', 'KoreanDessert', 'SeoulChristmas', 'KoreaTravel'],
     body: [
       {
@@ -1978,6 +1978,25 @@ export const posts: Post[] = [
       {
         type: 'p',
         text: "If you're in Korea at Christmas, just get a strawberry cake from a bakery near your stay and share it on the 24th. You don't need a hotel cake for that.",
+      },
+      { type: 'space' },
+      { type: 'h', text: 'Which cake should you get?', icon: 'shortcake' },
+      {
+        type: 'p',
+        text: 'For a first Christmas in Korea, choose a strawberry and fresh cream cake. It is not too sweet, it is easy to share and it is the one you will see in most bakery windows.',
+      },
+      {
+        type: 'table',
+        head: ['Choice', 'Good for', 'What to expect'],
+        rows: [
+          ['Fresh cream and strawberries', 'One or two people', 'The light, classic Korean Christmas cake'],
+          ['Character ice cream cake', 'A friend or family child', 'A cute box and a freezer run before the party'],
+          ['Hotel cake', 'A special evening', 'Smaller production, premium packaging and a confirmed booking'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Ask for candles with the cake. Many bakeries include them in the box, but a small convenience store sells a pack too.',
       },
       {
         type: 'p',
@@ -2992,7 +3011,7 @@ export const posts: Post[] = [
     teaser: 'The island has two winters.',
     icon: 'tangerine',
     date: '2026-11-23',
-    updated: '2026-12-03',
+    updated: '2026-12-22',
     keywords: ['JejuOlle', 'JejuOlleTrail', 'OlleTrail', 'JejuInWinter', 'Jeju', 'Seogwipo', 'Tangerine', 'KoreaWinter', 'KoreaTravel'],
     body: [
       {
@@ -3067,6 +3086,22 @@ export const posts: Post[] = [
       {
         type: 'p',
         text: "The official info desks at Namwon Port (08:30 to 17:00) and the Tourist Center (08:30 to 17:30) close for lunch from 12:00 to 13:00, and {red:on the day of Seollal and Chuseok}.",
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'compass', text: 'Which route is right for you?' },
+      {
+        type: 'table',
+        head: ['You want', 'Pick', 'Why'],
+        rows: [
+          ['The easiest first walk', 'Route 6', 'Shortest option, gentle distance and an easy finish in Seogwipo'],
+          ['Sea views and cliff paths', 'Route 7', 'The best coastal finish, with the bus terminal close at the end'],
+          ['A quieter village walk', 'Route 5', 'Port views, orchards and the Wimi camellia grove'],
+          ['A full route day', 'Routes 5-6-7', 'Start early and stay overnight in Seogwipo for two or three days'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'For a first winter visit, choose route 6 or 7. Route 5 is more enjoyable if you have the whole day and want the orchard and village scenery.',
       },
       { type: 'space' },
       { type: 'h', icon: 'passport_control', text: 'Passport, safety and your bag' },
@@ -3298,7 +3333,7 @@ export const posts: Post[] = [
     teaser: 'The last bus leaves before the garden closes.',
     icon: 'sparkles',
     date: '2026-11-20',
-    updated: '2026-12-03',
+    updated: '2026-12-22',
     keywords: ['GardenOfMorningCalm', 'LightingFestival', 'Gapyeong', 'KoreaWinter', 'WinterLights', 'DayTripFromSeoul', 'NamiIsland', 'Cheongpyeong', 'KoreaTravel'],
     body: [
       {
@@ -3308,6 +3343,16 @@ export const posts: Post[] = [
       {
         type: 'p',
         text: "I went there with my ex-girlfriend. You see couples everywhere, because it's a popular date place in winter. Walking slowly under the lights in the cold air, holding hands, was really nice, and we took a lot of photos.",
+      },
+      {
+        type: 'table',
+        head: ['Your plan', 'Worth it?', 'Choose this instead'],
+        rows: [
+          ['Only the garden, no other stop', 'Maybe not', 'Choose a Seoul light event if travel time matters'],
+          ['Nami Island plus the garden', 'Yes', 'Leave Nami by mid-afternoon and arrive before dusk'],
+          ['A warm indoor evening', 'No', 'Stay in Seoul or pick a palace and museum plan'],
+          ['A romantic winter evening', 'Yes', 'Dress for wind and leave before the last bus'],
+        ],
       },
       {
         type: 'p',
@@ -3774,7 +3819,7 @@ export const posts: Post[] = [
     teaser: 'You call when the flakes come.',
     icon: 'snowflake',
     date: '2026-11-17',
-    updated: '2026-12-14',
+    updated: '2026-12-22',
     keywords: ['FirstSnow', 'FirstSnowMeaning', 'KoreanRomance', 'KoreanCulture', 'LearnKorean', 'KDrama', 'Goblin', 'SeoulWinter'],
     body: [
       {
@@ -3853,6 +3898,20 @@ export const posts: Post[] = [
       {
         type: 'p',
         text: '**cheonnun wasseo (첫눈 왔어)** is the message everyone sends. You can send it to a friend, your mum or a crush.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'thermometer', text: 'How to know whether it counts' },
+      {
+        type: 'p',
+        text: 'Korea counts the first snow by observation, not by accumulation. A few flakes in the air can count as the first snow even if the pavement stays dry.',
+      },
+      {
+        type: 'p',
+        text: 'For a trip, check the Seoul weather forecast and warnings the day before. Snow may move from west to east or arrive after dark, so look outside more than once. The official observation is made at the weather station in Jongno; snow at the airport or on a mountain a few hours away does not always mean the same moment in central Seoul.',
+      },
+      {
+        type: 'p',
+        text: 'If the forecast is close, keep the evening free. That matters more than waiting for a promise to happen exactly at midnight. A café window or a riverside stop is an easy place to watch.',
       },
       {
         type: 'p',
@@ -6693,12 +6752,12 @@ export const posts: Post[] = [
   },
   {
     id: '2026-10-30-0845',
-    title: 'Is Nami Island a country? Its passport, money and flag explained',
-    description: 'In 2006 a tourist island east of Seoul declared "cultural independence" from South Korea. It still issues its own passports and currency.',
+    title: 'Nami Island country: passport, money and flag explained',
+    description: 'Nami Island calls itself a republic: buy the entry visa, see its flag and currency, find General Nami’s cenotaph and plan the ferry from Seoul.',
     teaser: 'It has its own flag, its own money, and a passport you can actually buy.',
     icon: 'passport_control',
     date: '2026-10-30',
-    updated: '2026-12-03',
+    updated: '2026-12-22',
     keywords: ['KoreaTravel', 'NamiIsland', 'Naminara', 'Gapyeong', 'Micronation', 'WinterSonata', 'KoreaHistory'],
     body: [
       {
@@ -6771,17 +6830,31 @@ export const posts: Post[] = [
         type: 'p',
         text: "It isn't a real country. It's a theme the island has kept up for almost twenty years, and I think that's what makes it fun.",
       },
+      { type: 'h', text: 'How to try the country theme', icon: 'passport_control' },
+      {
+        type: 'p',
+        text: 'Take the ferry across to Nami Island and keep the ferry ticket: it doubles as the island’s entry visa. You do not need a passport or Korean currency for the role-play.',
+      },
+      {
+        type: 'list',
+        items: [
+          'Look for the Naminara flag beside the South Korean flag at the pier.',
+          'Ask whether an official Nami souvenir passport is available at the information desk; stock can change.',
+          'Exchange won for souvenir Nami currency only if you want the experience. It has no value outside the island.',
+          'Return to the pier before the last ferry, especially on a winter or rainy day.',
+        ],
+      },
     ],
   },
   {
     id: '2026-10-30-0542',
-    title: 'What the stickers on Korean restaurant doors mean',
+    title: 'Korean restaurant stickers: blue, red and Michelin',
     description:
-      'The blue ribbon, the red ribbon and the 100-year shop sign: who hands each one out, what it really tells you, and which one to trust when you are hungry.',
+      'Learn what blue ribbon, red ribbon, Michelin, nopo and 100-year shop stickers mean in Korea, and how to use them to choose a restaurant.',
     teaser: 'Not every sticker on the door means the same thing.',
     icon: 'ribbon',
     date: '2026-10-30',
-    updated: '2026-12-03',
+    updated: '2026-12-22',
     keywords: ['KoreaTravel', 'BlueRibbon', 'RedRibbon', 'Baengnyeongage', 'KoreanFood', 'RestaurantGuide', 'Michelin', 'Nopo'],
     body: [
       {
@@ -6797,6 +6870,17 @@ export const posts: Post[] = [
         src: 'ribbon-stickers-2025.webp',
         alt: 'A blue Blue Ribbon Survey 2025 sticker next to a red Red Ribbon by Blue Ribbon Survey and Coca-Cola 2025 sticker',
         caption: 'Two stickers side by side. Left: beullu ribon seobei 2025 surok (블루리본서베이 2025 수록), "listed in the 2025 edition". Right: 코카-koka-kolla-wa eoullineun matjip (콜라와 어울리는 맛집), "a restaurant that goes with Coca-Cola".',
+      },
+      {
+        type: 'table',
+        head: ['Sticker', 'Who gives it', 'What it tells you'],
+        rows: [
+          ['Blue Ribbon', 'Blue Ribbon Survey', 'A private restaurant guide included it'],
+          ['Red Ribbon', 'A campaign with Coca-Cola', 'The restaurant joined a promotion'],
+          ['Baengnyeon gage', 'Korean government', 'The shop has operated for 30 years or more'],
+          ['Michelin star', 'Michelin inspectors', 'An inspector rated the restaurant in a guide'],
+          ['No sticker', 'Nobody', 'No award or guide record, not necessarily a bad restaurant'],
+        ],
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'h', text: 'Blue ribbons', icon: 'blue_circle' },
@@ -7739,12 +7823,22 @@ export const posts: Post[] = [
     teaser: 'Which one is your best pick?',
     icon: 'house_with_garden',
     date: '2026-10-24',
-    updated: '2026-12-03',
+    updated: '2026-12-22',
     keywords: ['KoreaTravel', 'Hanok', 'Bukchon', 'Ikseondong', 'Insadong', 'Seoul'],
     body: [
       {
         type: 'p',
         text: 'Ask five people for a hanok neighbourhood in Seoul and you will get five answers. The traditional house, hanok, shows up in more than one place, and each place has a different mood.',
+      },
+      {
+        type: 'table',
+        head: ['You want', 'Go to', 'Good to know'],
+        rows: [
+          ['The famous tiled-roof photo', 'Bukchon', 'People live there; keep quiet and respect restricted lane hours'],
+          ['Cafés and small restaurants', 'Ikseon-dong', 'Best after lunch or at night; weekends are crowded'],
+          ['Tea houses, crafts and gifts', 'Insadong', 'It is a busy shopping street, not just a hanok village'],
+          ['To step inside furnished houses', 'Namsangol', 'Free, calm and easiest for a first visit'],
+        ],
       },
       {
         type: 'p',
