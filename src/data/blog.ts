@@ -39,6 +39,139 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: '2026-12-22-1655',
+    title: 'Sebae: the Korean New Year bow, the money and yut nori',
+    description:
+      'Sebae, the Korean New Year bow: how to do it, what to say, how much sebaetdon kids get now, and the yut nori game families play after.',
+    teaser: 'I always picked my cutest toy as my game piece.',
+    icon: 'person_bowing',
+    date: '2026-12-22',
+    updated: '2026-12-22',
+    keywords: ['Sebae', 'KoreanNewYearBow', 'Sebaetdon', 'YutNori', 'Seollal', 'LunarNewYear', 'KoreanCulture', 'KoreaTravel'],
+    body: [
+      {
+        type: 'img',
+        src: 'sebae-kids-hanbok.jpg',
+        alt: 'Small children in colourful hanbok kneeling and bowing deeply on a play mat',
+        caption: 'Children in hanbok doing sebae, the New Year bow.',
+        href: 'https://commons.wikimedia.org/wiki/File:Sebae1.jpg',
+        credit: { author: 'snoopdrew', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: '**Sebae** (세배) is the deep bow that children and younger family members make to their elders on the morning of **Seollal** (설날), the Lunar New Year. You get down on your knees and touch your head to your hands. The grown-ups answer with good wishes and an envelope of money.',
+      },
+      {
+        type: 'p',
+        text: 'In 2027 Seollal falls on Sunday 7 February, and the holiday runs from 6 to 9 February.',
+      },
+      {
+        type: 'p',
+        text: 'At our place, relatives came to our home. After the [tteokguk](https://koreatravelpath.com/blog/2026-12-13-1834/) (떡국), the kids lined up in front of the grandparents, then the aunts and uncles. No hanbok for me, just my normal clothes. Then came the money, and after the money, the game.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'person_bowing', text: 'How to do the New Year bow' },
+      {
+        type: 'p',
+        text: 'Put one hand over the other. Men put the **left hand on top**, women the **right hand on top**. Lift your hands up to eye level, then bend down and put them on the floor.',
+      },
+      {
+        type: 'list',
+        items: [
+          'Kneel on your left knee first, then your right, and sit back on your heels.',
+          'Bend forward until your forehead almost touches the back of your hands.',
+          'Stay there for a second, then stand up and give a small nod.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Strictly speaking, you bow in silence and the elder speaks first, with **deokdam** (덕담), wishes for the new year. In real life almost every kid says **saehae bok mani badeuseyo** (새해 복 많이 받으세요), "receive a lot of luck in the new year", while bowing. I did too.',
+      },
+      {
+        type: 'p',
+        text: 'If a Korean friend invites you home for Seollal, nobody will check which hand is on top. A slow bow and that one phrase will make the grandparents smile.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'red_envelope', text: 'Sebaetdon: the envelope' },
+      {
+        type: 'p',
+        text: 'The New Year money is **sebaetdon** (세뱃돈). You take the envelope with both hands, never one. Korean news this year put the usual amounts roughly like this:',
+      },
+      {
+        type: 'table',
+        head: ['Age', 'Usual sebaetdon (세뱃돈)'],
+        rows: [
+          ['Before school', '₩10,000 to ₩30,000'],
+          ['Primary school', '₩30,000 to ₩50,000'],
+          ['Middle and high school', '₩50,000 to ₩100,000'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'The wishes are not always sweet. Many young Koreans dread Seollal for questions like "when are you getting married?", "did you find a job?" or "did you gain weight?". Newspapers write about it every year.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'game_die', text: 'Yut nori: the game after the bow' },
+      {
+        type: 'img',
+        src: 'yut-nori-sticks-flying.jpg',
+        alt: 'Four wooden sticks flying through the air above women in hanbok kneeling by a small wooden game board',
+        caption: 'Yut sticks in the air at the National Folk Museum of Korea on Seollal.',
+        href: 'https://commons.wikimedia.org/wiki/File:Korea_2013_Seollal_10.jpg',
+        credit: { author: 'Korea.net / Jeon Han', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: '**Yut nori** (윷놀이) is the Seollal board game. You throw four wooden sticks, flat on one side and round on the other, and count how many land flat side up. That tells you how far your piece moves:',
+      },
+      {
+        type: 'list',
+        items: [
+          'one flat side up: **do** (도), pig, 1 step',
+          'two: **gae** (개), dog, 2 steps',
+          'three: **geol** (걸), sheep, 3 steps',
+          'four: **yut** (윷), cow, 4 steps',
+          'none, all round side up: **mo** (모), horse, 5 steps',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Each team has four pieces, **mal** (말), on a board of 29 spots, and the first team to bring all four home wins. Throw yut or mo and you throw again. Land on the other team\'s piece and it goes back to the start, and you throw again. Land on your own piece and you carry it along, **eopgi** (업기), "piggyback". Small rules change from family to family, so agree on them before the first throw.',
+      },
+      {
+        type: 'p',
+        text: 'We played with all the relatives after sebae. Sometimes we bet small money, 100 won, just to make it more fun. Everyone clapped and laughed and shouted at the sticks. And I never used the normal pieces. I went to my toys and picked the cutest figure I had as my player.',
+      },
+      {
+        type: 'p',
+        text: 'Funny detail for 2027: geol, the three-step throw, is the sheep, and 2027 is the [Year of the Sheep](https://koreatravelpath.com/blog/2026-12-18-1752/).',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'red_paper_lantern', text: 'Where to play it on a Seollal trip' },
+      {
+        type: 'img',
+        src: 'yut-nori-folk-museum-visitors.jpg',
+        alt: 'Visitors in winter coats and girls in hanbok gathered around yut sticks on a straw mat in a palace courtyard',
+        caption: 'Visitors watching a yut nori throw at the National Folk Museum of Korea.',
+        href: 'https://commons.wikimedia.org/wiki/File:Korea_2013_Seollal_13.jpg',
+        credit: { author: 'Korea.net / Jeon Han', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', via: 'Wikimedia Commons' },
+      },
+      {
+        type: 'p',
+        text: 'You do not need a Korean family. Over Seollal, museums and old houses in Seoul set out traditional games for anyone who walks in. For Seollal 2026, **Unhyeongung** (운현궁) had yut nori, arrow throwing and archery, and the **Seoul Museum of History** (서울역사박물관) had folk games from Korea and other countries. **Namsangol Hanok Village** (남산골한옥마을) holds a Seollal festival every year, and the **National Folk Museum of Korea** (국립민속박물관) in the photos above has played yut nori with visitors before.',
+      },
+      {
+        type: 'p',
+        text: 'The 2027 programmes are not out yet, so check those sites in the week before the holiday. It is a nice way to spend a day when many small shops and restaurants are closed.',
+      },
+      {
+        type: 'p',
+        text: 'I have not thrown yut sticks in years. When I call my parents this Seollal, I want to ask if that box of toys is still somewhere in the house.',
+      },
+    ],
+  },
+  {
     id: '2026-12-20-1815',
     title: 'Daeboreum in Korea: nuts, five-grain rice and moon fires',
     description:
