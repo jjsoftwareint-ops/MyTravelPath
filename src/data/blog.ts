@@ -309,16 +309,13 @@ export const posts: Post[] = [
     teaser: 'In Korea, your animal tells people your age.',
     icon: 'ewe',
     date: '2026-12-18',
-    updated: '2026-12-18',
+    updated: '2026-12-22',
     keywords: ['YearOfTheSheep', 'KoreanZodiac', 'Tti', 'Seollal', 'LunarNewYear', 'KoreanCulture', 'Gyeongju', 'KoreaTravel'],
     body: [
       {
-        type: 'img',
-        src: 'zodiac-sheep-feeding.jpg',
-        alt: 'A woolly sheep drinking from a small blue cup held out by a visitor at a farm',
-        caption: 'Feeding a sheep at a farm in Korea.',
-        href: 'https://commons.wikimedia.org/wiki/File:Feeding_the_sheep_in_the_farm.jpg',
-        credit: { author: 'Pauloleong2002', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', via: 'Wikimedia Commons' },
+        type: 'photo',
+        src: 'zodiac-sheep-own.jpg',
+        alt: 'Two woolly sheep with brown faces and yellow ear tags at a wooden fence in a sunny sandy pen',
       },
       {
         type: 'p',
