@@ -314,8 +314,8 @@ export const posts: Post[] = [
     body: [
       {
         type: 'photo',
-        src: 'zodiac-sheep-own.jpg',
-        alt: 'Two woolly sheep with brown faces and yellow ear tags at a wooden fence in a sunny sandy pen',
+        src: 'zodiac-sheep-closeup-own.jpg',
+        alt: 'A fluffy white sheep with a yellow ear tag looking up from a wooden pen',
       },
       {
         type: 'p',
@@ -433,6 +433,29 @@ export const posts: Post[] = [
         text: 'The hour you were born has an animal too. My [saju café post](https://koreatravelpath.com/blog/2026-11-16-1634/) explains how fortune tellers read it.',
       },
       { type: 'route', cityId: 'seoul', pathId: 'seoul-palaces', text: 'Our palace walk ends at the National Folk Museum, right by the zodiac circle' },
+      {
+        type: 'p',
+        text: 'If you would rather meet a real sheep, go to the **Daegwallyeong sheep farm** in Gangwon-do. A path of about 1.2 km goes round the fence, and the sheep graze on the green hills right beside it.',
+      },
+      {
+        type: 'photo',
+        src: 'sheep-farm-hills-own.jpg',
+        alt: 'White sheep and lambs grazing on a green hillside behind a wire fence, with bare trees and more sheep further up',
+      },
+      {
+        type: 'p',
+        text: 'I went on a sunny day, got a little basket of hay and fed them over the fence. They push their whole nose into the basket.',
+      },
+      {
+        type: 'photo',
+        src: 'sheep-farm-feeding-own.jpg',
+        alt: 'A man in a blue jacket feeding hay from a wicker basket to a white sheep over a wooden fence, with families and more sheep behind',
+      },
+      {
+        type: 'p',
+        text: 'In winter the sheep stay mostly in the barn, and you can still feed them hay there.',
+      },
+      { type: 'route', cityId: 'gangwon-do', pathId: 'winter-trekking', text: 'The sheep farm is on our Gangwon winter map, near the Balwangsan cable car' },
       {
         type: 'p',
         text: 'On Seollal I will call my parents and say **saehae bok mani badeuseyo** (새해 복 많이 받으세요), like every year. This time it is the year of the sheep.',
