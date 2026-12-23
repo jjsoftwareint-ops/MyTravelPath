@@ -56,7 +56,8 @@ Site URL: https://koreatravelpath.com/
 
 Google Tag Manager container `GTM-5MXXMQJ7` loads configured Google Analytics
 and measurement tags. Google Consent Mode v2 in `index.html` denies analytics
-and ad storage by default until Google's consent message returns a choice.
+and ad storage by default for visitors from the EEA, UK and Switzerland
+until Google's consent message returns a choice; elsewhere it is granted.
 Page views and visitor countries are also counted with
 [GoatCounter](https://www.goatcounter.com), which is free for personal sites
 and sets no cookies, so it needs no consent. To turn it on:

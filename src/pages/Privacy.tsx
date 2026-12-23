@@ -68,11 +68,13 @@ export default function Privacy() {
         </p>
         <p>
           Google Tag Manager (container GTM-5MXXMQJ7) may load Google Analytics
-          and other configured measurement tools. Analytics, advertising,
-          personalised advertising and related storage are denied by default
-          until a consent choice is made through Google's consent message.
-          Visitors can accept or manage those choices where the message is
-          shown, and can change or withdraw consent later. Where consent is
+          and other configured measurement tools. For visitors from the
+          European Economic Area, the United Kingdom and Switzerland,
+          analytics, advertising, personalised advertising and related storage
+          are denied by default until a consent choice is made through
+          Google's consent message. Visitors there can accept or manage those
+          choices where the message is shown, and can change or withdraw
+          consent later. Where consent is
           denied, Google measurement and advertising storage is limited or
           disabled. Google may still process the limited technical data needed
           to deliver and secure the site, under the{" "}

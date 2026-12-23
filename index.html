@@ -17,7 +17,9 @@
     <meta name="apple-mobile-web-app-title" content="Travel Path" />
     <!-- Pinterest domain claim (business account, 15 Nov 2026) -->
     <meta name="p:domain_verify" content="48d832def822afcbcf140bec42ba15e5"/>
-    <!-- Google Consent Mode V2: default denied until Google CMP returns a choice. -->
+    <!-- Google Consent Mode V2: visitors from the EEA, UK and Switzerland start
+         denied until Google's consent message returns a choice; everyone else
+         starts granted. The region-specific default wins where it matches. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){ window.dataLayer.push(arguments); }
@@ -29,7 +31,19 @@
         functionality_storage: 'granted',
         personalization_storage: 'denied',
         security_storage: 'granted',
-        wait_for_update: 500
+        wait_for_update: 500,
+        region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR',
+                 'HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK',
+                 'SI','ES','SE','IS','LI','NO','GB','CH']
+      });
+      gtag('consent', 'default', {
+        analytics_storage: 'granted',
+        ad_storage: 'granted',
+        ad_user_data: 'granted',
+        ad_personalization: 'granted',
+        functionality_storage: 'granted',
+        personalization_storage: 'granted',
+        security_storage: 'granted'
       });
       gtag('set', 'ads_data_redaction', true);
     </script>
