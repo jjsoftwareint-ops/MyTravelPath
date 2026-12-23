@@ -4129,7 +4129,7 @@ export const cities: City[] = [
         seoDescription:
           "Gunsan's 1930s old town on foot: the customs house, Hirotsu house, Choweon Photo Studio and Dongguksa, plus Gyeongam-dong railway village, Eunpa Lake and the Gogunsan islands.",
         duration: '1–2 days',
-        updated: '2026-12-12',
+        updated: '2026-12-23',
         tags: [{ icon: 'village', label: 'Old town' }, '🏝️ Islands'],
         whyVisit: [
           "Gunsan's old port streets still have their bank halls, a red-brick customs house and Japanese-style houses, so a walk here feels like **stepping back into the 1930s**.",
@@ -4179,6 +4179,7 @@ export const cities: City[] = [
           ],
           tips: [
             "🚇 ITX-Saemaeul or Mugunghwa from **Yongsan Station** to **Gunsan Station** (21,600 won by ITX), or express bus from Seoul to **Gunsan Express Bus Terminal**, which is closer to the old town.",
+            "🚆 The slow, scenic way: the **West Sea Gold Train** (서해금빛열차), a Korail tourist train, runs once a day from **Yongsan Station** to **Gunsan Station** in about three hours, out in the morning and back in the afternoon, {red:usually not on Tuesdays and Wednesdays}. A seat costs about the same as the ITX, and a private room with a heated ondol floor is 40,000 won extra. Food and drinks are allowed on board, beer too, so bring a picnic. Seats open a month ahead; more in [our tourist train guide](https://koreatravelpath.com/blog/2026-11-07-2106/).",
             "🚌 City bus 99 runs out to Munyeodo, Seonyudo and Jangjado about once an hour; check the next one on Naver Map, or take a taxi.",
             "🍜 Eat along the way: the restaurant and bakery pins are places from four travel videos, with their Kakao Map rating on each. Bean-sprout soup for breakfast and jjamppong for lunch are Gunsan classics.",
             "🌾 Come from March to mid-June to see the green barley fields at the Okdo crossroads on the way to the sea wall.",

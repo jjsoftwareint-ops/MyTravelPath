@@ -5204,7 +5204,7 @@ export const posts: Post[] = [
     teaser: 'Take your shoes off, this train has a heated floor.',
     icon: 'hot_springs',
     date: '2026-11-07',
-    updated: '2026-12-03',
+    updated: '2026-12-23',
     keywords: ['KoreaTravel', 'KoreaTrain', 'KoreaTouristTrain', 'GoldTrain', 'VTrain', 'STrain', 'DMZTrain', 'Ondol', 'Korail', 'ScenicTrain'],
     body: [
       {
@@ -5255,7 +5255,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "If I took one, it would be this train with my bestie, for the heated floor. A warm floor, snacks and fields going by sounds really nice to me.",
+        text: "If I took one, it would be this train with my bestie, for the heated floor. Because it is a tourist train, you can eat and drink on board, beer too, so I would pack a picnic. A warm floor, snacks, a cold beer and fields going by sounds really nice to me.",
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
