@@ -3,7 +3,7 @@ import Layout from "../components/Layout";
 import { usePageMeta } from "../seo";
 import { CONTACT_EMAIL } from "./Contact";
 
-const UPDATED = "5 November 2026";
+const UPDATED = "23 December 2026";
 
 // Privacy policy covering hosting, analytics, embedded maps and
 // advertising (Google AdSense). Update UPDATED when the text changes.
@@ -63,6 +63,21 @@ export default function Privacy() {
             rel="noreferrer"
           >
             GoatCounter privacy policy
+          </a>
+          .
+        </p>
+        <p>
+          Google Tag Manager (container GTM-5MXXMQJ7) may load Google Analytics
+          and other configured measurement tools. Those tools can use cookies
+          or similar identifiers and process IP and usage data for aggregated
+          reporting under the{" "}
+          <a
+            className="link"
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Google privacy policy
           </a>
           .
         </p>

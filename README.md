@@ -54,7 +54,8 @@ Site URL: https://koreatravelpath.com/
 
 ## Analytics
 
-Page views and visitor countries are counted with
+Google Tag Manager container `GTM-5MXXMQJ7` loads configured Google Analytics
+and measurement tags. Page views and visitor countries are also counted with
 [GoatCounter](https://www.goatcounter.com), which is free for personal sites
 and sets no cookies, so no consent banner is needed. To turn it on:
 
