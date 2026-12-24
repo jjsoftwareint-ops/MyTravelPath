@@ -16,6 +16,7 @@ import Layout from "../components/Layout";
 import MapOverlay from "../components/MapOverlay";
 import MoreWalks from "../components/MoreWalks";
 import ShareLink from "../components/ShareLink";
+import { track } from "../events";
 import SocialLinks from "../components/SocialLinks";
 import Tags from "../components/Tags";
 import { findCity, findPath, hasMap, mapEmbedUrl } from "../data/travel";
@@ -60,6 +61,12 @@ export default function PathDetail() {
   // My Map full screen instead of opening a new tab.
   const [mapOpen, setMapOpen] = useState(false);
   const closeMap = useCallback(() => setMapOpen(false), []);
+  // Every way to the map counts as "map-open" (src/events.ts): the preview, the full-screen button, Google Maps.
+  const countMap = () => track("map-open", `${cityId}/${pathId}`);
+  const openMap = () => {
+    countMap();
+    setMapOpen(true);
+  };
   // A place name in "The Locations" opens its Google Images in a popup (the search words, or null).
   // Outside links in the guide (src/framing.ts) open in the same popup.
   const [popup, setPopup] = useState<PopupPage | null>(null);
@@ -277,7 +284,7 @@ export default function PathDetail() {
                 type="button"
                 className="map-cover"
                 aria-label={`Open the ${path.name} map full screen`}
-                onClick={() => setMapOpen(true)}
+                onClick={openMap}
               >
                 <span>Tap to open the full map</span>
               </button>
@@ -310,6 +317,7 @@ export default function PathDetail() {
                   {tipHidden ? (
                     <a
                       href={path.mapUrl}
+                      onClick={countMap}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="cta"
@@ -324,7 +332,10 @@ export default function PathDetail() {
                     <button
                       type="button"
                       className="cta"
-                      onClick={() => setTipOpen(true)}
+                      onClick={() => {
+                        countMap();
+                        setTipOpen(true);
+                      }}
                     >
                       To follow the path
                       <IoFootstepsSharp
@@ -337,7 +348,7 @@ export default function PathDetail() {
                     <button
                       type="button"
                       className="cta secondary"
-                      onClick={() => setMapOpen(true)}
+                      onClick={openMap}
                     >
                       To the point
                       <FaBus className="cta-icon" aria-hidden="true" />
@@ -347,6 +358,7 @@ export default function PathDetail() {
                   ) : (
                     <a
                       href={browserUrl(path.mapUrl)}
+                      onClick={countMap}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="cta secondary"
@@ -361,6 +373,7 @@ export default function PathDetail() {
               ) : (
                 <a
                   href={path.mapUrl}
+                  onClick={countMap}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="cta"

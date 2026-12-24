@@ -1,5 +1,7 @@
-import { useEffect } from 'react'
-import { useLocation } from 'react-router-dom'
+import { useEffect, useRef } from 'react'
+import { useLocation, useNavigationType } from 'react-router-dom'
+import { findPath } from '../data/travel'
+import { track } from '../events'
 
 // GoatCounter site code: the part before ".goatcounter.com" that you choose
 // at https://www.goatcounter.com/signup. Leave empty to disable tracking.
@@ -65,6 +67,17 @@ function isReturningToday(): boolean {
 // Trailing slashes are dropped so /seoul/ and /seoul count as the same page.
 export default function Analytics() {
   const { pathname } = useLocation()
+  const moved = useNavigationType()
+
+  // From a blog post to a route page by a tap (not the back button): does the blog lead people to the maps?
+  const last = useRef(pathname)
+  useEffect(() => {
+    const from = last.current
+    last.current = pathname
+    const [, city, path] = pathname.split('/')
+    if (moved === 'PUSH' && /^\/blog\/[^/]+/.test(from) && findPath(city, path))
+      track('blog-to-path', `${from.split('/')[2]} > ${city}/${path}`)
+  }, [pathname, moved])
 
   useEffect(() => {
     if (!GOATCOUNTER_SITE || import.meta.env.DEV) return

@@ -12,6 +12,7 @@ import SocialLinks from "../components/SocialLinks";
 import VisitorCount from "../components/VisitorCount";
 import WeekCard from "../components/WeekCard";
 import PathSearch from "../components/PathSearch";
+import MoneyCalc from "../components/MoneyCalc";
 import InstallButton from "../components/InstallButton";
 import WeatherStrip, { useWeather, weatherDays } from "../components/WeatherStrip";
 import { cities, hasMap } from "../data/travel";
@@ -100,6 +101,9 @@ export default function Home() {
       </p>
 
       <PathSearch />
+
+      {/* A basic money calculator (your currency to won) right below the search (user, 2026-12-24). */}
+      <MoneyCalc />
 
       <WeekCard />
 
@@ -221,6 +225,11 @@ export default function Home() {
           KST. Weather icons: <a href="https://openmoji.org">OpenMoji</a> (CC BY-SA 4.0).
         </p>
       )}
+      {/* The money calculator's rate source; its free terms ask for a link (the rate line under the calculator was
+          removed at the user's wish, 2026-12-23). */}
+      <p className="weather-credit">
+        Exchange rates: <a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a>, updated once a day.
+      </p>
 
       <section className="home-about" aria-labelledby="home-about-title">
         <h2 id="home-about-title" className="new-posts-label">About me</h2>

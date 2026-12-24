@@ -9,6 +9,7 @@ import { stepsBackSkipping } from '../historyTrail'
 import BlogThemePicker from './BlogThemePicker'
 import VisitPet, { PetCounter } from './VisitPet'
 import SiteNav from './SiteNav'
+import { askAgain, useConsent } from '../consent'
 
 type Props = {
   title: string
@@ -60,6 +61,7 @@ export default function Layout({ title, titleImage, subtitle, backTo: backToProp
     }
   }
   // Publish the header's height as --header-h so sticky rows in the list sit right under it.
+  const consent = useConsent()
   const headerRef = useRef<HTMLElement>(null)
   useEffect(() => {
     const el = headerRef.current
@@ -130,6 +132,15 @@ export default function Layout({ title, titleImage, subtitle, backTo: backToProp
         <a href={dashboardUrl} target="_blank" rel="noreferrer">
           Visitors
         </a>
+        {/* Only for visitors who were asked (Europe): change the analytics answer. */}
+        {consent !== 'hidden' && (
+          <>
+            <span aria-hidden="true">·</span>
+            <button type="button" className="footer-button" onClick={askAgain}>
+              Cookies
+            </button>
+          </>
+        )}
       </footer>
     </div>
   )

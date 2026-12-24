@@ -1,8 +1,9 @@
-import { useId, useMemo, useRef, useState, type KeyboardEvent } from 'react'
+import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { FaMagnifyingGlass } from 'react-icons/fa6'
 import { cities, hasMap } from '../data/travel'
 import PathName from './PathName'
+import { searchWords, track } from '../events'
 
 // Spaces, hyphens, apostrophes and # do not count, so "cable car" finds #SeaCableCar and "ikseon dong" Ikseon-dong.
 const norm = (s: string) => s.toLowerCase().replace(/[\s\-'’#]/g, '')
@@ -66,7 +67,21 @@ export default function PathSearch() {
   const options = useMemo(() => search(query), [query])
   const showList = open && query.trim() !== ''
 
+  // Two seconds without typing on a search that finds nothing: count it once, an idea for a new path.
+  const missed = useRef(new Set<string>())
+  useEffect(() => {
+    if (!query.trim() || options.length > 0) return
+    const timer = setTimeout(() => {
+      const words = searchWords(query)
+      if (!words || missed.current.has(words)) return
+      missed.current.add(words)
+      track('search-none', words)
+    }, 2000)
+    return () => clearTimeout(timer)
+  }, [query, options])
+
   const pick = (h: Hit) => {
+    track('search-pick', h.entry.href)
     setQuery('')
     setOpen(false)
     input.current?.blur()

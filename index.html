@@ -46,6 +46,11 @@
         security_storage: 'granted'
       });
       gtag('set', 'ads_data_redaction', true);
+      // The visitor's saved answer to our own analytics question (src/consent.ts).
+      try {
+        var c = localStorage.getItem('analyticsConsent');
+        if (c === 'granted' || c === 'denied') gtag('consent', 'update', { analytics_storage: c });
+      } catch (e) {}
     </script>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

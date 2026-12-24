@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { IoCheckmark, IoShareOutline } from "react-icons/io5";
+import { track } from "../events";
 
 // "Share this path": the system share sheet on phones (Web Share API), a copied
 // link elsewhere. Each path has its own hash URL, so the link lands on the path.
@@ -20,6 +21,7 @@ export default function ShareLink({ title, text, compact = false }: { title: str
         // Some apps glue text and url together with no separator, so the text ends
         // in a space; apps that put the url on its own line just ignore it.
         await navigator.share({ title, text: `${message} `, url });
+        track("share", window.location.pathname);
         return;
       } catch {
         /* user cancelled the sheet */
@@ -28,6 +30,7 @@ export default function ShareLink({ title, text, compact = false }: { title: str
     try {
       await navigator.clipboard.writeText(url);
       setCopied(true);
+      track("share", window.location.pathname);
     } catch {
       /* clipboard blocked: nothing else to do */
     }

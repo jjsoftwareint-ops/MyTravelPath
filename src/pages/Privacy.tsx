@@ -67,14 +67,23 @@ export default function Privacy() {
           .
         </p>
         <p>
+          The site also counts a few actions: opening a map, saving a path,
+          sharing a page, going from a blog post to a route, the path you pick
+          in the search and searches that find nothing (at most the first
+          three words). Please do not type personal details into the search
+          box. These counts carry no name.
+        </p>
+        <p>
           Google Tag Manager (container GTM-5MXXMQJ7) may load Google Analytics
           and other configured measurement tools. For visitors from the
           European Economic Area, the United Kingdom and Switzerland,
           analytics, advertising, personalised advertising and related storage
-          are denied by default until a consent choice is made through
-          Google's consent message. Visitors there can accept or manage those
-          choices where the message is shown, and can change or withdraw
-          consent later. Where consent is
+          are denied by default. This site asks visitors there whether Google
+          Analytics may set its cookies, and it does so only after you tap
+          “Accept”. Your answer is kept in your browser's local storage, and
+          you can change it at any time with the “Cookies” link in the footer.
+          Whether you are asked depends on your browser's time zone. Where
+          consent is
           denied, Google measurement and advertising storage is limited or
           disabled. Google may still process the limited technical data needed
           to deliver and secure the site, under the{" "}

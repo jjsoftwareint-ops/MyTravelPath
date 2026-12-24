@@ -3364,3 +3364,125 @@ button.cta {
   line-height: 1.4;
   color: var(--muted);
 }
+
+/* Money calculator below the home search (src/components/MoneyCalc.tsx): your currency on one side, won on the
+   other, a swap button between. Boxes look like the search box above. */
+.money {
+  margin: 0 0 12px;
+}
+.money-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 6px;
+}
+.money-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  height: 46px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+}
+.money-box:focus-within {
+  border-color: var(--accent);
+}
+.money-code {
+  flex-shrink: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+}
+select.money-code {
+  cursor: pointer;
+}
+.money-box input {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: right;
+  color: var(--text);
+  font: inherit;
+  font-size: 16px; /* 16px or more: iOS does not zoom in on focus */
+}
+.money-box input {
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+}
+.money-swap {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--accent);
+  font-size: 14px;
+  cursor: pointer;
+}
+.money-swap:active {
+  transform: scale(0.94);
+}
+
+/* Analytics question for visitors in Europe (src/components/ConsentBar.tsx): a bar at the bottom of the screen. */
+.consent {
+  position: fixed;
+  z-index: 120; /* over the install button, under the dialogs */
+  left: 12px;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 8px 28px rgb(0 0 0 / 0.22);
+}
+.consent p {
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: var(--text-soft);
+}
+.consent a {
+  color: var(--accent);
+}
+.consent-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.consent-buttons button {
+  min-height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--pill);
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.footer-button {
+  padding: 6px 4px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}

@@ -1,5 +1,6 @@
 import { IoBookmark, IoBookmarkOutline } from 'react-icons/io5'
 import Link from './Link'
+import { track } from '../events'
 import { bookmarkKey, postBookmarkKey, toggleBookmark, useBookmarks } from '../bookmarks'
 
 // Header button left of the theme toggle: opens the list of saved paths and posts, with a count.
@@ -22,7 +23,10 @@ export function BookmarkToggle({ cityId, pathId }: { cityId: string; pathId: str
     <button
       type="button"
       className="bookmark-toggle"
-      onClick={() => toggleBookmark(key)}
+      onClick={() => {
+        if (!on) track('path-save', key)
+        toggleBookmark(key)
+      }}
       aria-label={label}
       aria-pressed={on}
       title={label}

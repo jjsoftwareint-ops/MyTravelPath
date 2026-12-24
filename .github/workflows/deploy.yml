@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # Every 3 hours (at :30 UTC = :30 KST, 09:30, 12:30 … 06:30) to refresh the 7-day weather on the home page.
+  # Every 3 hours (at :30 UTC = :30 KST, 09:30, 12:30 … 06:30) to refresh the 7-day weather and the exchange rates
+  # on the home page.
   # GitHub may start scheduled runs late; the page still shows the right days from an older file.
   schedule:
     - cron: '30 */3 * * *'
@@ -35,6 +36,11 @@ jobs:
       - name: Fetch weather (KMA)
         continue-on-error: true
         run: node scripts/fetch-weather.mjs
+      # Exchange rates (ExchangeRate-API open endpoint, no key) into assets/rates.json, served as /rates.json for the
+      # home page's money calculator. A failure must never stop the deploy: the calculator then hides itself.
+      - name: Fetch exchange rates
+        continue-on-error: true
+        run: node scripts/fetch-rates.mjs
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

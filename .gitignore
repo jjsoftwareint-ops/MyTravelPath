@@ -44,3 +44,5 @@ assets/sns/
 
 # 7-day weather, fetched from KMA by scripts/fetch-weather.mjs in the deploy workflow; never committed.
 assets/weather.json
+# Exchange rates for the home money calculator, fetched by scripts/fetch-rates.mjs in the deploy workflow; never committed.
+assets/rates.json

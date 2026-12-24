@@ -1,5 +1,6 @@
 import { Navigate, Route, Routes } from 'react-router-dom'
 import Analytics from './components/Analytics'
+import ConsentBar from './components/ConsentBar'
 import PullToRefresh from './components/PullToRefresh'
 import ScrollToTop from './components/ScrollToTop'
 import { HistoryTrail } from './historyTrail'
@@ -39,6 +40,7 @@ export default function App() {
         <Route path="/:cityId/:pathId" element={<PathDetail />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      <ConsentBar />
     </>
   )
 }
