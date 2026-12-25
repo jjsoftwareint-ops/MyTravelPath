@@ -39,6 +39,93 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: 'banpo-rainbow-fountain',
+    title: 'Banpo Bridge rainbow fountain and Han River ramyeon',
+    description:
+      'Banpo Bridge rainbow fountain show times and season, how Han River ramyeon from the machine works, and my spring evening by the river.',
+    teaser: 'I came for the rainbow fountain and ate ramyeon by the river first.',
+    icon: 'fountain',
+    date: '2026-12-25',
+    updated: '2026-12-25',
+    keywords: ['BanpoBridge', 'MoonlightRainbowFountain', 'HangangRamyeon', 'HanRiver', 'HangangPark', 'SeoulNight', 'SeoulSpring', 'KoreaTravel'],
+    body: [
+      {
+        type: 'photo',
+        src: 'banpo-rainbow-fountain-night-own.jpg',
+        alt: 'Banpo Bridge at night with the fountain falling into the Han River in pink, blue and green light, bicycles parked on the path in front',
+      },
+      {
+        type: 'p',
+        text: 'This is the rainbow fountain at **Banpo Bridge** (반포대교). When I took this photo the water was purple and blue near me, then green, and pink at the far end.',
+      },
+      {
+        type: 'p',
+        text: 'I came for this show, but I got there early, while the sky was still blue. I wanted to sit by the Han River for a while first.',
+      },
+      {
+        type: 'photo',
+        src: 'han-river-picnic-tents-own.jpg',
+        alt: 'Small purple and yellow pop-up tents on the grass by the Han River, people sitting by the water, N Seoul Tower on the hill across the river under a blue sky',
+      },
+      {
+        type: 'p',
+        text: 'On a warm day like this, a lot of people come out with a blanket or a small tent, like the purple and yellow ones here. Couples come on dates, and friends come just to hang out.',
+      },
+      {
+        type: 'p',
+        text: 'The willows were just turning green, and across the river I could see **N Seoul Tower** on its hill. I sat there for a long time and enjoyed the view.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'steaming_bowl', text: 'Hangang ramyeon (한강라면) on my little cushion' },
+      {
+        type: 'p',
+        text: 'Before the show I went to the convenience store for **Hangang ramyeon** (한강라면), instant noodles cooked right by the river. The line for the machine went almost to the door, and I thought I would miss the fountain. It took seven minutes. Korean people are very fast.',
+      },
+      {
+        type: 'p',
+        text: 'You buy the noodles and a paper bowl, and the machine adds hot water and boils them in about three and a half minutes. I had mine with an egg.',
+      },
+      {
+        type: 'p',
+        text: 'I had brought a little cushion for the bench and the ground. I sat on it with my ramyeon and looked at the river while it got dark.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'fountain', text: 'The rainbow fountain show' },
+      {
+        type: 'p',
+        text: 'Then the music started, and water came down from the side of the bridge into the river. The lights changed with the song.',
+      },
+      {
+        type: 'p',
+        text: 'The fountain\'s full name is the **Moonlight Rainbow Fountain** (달빛무지개분수). It runs along both sides of the bridge, about 1,140 m in all, and Guinness lists it as the longest bridge fountain in the world.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'round_pushpin', text: 'If you want to go' },
+      {
+        type: 'p',
+        text: '{red:The fountain is off now. The official season is 15 March to the end of October.}',
+      },
+      {
+        type: 'p',
+        text: 'I think it will start earlier than March in 2027, because the weather is unusually warm this winter. In 2024 it started on 1 April, so the date can change. The city has not announced anything yet.',
+      },
+      {
+        type: 'p',
+        text: 'Each show lasts 20 minutes. In June 2026 the city cut them to three a night, at **19:30, 20:00 and 20:30**, to save energy. Its [Hangang Park fountain page](https://hangang.seoul.go.kr/www/contents/856.do?mid=508) still lists more shows than that, so check the times again before you go. There is no show in strong wind, when rain is forecast, or when the river is too muddy.',
+      },
+      {
+        type: 'p',
+        text: 'Small tents are allowed only in marked zones, from March to November. In spring 2026 they had to be down by 19:00, before the first show. You can stay on a blanket all evening.',
+      },
+      {
+        type: 'p',
+        text: 'From **Express Bus Terminal Station** (lines 3, 7 and 9), exit 8-1, it is about a 15-minute walk to Banpo Hangang Park. The lawn and the steps by the water both face the bridge, and the three floating buildings of **Sevit Island** (세빛섬) are right next to it.',
+      },
+      { type: 'route', cityId: 'seoul', pathId: 'gangnam-night-streets', text: 'The fountain is a stop on my Gangnam night walk' },
+    ],
+  },
+  {
     id: '2026-12-22-1655',
     title: 'Sebae in Korea: bow, sebaetdon and yut nori',
     description:
