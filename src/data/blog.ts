@@ -112,11 +112,11 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'Each show lasts 20 minutes. In June 2026 the city cut them to three a night, at **19:30, 20:00 and 20:30**, to save energy. Its [Hangang Park fountain page](https://hangang.seoul.go.kr/www/contents/856.do?mid=508) still lists more shows than that, so check the times again before you go. There is no show in strong wind, when rain is forecast, or when the river is too muddy.',
+        text: 'Each show lasts 20 minutes. In June 2026 the city cut them to three a night, at **19:30, 20:00 and 20:30**, to save energy. Its [Hangang Park fountain page](https://hangang.seoul.go.kr/www/contents/856.do?mid=508) still lists more shows than that, so I would plan for one of these three and check again before you go. There is no show in strong wind, when rain is forecast, or when the river is too muddy.',
       },
       {
         type: 'p',
-        text: 'Small tents are allowed only in marked zones, from March to November. In spring 2026 they had to be down by 19:00, before the first show. You can stay on a blanket all evening.',
+        text: 'Small tents are allowed only in marked zones, from March to November. In spring 2026 they had to be down by 19:00, before the 19:30 show. You can stay on a blanket all evening.',
       },
       {
         type: 'p',
