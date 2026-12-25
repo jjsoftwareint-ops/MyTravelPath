@@ -2561,13 +2561,13 @@ export const posts: Post[] = [
   },
   {
     id: '2026-11-27-1652',
-    title: "Why Seoul rings a bell 33 times on New Year's Eve, and how to be there",
+    title: "Bosingak bell on New Year's Eve in Seoul: when to arrive",
     description:
       "Seoul rings the Bosingak bell 33 times at midnight on 31 December. Why 33, when to arrive, which stations to use and what to say at midnight.",
     teaser: 'Europe has fireworks at midnight. Seoul has a bell.',
     icon: 'bell',
     date: '2026-11-27',
-    updated: '2026-12-03',
+    updated: '2026-12-25',
     keywords: ['NewYearInKorea', 'Bosingak', 'BosingakBell', 'SeoulNewYear', 'NewYearsEve', 'Jongno', 'KoreanCulture', 'LearnKorean', 'SeoulInDecember', 'KoreaTravel'],
     body: [
       {

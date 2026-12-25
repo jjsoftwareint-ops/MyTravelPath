@@ -170,7 +170,7 @@ export const thisWeek: ThisWeek = {
           tip: '🚇 Trains are planned to skip **Jonggak Station** that night: use **Jongno 3-ga** or **Gwanghwamun Station**.',
           href: { label: 'Seoul festival page (Korean) ↗', url: 'https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=389' },
           routes: [{ cityId: 'seoul', pathId: 'seoul-palaces', text: 'Royal Palaces, starting at Gwanghwamun' }],
-          posts: [{ id: '2026-11-27-1652', text: "Why Seoul rings a bell 33 times on New Year's Eve, and how to be there" }],
+          posts: [{ id: '2026-11-27-1652', text: "Bosingak bell on New Year's Eve in Seoul: when to arrive" }],
         },
         {
           id: 'seongsan-sunrise-festival',

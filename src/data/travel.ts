@@ -4588,8 +4588,8 @@ export const cities: City[] = [
         name: 'BTS Army Tour',
         seoTitle: 'BTS filming locations in Korea: 35 places on one map',
         seoDescription:
-          'BTS pilgrimage map: the Spring Day station, the You Never Walk Alone bus stop, Butter beach, Daechwita, the Tonight Show palace stage, Yujeong Sikdang and the Busan and Daegu murals, with Naver links.',
-        updated: '2026-12-02',
+          '35 BTS filming locations in Korea on one map, from the Spring Day station to the Butter beach, so you can plan the trip yourself.',
+        updated: '2026-12-25',
         image: 'bts.jpg',
         imageCredit: 'Photo: Real SLOW TV · CC BY 3.0',
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1iNNOEVkwLmYVLl9vaZSpOUs1iMUe1pc',
