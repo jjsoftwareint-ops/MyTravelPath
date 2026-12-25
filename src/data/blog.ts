@@ -44,7 +44,7 @@ export const posts: Post[] = [
     description:
       'Banpo Bridge rainbow fountain show times and season, how Han River ramyeon from the machine works, and my spring evening by the river.',
     teaser: 'I came for the rainbow fountain and ate ramyeon by the river first.',
-    icon: 'fountain',
+    icon: 'rainbow',
     date: '2026-12-25',
     updated: '2026-12-25',
     keywords: ['BanpoBridge', 'MoonlightRainbowFountain', 'HangangRamyeon', 'HanRiver', 'HangangPark', 'SeoulNight', 'SeoulSpring', 'KoreaTravel'],
@@ -91,7 +91,7 @@ export const posts: Post[] = [
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
-      { type: 'h', icon: 'fountain', text: 'The rainbow fountain show' },
+      { type: 'h', icon: 'rainbow', text: 'The rainbow fountain show' },
       {
         type: 'p',
         text: 'Then the music started, and water came down from the side of the bridge into the river. The lights changed with the song.',
