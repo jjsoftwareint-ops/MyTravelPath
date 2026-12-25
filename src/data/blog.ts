@@ -2584,7 +2584,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Koreans call it **jeya-ui jong** (제야의 종), the New Year's Eve bell, and it goes out live on TV across the country. It rings again this year, on the night of **31 December 2026**. The exact program and train times usually come out in the last days of December, so below is how it went last year.",
+        text: "Koreans call it **jeya-ui jong** (제야의 종), the New Year's Eve bell, and it goes out live on TV across the country. It rings again this year, on the night of **31 December 2026**. The event runs from **23:15 to 00:25**. The city's notice about trains and closed roads usually comes in the last days of December, so that part below is from last year.",
       },
       {
         type: 'p',
@@ -2616,7 +2616,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'alarm_clock', text: 'When to arrive, and the crowd' },
       {
         type: 'p',
-        text: "Last year the event ran from **11 pm to 12:20 am**. There were shows on a stage and light art on the front of the pavilion first, then the bell at midnight. The music before and after is free, and you don't need to sign up.",
+        text: "This year the event runs from **23:15 to 00:25**, with a show before the bell. Last year there were shows on a stage and light art on the front of the pavilion first, then the bell at midnight. The music before and after is free, and you don't need to sign up.",
       },
       {
         type: 'p',
