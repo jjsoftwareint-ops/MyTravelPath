@@ -29,6 +29,15 @@ export type PathNotice = {
   source?: string // the full sources and caveats, for the editor only: never shown on the page
 }
 
+// Shared by every Busan city path: the cashless rule is city-wide, so one text to keep up to date.
+const busanCashlessBus: PathNotice = {
+  icon: '🚌',
+  title: 'Busan city buses: no cash from 1 January 2027',
+  body: "{red:From 1 January 2027 Busan city buses do not take cash}: the cash boxes are removed. Buy a **T-money** card at a convenience store and top it up before you ride. A foreign bank card cannot be tapped on the bus. You can also scan the **QR code on the bus** with a foreign payment app such as Alipay or WeChat Pay: **₩1,700** a ride, without the transfer discount. The small village buses, such as those up to Gamcheon, are not named in the city's announcement, so have a card ready for them too.",
+  since: 'Checked 27 December 2026.',
+  source: 'Busan city announcement of 22 December 2026 via ecofocus.co.kr 74440, Seoul Economic Daily and Haps Korea: 146 semi-public routes, 2,511 buses, cash boxes removed, passengers without a card may board and are told how to pay (e.g. bank transfer), foreigners by ZeroPay QR (45 apps), card-type Visit Busan Pass works once topped up. QR since 21 September 2026, ₩1,700, no transfer discount: Haps Korea, Seoul Economic Daily. No Visa/Mastercard tap on city buses in 2026: breezekorea.com, busan-trip.com. Village buses (Saha 1-1, Seo-gu 2 and 2-2 to Gamcheon) are a separate system and not in the announcement; whether they keep cash is not confirmed.',
+}
+
 // A short history shown right under the header image and description: the story of the place, in two or three
 // short paragraphs (RichText markup allowed). Only facts we can source; the route steps carry one-line histories.
 export type PathStory = {
@@ -1390,7 +1399,7 @@ export const cities: City[] = [
         seoDescription:
           'Four cherry blossom walks in Busan for late March: the Oncheoncheon stream, Namcheon-dong to Gwangalli, Dalmaji-gil and more. Free map with blossom pins.',
         duration: '1.5–3h each',
-        updated: '2026-12-02',
+        updated: '2026-12-27',
         whyVisit: [
           "Busan blossoms a week before Seoul, in the last week of March, so this is where to be at the end of the month.",
           "**A 1 km tunnel of 40-year-old trees between apartment blocks**, a winding cherry road with the sea below it, and a levee above fields of yellow canola.",
@@ -1404,6 +1413,7 @@ export const cities: City[] = [
           ],
         },
         notices: [
+          busanCashlessBus,
           {
             icon: '🌸',
             title: 'Expected cherry blossom dates in Busan, spring 2027',
@@ -1444,7 +1454,7 @@ export const cities: City[] = [
         seoDescription:
           'A 9.5 km Busan coast walk in three parts: Dongbaek Island, Haeundae Beach, the Blueline Park cliffs, Daritdol skywalk and Songjeong Beach. Free map.',
         duration: 'Half day',
-        updated: '2026-12-16',
+        updated: '2026-12-27',
         image: 'haeundae.jpg',
         imageCredit: 'Photo: VN.NguyenDucDuy · CC BY-SA 4.0',
         liveCam: {
@@ -1466,6 +1476,7 @@ export const cities: City[] = [
           ],
         },
         notices: [
+          busanCashlessBus,
           {
             icon: '🚃',
             title: 'Blueline Park: Beach Train and Sky Capsule hours and fares',
@@ -1502,7 +1513,7 @@ export const cities: City[] = [
         seoDescription:
           'Four Busan walks on one map: the Igidae cliff path to Oryukdo Skywalk, Huinnyeoul to the Taejongdae lighthouse, the Songdo cloud bridge and the Geumjeongsanseong hike.',
         duration: '1–4h each',
-        updated: '2026-12-16',
+        updated: '2026-12-27',
         tags: [{ icon: 'hiking', label: 'Trekking' }],
         image: 'busan-coast.jpg',
         imageCredit: 'Photo: travel oriented · CC BY-SA 2.0',
@@ -1520,6 +1531,7 @@ export const cities: City[] = [
           ],
         },
         notices: [
+          busanCashlessBus,
           {
             icon: '🚫',
             title: 'Taejongdae: the Danubi road train is not running',
@@ -1619,7 +1631,7 @@ export const cities: City[] = [
         seoDescription:
           "Busan's must-sees on one map: the Gwangalli night walk under the lit bridge, the Dadaepo sunset, Gamcheon and Huinnyeoul villages, Nampo-dong markets, Haedong Yonggungsa, Beomeosa, the Dongbaek Island night views and the Songdo cloud bridge.",
         duration: '2h walk',
-        updated: '2026-12-02',
+        updated: '2026-12-27',
         tags: [{ icon: 'moon', label: 'Night walk' }, { icon: 'hot', label: 'Hot place' }],
         whyVisit: [
           "A long beach with **a bridge lit in colour across the whole bay**, chicken and beer on the sand, and a fish market where you buy dinner downstairs and eat it on the steps.",
@@ -1638,6 +1650,7 @@ export const cities: City[] = [
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=11Nm3BTkYHgR9W5t2oMYbhGo-tN8Tg0k',
         keywords: ['Busan', 'Gwangalli', 'GwanganBridge', 'DroneShow', 'Jagalchi', 'BIFFSquare', 'GukjeMarket', 'Gamcheon', 'Huinnyeoul', 'Yonggungsa', 'Dadaepo', 'DadaepoSunset', 'NightMarket', 'BusanChinatown', 'DongbaekIsland', 'NurimaruAPECHouse', 'TheBay101', 'Beomeosa', 'SongdoCloudBridge', 'Seokbulsa', 'Orangdae', 'JukseongChurch', 'KoreaTravel'],
         notices: [
+          busanCashlessBus,
           {
             icon: '🌃',
             title: 'Starry Sea Busan Night Market: seasonal, 2026 dates have ended',
@@ -1702,7 +1715,7 @@ export const cities: City[] = [
         seoDescription:
           'Busan under a roof: museums at Yeongdo, Gijang and Dongnae, Busan Tower and X the Sky, Centum and Gwangalli spas, a character café and the Blueline beach train.',
         duration: 'Full day',
-        updated: '2026-12-02',
+        updated: '2026-12-27',
         tags: [{ icon: 'rainy', label: 'Rainy day' }],
         whyVisit: [
           "A rainy day in Busan with **a jjimjilbang on the beach, a bank turned history museum and Korea's tallest observation deck** all under a roof.",
@@ -1717,6 +1730,7 @@ export const cities: City[] = [
           ],
         },
         notices: [
+          busanCashlessBus,
           {
             icon: '🆓',
             title: 'Which museums are free',
@@ -1763,7 +1777,7 @@ export const cities: City[] = [
         seoDescription:
           "From Busan Station: the refugee-era 168 Steps and their elevator, Ibagu-gil, the 1927 Baekje Hospital and Japanese-era houses with tea rooms.",
         duration: '4–5h',
-        updated: '2026-11-10',
+        updated: '2026-12-27',
         tags: [{ icon: 'village', label: 'Old town' }],
         image: 'choryang.jpg',
         imageCredit: 'Photo: Sharon Hahn Darlin · CC BY 2.0',
@@ -1780,6 +1794,7 @@ export const cities: City[] = [
           ],
         },
         notices: [
+          busanCashlessBus,
           {
             icon: '🚫',
             title: 'Go Wednesday to Saturday: closed days',
