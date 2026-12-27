@@ -1081,11 +1081,11 @@ export const posts: Post[] = [
     id: '2026-12-10-1733',
     title: 'Ice fishing in Korea: the Pyeongchang Trout Festival in January, by KTX from Seoul',
     description:
-      'The Pyeongchang Trout Festival runs 1 to 31 January 2027: ice fishing on a frozen river, bare-hand catching, sledding, and how to get there by KTX.',
+      'The Pyeongchang Trout Festival runs 8 January to 9 February 2027: ice fishing on a frozen river, bare-hand catching, sledding, and how to get there by KTX.',
     teaser: 'Sit by a hole in the ice and wait for a trout.',
     icon: 'fishing_pole',
     date: '2026-12-10',
-    updated: '2026-12-10',
+    updated: '2026-12-27',
     keywords: ['IceFishing', 'PyeongchangTroutFestival', 'KoreaWinterFestival', 'Pyeongchang', 'Gangwon', 'KoreaInJanuary', 'Hwacheon', 'KoreaWinter', 'KoreaTravel'],
     body: [
       {
@@ -1102,7 +1102,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'The easiest one to reach without a car is the **Pyeongchang Trout Festival** (평창송어축제). It runs from **1 to 31 January 2027**, every day from 09:00 to 17:00, on the frozen **Odaecheon** (오대천) stream in Jinbu. On the last day it closes at 14:00.',
+        text: 'The easiest one to reach without a car is the **Pyeongchang Trout Festival** (평창송어축제). This winter it runs from **8 January to 9 February 2027**, every day from 09:00 to 17:00, on the frozen **Odaecheon** (오대천) stream in Jinbu. On the last day it closes at 14:00. It was meant to open on 1 January, but the ice came late, so check [the festival site](https://festival700.or.kr/) before you go.',
       },
       {
         type: 'p',
