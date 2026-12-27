@@ -1948,9 +1948,9 @@ export const cities: City[] = [
         name: 'Hallasan Winter Trekking: Snow Trails & Camellias',
         seoTitle: 'Hallasan winter hiking map: Yeongsil, Eorimok',
         seoDescription:
-          'Hallasan in winter on one map: the Yeongsil and Eorimok snow trails to Witse Oreum, the 1100 Highland boardwalk, Saryeoni forest and camellia gardens, with buses and entry times.',
+          'Hallasan in winter on one map: Yeongsil and Eorimok snow trails, the 1100 Highland, Halla snow bus (한라눈꽃버스) times, Saryeoni and camellia gardens.',
         duration: 'Half day per trail',
-        updated: '2026-12-15',
+        updated: '2026-12-27',
         tags: [{ icon: 'snow', label: 'Snow walks' }, { icon: 'hiking', label: 'Trekking' }],
         image: 'hallasan-winter.jpg',
         imageCredit: 'Photo: Jeju Content Agency · KOGL 1',
@@ -1970,6 +1970,27 @@ export const cities: City[] = [
         },
         notices: [
           {
+            icon: '🚌',
+            title: 'Halla Snow Flower Bus: 19 December to 1 March',
+            body: "The **Halla Snow Flower Bus** (한라눈꽃버스) is an extra winter bus up to the snow, with no booking. **1100** comes from Jeju City and **1100-1** from Seogwipo, and both stop at **Eorimok**, the **1100 Highland** and the **Yeongsil ticket office**. {red:Until 7 January it runs on weekends and public holidays only}, so there is none on 28 to 31 December and 4 to 7 January: take bus **240** on those days. From **8 January** it runs every day. You pay the normal city bus fare, about **₩1,150** with a transport card. {red:When heavy snow closes the 1100 road, the buses stop}. Timetable files (Korean): [Jeju bus site](https://bus.jeju.go.kr/notice/detail?noticeId=713).",
+            since: 'Checked 27 December 2026.',
+            source: 'Jeju Bus Information System notice 713 of 11 December 2026 and its timetable files (1100 weekend, 1100 weekday from 8 January, 1100-1), read 27 December 2026. Same dates and first and last buses: Financial News 13 December 2026, JoongAng Ilbo 22 December 2026. Fare: snow bus the same as ordinary buses (reports of this and last season); Jeju adult fare ₩1,150 by card, ₩1,200 cash, frozen for 2026 (Halla Ilbo), a rise may come in 2027. Stopped while the 1100 road was closed: Kukmin Ilbo 11 January 2026.',
+          },
+          {
+            icon: '⏰',
+            title: 'Snow bus 1100 from Jeju City: times',
+            body: "From **Jeju Bus Terminal** it takes 37 minutes to Eorimok, 47 to the 1100 Highland and 56 to Yeongsil. **Weekends and holidays:** 16 buses from **07:50** to **16:20**. **Weekdays from 8 January:** 08:40, 09:40, 11:00, 11:45, 12:40, 13:55, 14:10, 15:35 and 16:20. To hike from Yeongsil, take the **09:40** bus or an earlier one, because the gate closes at noon and the trailhead is another 40 minutes on foot. {red:The last bus back to Jeju City} leaves Yeongsil at **17:30**, the 1100 Highland at **17:39** and Eorimok at **17:49**.",
+            since: 'Checked 27 December 2026.',
+            source: 'Jeju Bus Information System notice 713 of 11 December 2026 and its timetable files (1100 weekend, 1100 weekday from 8 January, 1100-1), read 27 December 2026. Same dates and first and last buses: Financial News 13 December 2026, JoongAng Ilbo 22 December 2026.',
+          },
+          {
+            icon: '⏰',
+            title: 'Snow bus 1100-1 from Seogwipo: times',
+            body: "Five buses a day. From **Seogwipo Bus Terminal**: 08:50, 10:10, 11:49, 13:09 and 14:54. From **Jungmun** (Jungmun Sageori stop) 15 minutes later. It is about 36 minutes from the terminal to Yeongsil, 45 to the 1100 Highland and 55 to Eorimok. Back to Seogwipo from the 1100 Highland: 10:35, 11:55, 13:40, 15:00 and {red:the last one at 17:00}.",
+            since: 'Checked 27 December 2026.',
+            source: 'Jeju Bus Information System notice 713 of 11 December 2026 and its timetable files (1100 weekend, 1100 weekday from 8 January, 1100-1), read 27 December 2026. Same dates and first and last buses: Financial News 13 December 2026, JoongAng Ilbo 22 December 2026. The route starts at Seogwipo Deunggiso (registry office) ten minutes before the terminal.',
+          },
+          {
             icon: '⏰',
             title: 'Winter entry times: be at the gate before noon',
             body: "From **1 October to 31 March** the trails open at **05:00**. {red:No entry after 12:00} at Yeongsil and Eorimok, and {red:no entry after 11:30} at Seongpanak and Gwaneumsa. There is no entrance fee.",
@@ -1982,14 +2003,6 @@ export const cities: City[] = [
             body: "{red:After heavy snow the park closes the trails for the day.} Check the [Hallasan National Park website](https://jeju.go.kr/hallasan/index.htm) that morning, or call the trail office: Yeongsil **064-747-9950**, Eorimok **064-713-9950**, Seongpanak **064-725-9950**, Gwaneumsa **064-756-9950**.",
             since: 'Checked 2 December 2026.',
             source: 'Hallasan National Park site (live trail status, office phone numbers on the trail pages). Re-checked 2 December 2026 on the Eorimok trail page (064-713-9950).',
-          },
-          {
-            icon: '🚌',
-            title: 'Snow buses 1100 and 1100-1',
-            at: '1100 Highland',
-            body: "The extra snow buses **1100** (from Jeju Bus Terminal) and **1100-1** (from Seogwipo) run to Eorimok, the 1100 Highland and Yeongsil from **19 December 2026 to 1 March 2027**. {red:Until 7 January they run on weekends and public holidays only}; from **8 January** they run every day. {red:When heavy snow closes the 1100 road, the buses stop until it reopens.}",
-            since: 'Checked 15 December 2026.',
-            source: 'Segye Ilbo, 14 December 2026, and other reports of the Jeju province announcement of 13 December: 1100 and 1100-1 from 19 December to 1 March, weekends and holidays only until 7 January, weekdays added from 8 January. Kukmin Ilbo 11 Jan 2026 (stopped while the 1100 road was closed).',
           },
           {
             icon: '📅',
@@ -2017,7 +2030,7 @@ export const cities: City[] = [
           },
         ],
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1XaLkdl5L6wcidPcpD1uJCndlSGPMDYI',
-        keywords: ['Jeju', 'Hallasan', 'KoreaWinter', 'JejuHiking', 'Yeongsil', 'Eorimok', 'WitseOreum', '1100Highland', 'Saryeoni', 'Camellia', 'KoreaTravel'],
+        keywords: ['Jeju', 'Hallasan', 'KoreaWinter', 'JejuHiking', 'Yeongsil', 'Eorimok', 'WitseOreum', '1100Highland', 'Saryeoni', 'HallasanSnowBus', 'Camellia', 'KoreaTravel'],
         guide: {
           intro: [
             "❄️ Pick one snow walk for a day. Yeongsil is the short one with the rock views, and Eorimok starts closer to the bus. Both end at the same shelter, so many people go up one and come down the other. **Be at the trailhead before noon**, or the rangers will not let you in.",
@@ -2047,7 +2060,7 @@ export const cities: City[] = [
             {
               title: '1100 Highland wetland',
               places: [
-                "[[1100 Highland wetland|제주 1100고지 습지 겨울]], a flat wooden boardwalk loop of about 20 minutes, right at the bus 240 stop between Eorimok and Yeongsil. A rest house and a white deer statue stand across the road.",
+                "[[1100 Highland wetland|제주 1100고지 습지 겨울]], a flat wooden boardwalk loop of about 20 minutes, right at the stop of bus 240 and the snow bus, between Eorimok and Yeongsil. A rest house and a white deer statue stand across the road.",
               ],
             },
             {
@@ -2081,7 +2094,7 @@ export const cities: City[] = [
             },
           ],
           tips: [
-            "🚌 Getting there: bus **240** from **Jeju Bus Terminal** stops at **Eorimok**, the **1100 Highland** and **Yeongsil**. Buses **181** and **281** go to **Seongpanak**.",
+            "🚌 Getting there: bus **240** from **Jeju Bus Terminal** stops at **Eorimok**, the **1100 Highland** and **Yeongsil**. The **Halla Snow Flower Bus** (1100 and 1100-1) stops there too until 1 March: see its times above. Buses **181** and **281** go to **Seongpanak**.",
             "👟 Wear crampons (shoe spikes) on every trail; the boardwalk gets icy too. The Yeongsil rest area sells them, and Eorimok has no shop.",
             "🧤 Dress for strong wind on the open plain: a windproof jacket, a hat, gloves, and something to cover your face.",
             "💧 Bring water, a hot drink and food. Nothing is sold on the mountain above the trailheads.",
