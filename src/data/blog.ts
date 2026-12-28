@@ -2729,7 +2729,7 @@ export const posts: Post[] = [
     teaser: 'Europe has fireworks at midnight. Seoul has a bell.',
     icon: 'bell',
     date: '2026-11-27',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     keywords: ['NewYearInKorea', 'Bosingak', 'BosingakBell', 'SeoulNewYear', 'NewYearsEve', 'Jongno', 'KoreanCulture', 'LearnKorean', 'SeoulInDecember', 'KoreaTravel'],
     body: [
       {
@@ -2746,7 +2746,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "Koreans call it **jeya-ui jong** (제야의 종), the New Year's Eve bell, and it goes out live on TV across the country. It rings again this year, on the night of **31 December 2026**. The event runs from **23:15 to 00:25**. The city's notice about trains and closed roads usually comes in the last days of December, so that part below is from last year.",
+        text: "Koreans call it **jeya-ui jong** (제야의 종), the New Year's Eve bell, and it goes out live on TV across the country. It rings again this year, on the night of **31 December 2026**. The event runs from **23:15 to 00:25**. The city has now published its plan for trains and closed roads, and it's in the part about getting there below.",
       },
       {
         type: 'p',
@@ -2797,7 +2797,7 @@ export const posts: Post[] = [
       { type: 'h', icon: 'metro', text: 'Getting there and home' },
       {
         type: 'p',
-        text: "Last year the streets around Bosingak closed to traffic from 6 pm until 7 am the next morning, and {red:trains skipped Jonggak Station from 11 pm to 1 am}. In other years trains have skipped it too, so get off one station away and walk the last bit. These stations are all about ten minutes on foot:",
+        text: "The streets around Bosingak close to traffic from 6 pm on 31 December until 7 am the next morning, and {red:Line 1 trains skip Jonggak Station from 11 pm}. So get off one station away and walk the last bit. These stations are all about ten minutes on foot:",
       },
       {
         type: 'list',
@@ -2810,7 +2810,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: "For the way home: last year the subway and the buses near Bosingak ran until about **2 am**, two hours later than usual, on Seoul subway Lines 1 to 9. Expect something similar this year, but check the city's notice in the last days of December.",
+        text: "For the way home, Seoul subway Lines 1 to 9 and the buses near Bosingak run until about **2 am**. That's when the last trains reach the end of the line, so don't leave it to the last minute.",
       },
       {
         type: 'p',
