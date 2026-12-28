@@ -39,6 +39,168 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: 'first-korea-trip-winter',
+    title: 'First trip to Korea in winter: a 10-day itinerary',
+    description:
+      'First trip to Korea in winter: a 10-day itinerary with one hotel in Seoul, two day trips by subway, a charcoal sauna and the best day to land.',
+    teaser: 'I left Busan out on purpose.',
+    icon: 'airplane',
+    date: '2026-12-28',
+    updated: '2026-12-28',
+    keywords: ['KoreaItinerary', 'FirstTimeInKorea', 'KoreaInWinter', '10DaysInKorea', 'Seoul', 'Suwon', 'Incheon', 'Jjimjilbang', 'KoreaTravel'],
+    body: [
+      {
+        type: 'photo',
+        src: 'first-korea-trip-winter-plan.jpg',
+        alt: 'Drawn plan of a first Korea trip in winter, one snowy picture for each of the 10 days: Myeong-dong, Royal Palaces, Hanok Villages, Gangnam, Suwon Fortress, Museum and Naksan, Incheon, Seongsu-dong and Euljiro, Sauna and Hongdae, Home',
+      },
+      {
+        type: 'p',
+        text: 'If a friend came to Korea for the first time, in winter, for 10 days, I would give them this plan. I want you to enjoy Korea a little more slowly, instead of jumping from place to place.',
+      },
+      {
+        type: 'p',
+        text: 'You stay in the same hotel in **Seoul** (서울) for the whole trip, so you unpack your big suitcase only once. On two of the days you take the subway to **Suwon** (수원) and **Incheon** (인천), about an hour each way, and come back to Seoul in the evening. I would keep Busan for the second trip, because on a first one you would lose too much time on trains.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'calendar', text: 'The 10 days' },
+      {
+        type: 'table',
+        head: ['Day', 'Daytime', 'Evening'],
+        rows: [
+          ['1', 'Land, bring the suitcase to the hotel', '[Seoullo 7017 and Myeong-dong](https://koreatravelpath.com/seoul/seoul-station-myeongdong/)'],
+          ['2', '[Gyeongbokgung palace](https://koreatravelpath.com/seoul/seoul-palaces/)', 'Deoksugung palace with its lights on'],
+          ['3', '[Bukchon hanok lanes](https://koreatravelpath.com/seoul/hanok-villages/)', 'Dinner in Ikseon-dong, then Insadong'],
+          ['4', 'Bongeunsa temple, Starfield Library, K-Star Road', '[Back streets of Gangnam](https://koreatravelpath.com/seoul/gangnam-night-streets/)'],
+          ['5', '[Suwon and its fortress](https://koreatravelpath.com/gyeonggi-do/hwaseong/)', 'The wall at dusk, then fried chicken'],
+          ['6', '[National Museum of Korea](https://koreatravelpath.com/seoul/indoors-trip/)', '[Naksan Park and the city wall](https://koreatravelpath.com/seoul/naksan-cheonggyecheon/)'],
+          ['7', '[Incheon China Town](https://koreatravelpath.com/incheon/china-town/)', '[Sunset at Wolmido](https://koreatravelpath.com/incheon/wolmido-sunset/)'],
+          ['8', '[Seoul Forest and Seongsu-dong](https://koreatravelpath.com/seoul/seongsu-dong/)', '[Neon lanes of Euljiro](https://koreatravelpath.com/seoul/euljiro-after-dark/)'],
+          ['9', 'Charcoal sauna near Sinchon', '[Music in Hongdae](https://koreatravelpath.com/seoul/hongdae-hot-places/)'],
+          ['10', 'Airport train', 'Fly home'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'The links open each walk with its map. I would land on a Friday, because then every place is open on its day. {red:Gyeongbokgung is closed on Tuesdays. Deoksugung and the Wolmi Sea Train in Incheon are closed on Mondays. The lighting shops in Euljiro are closed on Sundays.}',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'bed', text: 'Day 1: a hotel near Seoul Station' },
+      {
+        type: 'p',
+        text: 'I would book a hotel near **Seoul Station** (서울역), because the airport train ends there. The express takes about 43 minutes from Terminal 1 and a bit longer from Terminal 2. The normal train takes about an hour. Line 1 goes from the same station to both Suwon and Incheon, and you can walk to Myeong-dong.',
+      },
+      {
+        type: 'p',
+        text: 'That walk is enough for the first evening. You go over **Seoullo 7017** (서울로7017), a garden on an old road bridge, and down to the Shinsegae department store. Until 31 January 2027 its whole front is a Christmas film, every evening from 17:00. I saw it last year and stopped for the 3D effect. Then you eat street food in **Myeong-dong** (명동) and go back to the hotel on foot.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'houses', text: 'Days 2 to 4: palaces, hanok lanes, Gangnam' },
+      {
+        type: 'img',
+        src: 'gyeongbokgung-hyangwonjeong-snow.jpg',
+        alt: 'The green and red two-storey Hyangwonjeong pavilion at Gyeongbokgung with snow on its roof and garden, a bare rocky mountain behind it under a blue sky',
+        caption: 'Hyangwonjeong at Gyeongbokgung after a morning of snow.',
+        href: 'https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Snowfall_in_Gyeongbokgung_22_(11318865406).jpg',
+        credit: { author: 'Jeon Han / Korea.net', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/' },
+      },
+      {
+        type: 'p',
+        text: 'If it snows, change the plan and go to **Gyeongbokgung** (경복궁) that day, unless it is a Tuesday. This pavilion, **Hyangwonjeong** (향원정), is at the very back, so keep walking after the throne hall.',
+      },
+      {
+        type: 'p',
+        text: 'In winter the palace closes at 17:00, with the last entry at 16:00. I would come for the guard ceremony at 14:00 and stay until they close. **Deoksugung** (덕수궁) is open until 21:00, with the last entry at 20:00, so you can eat first.',
+      },
+      {
+        type: 'photo',
+        src: 'korea-trip-bukchon-lane-own.jpg',
+        alt: 'A lane in Bukchon between brick and tile hanok walls, visitors in jackets walking uphill under a blue sky',
+      },
+      {
+        type: 'p',
+        text: '**Bukchon** (북촌) has far too many people now. When I went, I was exhausted within an hour. I still think it is worth it, above all on a date. People live in these houses, and the best-known lane, Bukchon-ro 11-gil, is open to visitors only from 10:00 to 17:00. From Bukchon, walk down to **Ikseon-dong** (익선동) for dinner. The old houses there are restaurants and cafés.',
+      },
+      {
+        type: 'p',
+        text: 'Day 4 is on the other side of the river. Bongeunsa temple and the big library in the Starfield mall are across the road from each other, so you can warm up inside after the temple. In the evening, the streets behind Gangnam Station are full of grill restaurants.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'metro', text: 'Days 5 to 7: Suwon, Naksan, Incheon' },
+      {
+        type: 'p',
+        text: 'Take Line 1 to **Suwon** (수원) and a taxi from the station to the old palace, Hwaseong Haenggung. From there you walk through the painted lanes to the fortress wall and follow it to **Seojangdae** (서장대), the lookout on the hill. Be up there when it gets dark. The wall runs right through the city, past houses and cafés.',
+      },
+      {
+        type: 'img',
+        src: 'naksan-city-wall-winter-night.jpg',
+        alt: 'The old Seoul city wall at Naksan lit white at night, winding downhill between bare trees, with a tall lit tower and the city behind it',
+        caption: 'The city wall at Naksan after dark.',
+        href: 'https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8_%ED%95%9C%EC%96%91%EB%8F%84%EC%84%B1(%EC%84%9C%EC%9A%B8_%E6%BC%A2%E9%99%BD%E9%83%BD%E5%9F%8E,_Fortress_Wall_of_Seoul)_2011%EB%85%84_11%EC%9B%94_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C_%EB%AA%85%EC%86%8C_(Seoul_best_attractions)_%EC%82%AC%EB%B3%B8_-%EB%82%99%EC%82%B0%EC%95%BC%EA%B2%BD1-1.jpg',
+        credit: { author: 'Seoul Metropolitan Fire & Disaster Headquarters', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+      },
+      {
+        type: 'p',
+        text: 'This wall goes down from **Naksan Park** (낙산공원). You walk along it on the evening of Day 6. I walked there often when I lived in Seoul, with my best friend. The night view is really soothing, and it calmed my heavy mind when I had worries.',
+      },
+      {
+        type: 'p',
+        text: 'Before that, the day is slow. Sleep in, and stay in the National Museum, where it is warm. Then take Line 4 from Ichon to Hyehwa and go up before sunset. The city wall leads down to Dongdaemun, and from there you follow **Cheonggyecheon** (청계천), the stream, back to the centre. The whole walk is 5.6 km. If you are cold or tired, take the subway at Dongdaemun. The Seoul Lantern Festival is on the last part of the stream until 31 January 2027, from 18:00 to 23:00.',
+      },
+      {
+        type: 'photo',
+        src: 'korea-trip-fairy-tale-village-own.jpg',
+        alt: 'A house in Incheon\'s Fairy Tale Village painted with a castle and Snow White, with a big Pinocchio figure sitting in front',
+      },
+      {
+        type: 'p',
+        text: 'On Day 7 you meet this Pinocchio in **Incheon** (인천). Fairy Tale Village is five minutes from the top of China Town. Before you go up, eat **jajangmyeon** (짜장면) in China Town, where these black-bean noodles were invented.',
+      },
+      {
+        type: 'p',
+        text: 'For the sunset, go on to **Wolmido** (월미도) and sit in a café by the sea. In the first half of January the sun sets around 17:30, and at the end of the month closer to 18:00. I would take the Sea Train from Incheon Station two hours before that. The last one leaves at about 17:05, so come back by bus.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'fire', text: 'Days 8 and 9: cafés, then a charcoal sauna' },
+      {
+        type: 'p',
+        text: 'Day 8 is for cafés. See the deer in Seoul Forest, then walk into **Seongsu-dong** (성수동) for coffee and bread. Be in **Euljiro** (을지로) by 17:30, before the lighting shops close (by 17:00 on a Saturday).',
+      },
+      {
+        type: 'photo',
+        src: 'charcoal-sauna-stone-oven-own.jpg',
+        alt: 'A tall stone oven with a bright fire glowing in its small arched door, people in red sauna clothes standing in front of it, one taking a photo',
+      },
+      {
+        type: 'p',
+        text: 'I melted here with a friend of mine, and after it my body felt like an udon noodle. They burn wood in this oven for days to make charcoal. When the fire is out, the stone stays hot, and you go in and sit there. I call it [a stone oven for humans](https://koreatravelpath.com/blog/korean-sauna-stone-oven-for-humans/).',
+      },
+      {
+        type: 'p',
+        text: 'It is a winter trip, so this sounds good to me for Day 9. When my body feels stiff in winter, I go to a **jjimjilbang** (찜질방), a Korean sauna. After the heat I drink a cold **sikhye** (식혜), a sweet rice drink.',
+      },
+      {
+        type: 'p',
+        text: '**Forest Herbal Land** (숲속한방랜드) is a charcoal sauna in the woods near Sinchon. The charcoal rooms are open from 8:00 to 21:00. Go in the afternoon, and **Hongdae** (홍대) is close for the last evening. I lived not far from it. Many restaurants are open until midnight, and there is more street music on Fridays and Saturdays.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'snowflake', text: 'Before you book' },
+      {
+        type: 'p',
+        text: '{red:From 6 to 9 February 2027 it is Seollal} (설날), the Lunar New Year holiday, and many small shops and restaurants close for a day or two. I would come before or after it.',
+      },
+      {
+        type: 'p',
+        text: 'January is the coldest month in Seoul. On an average day it is about 2 °C in the afternoon and −5 °C at night. I wear duck or goose down, because it is light and warm. Bring shoes with grip too, because the lanes in Bukchon and the steps at Naksan can be icy. The rest is in [what to wear in Seoul in December](https://koreatravelpath.com/blog/2026-11-11-1728/).',
+      },
+      {
+        type: 'p',
+        text: 'With nine days I would leave out Incheon, and with eight days Suwon too. I would keep Naksan.',
+      },
+    ],
+  },
+  {
     id: 'banpo-rainbow-fountain',
     title: 'Banpo Bridge rainbow fountain and Han River ramyeon',
     description:
