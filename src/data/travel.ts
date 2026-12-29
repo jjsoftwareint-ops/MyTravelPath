@@ -3456,7 +3456,7 @@ export const cities: City[] = [
         seoDescription:
           'Easy snow walks and cable cars in Gangwon-do: Seoraksan, the Goblin fir forest at Odaesan, the Balwangsan skywalk, Wondae-ri birch forest, sheep farms and hot springs.',
         duration: 'Day trips, 1–2 days',
-        updated: '2026-12-21',
+        updated: '2026-12-29',
         tags: [{ icon: 'snow', label: 'Snow walks' }, { icon: 'cablecar', label: 'Cable cars' }],
         image: 'gangwon-winter.jpg',
         imageCredit: 'Photo: Sohyeon Bak · CC BY-SA 3.0',
@@ -3509,7 +3509,7 @@ export const cities: City[] = [
           },
         ],
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1v8LyfkuGPUybyTVpBP87SCxdX5QsPO4',
-        keywords: ['Gangwon', 'KoreaWinter', 'Seoraksan', 'Balwangsan', 'WondaeriBirchForest', 'DaegwallyeongSheepFarm', 'OdaesanFirForest', 'Pyeongchang', 'Goblin', 'KoreaTravel'],
+        keywords: ['Gangwon', 'KoreaWinter', 'Seoraksan', 'Balwangsan', 'WondaeriBirchForest', 'DaegwallyeongSheepFarm', 'OdaesanFirForest', 'Pyeongchang', 'Goblin', 'DeungseonFalls', 'KoreaTravel'],
         guide: {
           intro: [
             "❄️ Give each area a day: Seoraksan from Sokcho, the Pyeongchang highlands from the KTX, the birch forest from Inje, or Chuncheon as a short trip from Seoul. **Go up the mountains in the morning**, before the wind picks up and the cable car queues grow.",
@@ -3569,6 +3569,8 @@ export const cities: City[] = [
               title: 'Chuncheon',
               places: [
                 "[[Samaksan lake cable car|춘천 삼악산 호수케이블카 겨울]], about 3.6 km across Uiam Lake to a lookout deck on Samaksan, some cabins with a glass floor.",
+                "[[Deungseon Falls|춘천 등선폭포 겨울]], a short walk on decks into a narrow rock gorge to a waterfall that freezes in deep winter. A few minutes by taxi from **Gangchon** station. Entry is 2,000 won, and you get it back as a voucher for local shops.",
+                "[[Samaksan trail|삼악산 등선폭포 등산로 겨울]], on from the falls up the valley to the small temple Heungguksa, then steep rock and iron stairs over the 654 m summit and down to the lake, about 4.6 km. In snow, go past the temple only with crampons.",
                 "[[Nami Island|춘천 남이섬 겨울]], the river island with tall tree lanes, the snowy scenes of the drama Winter Sonata. Ferry from Gapyeong wharf.",
               ],
             },
