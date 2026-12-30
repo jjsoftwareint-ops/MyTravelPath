@@ -2888,7 +2888,7 @@ export const cities: City[] = [
         tags: [{ icon: 'dmz', label: 'DMZ' }, { icon: 'art', label: 'Art village' }],
         image: 'paju.jpg',
         imageCredit: 'Photo: 한국문화관광연구원 · CC0',
-        updated: '2026-12-15',
+        updated: '2026-12-30',
         keywords: ['Paju', 'Gyeonggi', 'DayTripFromSeoul', 'DMZ', 'DMZTrain', 'Imjingak', 'HeyriArtVillage', 'PajuBookCity', 'GamaksanSuspensionBridge', 'MajangLake', 'PajuPremiumOutlets', 'KoreaTravel'],
         whyVisit: [
           "**A gondola over the Imjin River, a walk down into the 3rd Tunnel, and a window straight into Kaesong.** All of it is an hour from Seoul.",
@@ -2967,7 +2967,7 @@ export const cities: City[] = [
             "[[Byeokchoji Arboretum|파주 벽초지수목원]], First Garden and the Majang Lake Suspension Bridge: the gardens of Gwangtan and a 220 m bridge across a reservoir, with the lake café at its end.",
           ],
           tips: [
-            "🚌 Heyri, Book City, both outlets and Provence: bus 2200 from Hongik University Station exit 1 or Hapjeong Station exit 1, every 10–15 minutes, about 45–50 minutes on the Jayu-ro expressway. It stops at Lotte Premium Outlets in Book City, Heyri gates 1, 4 and 6, the Future Education campus and the back gate of Paju Premium Outlets. Odusan is a 10-minute taxi ride from Heyri.",
+            "🚌 Heyri, Book City, both outlets and Provence: bus 2200 from Hongik University Station exit 1 or Hapjeong Station exit 1, every 10–15 minutes, about 45–50 minutes on the Jayu-ro expressway. It stops at Lotte Premium Outlets in Book City, Heyri gates 1 and 6, the Future Education campus and the back gate of Paju Premium Outlets. Odusan is a 10-minute taxi ride from Heyri.",
             "🚆 Imjingak: take the Gyeongui-Jungang line to Munsan Station (about 1 h 15 from Seoul Station or Hongik University), then bus 058 from the stop 200 m from exit 1 (only every 35–80 minutes) or a 15-minute taxi. Red bus 9710 from Gwanghwamun and Seoul Station also goes to Munsan Station. Korail's shuttle train from Munsan to Imjingang Station has been suspended several times; check before relying on it.",
             "🚌 Gamaksan bridge: from Munsan Station bus 92 or 95 to Jeokseong traditional market, then bus 25 or 25-1 to the Chulleong-dari-ipgu stop. Majang Lake: bus 31 or 774 from Bulgwang Station exit 8 to Gwangtan junction, then 37 or 313 to Gisan-ri and a 20-minute walk. Both are slow; a taxi from Munsan or Geumchon is the realistic option.",
             "🎫 Paju City Tour: a coach from Hongik University Station at 09:00, Tuesday to Sunday, with a different course each day (Heyri and Odusan, Majang Lake and Byeokchoji, the sailboat and Jeokseong market, the DMZ). From ₩7,000 per person, booking on pjcitytour.kr or 02-730-0531, minimum 10 people, photo ID on the day.",

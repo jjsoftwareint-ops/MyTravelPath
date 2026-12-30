@@ -39,6 +39,125 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: 'heyri-retro-museum',
+    title: 'A 1970s Korean street in a Heyri museum, with my parents',
+    description:
+      'A 1970s Korean street inside a museum in Heyri, Paju: the hair salon, coffee house and classroom my parents remembered, with tickets, hours and bus.',
+    teaser: 'My parents stopped at every shop.',
+    icon: 'houses',
+    date: '2026-12-30',
+    updated: '2026-12-30',
+    keywords: ['HeyriArtVillage', 'Paju', 'RetroKorea', '1970sKorea', 'KoreanMuseum', 'DayTripFromSeoul', 'KoreaWithParents', 'KoreaTravel'],
+    body: [
+      {
+        type: 'photo',
+        src: 'heyri-museum-village-own.jpg',
+        alt: 'Looking down on the tiled and rusty tin roofs of an old Korean village built inside a museum, baskets of red chillies drying on top, a market stall below and a painted village on the wall behind',
+      },
+      {
+        type: 'p',
+        text: 'My mom pointed at the red chillies on the tin roof and said her mother dried them the same way.',
+      },
+      {
+        type: 'p',
+        text: 'All of this is indoors. It is the **Museum of Korean Modern and Contemporary History** (한국근현대사박물관) in **Heyri Art Village** (헤이리예술마을) in Paju, north of Seoul. The basement is built like a town from the 1960s and 70s, with shops, lanes and houses. I went with my parents, who grew up in those years.',
+      },
+      {
+        type: 'photo',
+        src: 'heyri-museum-lane-own.jpg',
+        alt: 'A narrow lane with wooden steps going up between old houses, a red and white cigarette sign on the left and a big red post box on the right',
+      },
+      {
+        type: 'p',
+        text: 'The red sign in this lane says **dambae** (담배), cigarettes. The small white one behind it is for a **daeseoso** (대서소), an office where someone wrote your official papers for you.',
+      },
+      {
+        type: 'p',
+        text: 'My parents stopped at every shop and talked. Their old days came back to them, and some of mine came back to me.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'scissors', text: 'The hair salon and the coffee house' },
+      {
+        type: 'photo',
+        src: 'heyri-museum-hair-salon-own.jpg',
+        alt: 'A pink 1970s hair salon with mannequins: a hairdresser in a flowered apron, a customer at the mirror and another under a big red hair dryer, with old hairstyle posters on the wall',
+      },
+      {
+        type: 'p',
+        text: 'My mom stayed longest at the hair salon. She said the perm had to be very curly so it would last for months, and all the mothers on her street came home with the same hair. The red helmet on the right is the dryer.',
+      },
+      {
+        type: 'photo',
+        src: 'heyri-museum-dabang-own.jpg',
+        alt: 'An old Korean coffee house with a record player and a green telephone on the counter, a woman in red behind it and two old men playing a board game by the window',
+      },
+      {
+        type: 'p',
+        text: 'My dad was already humming before I saw where the music came from. This is a **dabang** (다방), an old coffee house, and they play **Assi** (아씨), the song of a TV drama from 1970. People also came to a dabang for a **seon** (선), a first meeting with someone your family had picked for you to marry.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'house_with_garden', text: 'The candy man, and a room like my grandma\'s' },
+      {
+        type: 'photo',
+        src: 'heyri-museum-yeot-seller-own.jpg',
+        alt: 'A mannequin of a candy seller holding big scissors over a wooden tray of pale yellow candy, a boy with a metal bowl looking up at him, old pots and shoes in the cart below',
+      },
+      {
+        type: 'p',
+        text: 'The man with the big scissors sells **yeot** (엿), a chewy candy made from grain. Children didn\'t need money. They brought him empty bottles, worn-out shoes or broken pots, and he gave them yeot. My dad said he once brought a pot that was still good. He got his candy, but his mother was angry when she found out.',
+      },
+      {
+        type: 'photo',
+        src: 'heyri-museum-grandparents-room-own.jpg',
+        alt: 'A room with a yellow floor and a black wardrobe inlaid with mother-of-pearl; a grandfather with a newspaper, a baby in a blue walker and a grandmother holding a red silk skirt',
+      },
+      {
+        type: 'p',
+        text: 'When I was a baby I lived in my grandma\'s hanok, and I still remember lying with my back flat on [the warm floor](https://koreatravelpath.com/blog/2026-12-06-1912/). The black wardrobe is a **jagaejang** (자개장). The shiny birds and flowers on it are cut from seashell.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'pen', text: 'Upstairs is the school' },
+      {
+        type: 'photo',
+        src: 'heyri-museum-stationery-shop-own.jpg',
+        alt: 'A crowded old stationery shop with two mannequin boys looking at notebooks, toys, marbles, teddy bears and red helmets on the shelves',
+      },
+      {
+        type: 'p',
+        text: 'Almost every primary school had a **munbanggu** (문방구) near the gate, a shop with pencils, toys and cheap sweets. I know shops like this from my own childhood too. I used to go in with a few coins and take forever to choose.',
+      },
+      {
+        type: 'photo',
+        src: 'heyri-museum-classroom-own.jpg',
+        alt: 'An old classroom with a song written on the blackboard, mannequin children raising their hands, black rubber shoes on a rack and metal lunch boxes stacked on a stove',
+      },
+      {
+        type: 'p',
+        text: 'In the classroom, look at the metal lunch boxes on the stove. In winter the children put their **dosirak** (도시락) there to warm up. My mom said the rice in the bottom box always burned, so everyone wanted a place in the middle.',
+      },
+      {
+        type: 'p',
+        text: 'On the way home my parents were still telling each other these stories. Some of them I had never heard before.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'ticket', text: 'Tickets, hours and the bus' },
+      {
+        type: 'p',
+        text: 'The museum is open from **10:00 to 18:00**. {red:It is closed on Mondays}, except when the Monday is a public holiday. It stays open on New Year\'s Day and over **Seollal** (설날). A ticket is **₩8,000**, or ₩6,000 for children from 3 years old to the end of primary school. Go in by 16:00 at the latest, so you have time to see all the floors.',
+      },
+      {
+        type: 'p',
+        text: 'The lanes are narrow and there are a lot of steps, so go slowly if your parents are with you. You can take photos without a flash or a tripod, but you can\'t bring food or drinks in.',
+      },
+      {
+        type: 'p',
+        text: 'From **Hongik University Station** (홍대입구역), exit 1, bus **2200** takes about 45 to 50 minutes to Heyri. Get off at **Heyri gate 1** (헤이리1번게이트) and walk through the village to gate 4. The museum is right there.',
+      },
+      { type: 'route', cityId: 'gyeonggi-do', pathId: 'paju', text: 'Heyri is a stop on my Paju map' },
+    ],
+  },
+  {
     id: 'first-korea-trip-winter',
     title: 'First trip to Korea in winter: a 10-day itinerary',
     description:
