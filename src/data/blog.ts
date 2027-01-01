@@ -39,6 +39,181 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    id: 'second-korea-trip-winter',
+    title: 'Second trip to Korea in winter: 10-day itinerary',
+    description:
+      'Second trip to Korea in winter: a 10-day itinerary for Seoul and the sea at Gangneung, with train times, a day with sheep and the best day to land.',
+    teaser: 'I changed my mind about Busan.',
+    icon: 'snowflake',
+    date: '2027-01-01',
+    updated: '2027-01-01',
+    keywords: ['KoreaItinerary', 'SecondTripToKorea', 'KoreaInWinter', '10DaysInKorea', 'Gangneung', 'Mukho', 'Haebangchon', 'Daegwallyeong', 'KoreaTravel'],
+    body: [
+      {
+        type: 'photo',
+        src: 'second-korea-trip-winter-plan.jpg',
+        alt: 'Drawn plan of a second Korea trip in winter, one snowy picture for each of the 10 days: Seoul, Haebangchon, Changdeokgung, Gangneung, Mukho, Gyeongpo, Snow and sheep, back to Seoul, Greenhouse and river, Home',
+      },
+      {
+        type: 'p',
+        text: 'In [my plan for a first trip](https://koreatravelpath.com/blog/first-korea-trip-winter/) I wrote that I would keep Busan for the second one. Then I made the plan for the second one, and Busan is not in it. I changed my mind, because I don\'t think Busan is the best option in winter.',
+      },
+      {
+        type: 'p',
+        text: 'I picked **Gangneung** (강릉) on the East Sea. The fast train from Seoul takes about two hours. From there you can go to a fishing town on one day and up into the snow on another, and sleep in the same bed every night.',
+      },
+      {
+        type: 'table',
+        head: ['Day', 'Daytime', 'Evening'],
+        rows: [
+          ['1', 'Land, bring the suitcase to the hotel', 'Skating in front of Seoul City Hall'],
+          ['2', 'Sleep in, then a museum', '[Haebangchon](https://koreatravelpath.com/seoul/haebangchon-evening/)'],
+          ['3', '[Changdeokgung and the Secret Garden](https://koreatravelpath.com/seoul/seoul-palaces/)', 'Changgyeonggung, then dinner in Ikseon-dong'],
+          ['4', 'Train to [Gangneung](https://koreatravelpath.com/gangwon-do/gangneung/), Anmok Coffee Street', 'Raw fish at Gangneung Port'],
+          ['5', '[Mukho](https://koreatravelpath.com/gangwon-do/donghae/): murals and lighthouse', 'Walkway over the sea, grilled fish'],
+          ['6', 'Ojukheon, soft tofu, Gyeongpo Lake', 'Gyeongpo Beach'],
+          ['7', '[Goblin fir forest and sheep farm](https://koreatravelpath.com/gangwon-do/winter-trekking/)', 'Jungang Market in Gangneung'],
+          ['8', 'Last coffee by the sea, train to Seoul', 'Charcoal sauna near Sinchon'],
+          ['9', 'Greenhouse in Magok', 'River bus and ramyeon'],
+          ['10', 'Airport train', 'Fly home'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'I left out N Seoul Tower and Myeong-dong, because I think you saw them the first time.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'bed', text: 'Before you book' },
+      {
+        type: 'p',
+        text: 'Book the same hotel near **Seoul Station** (서울역) twice, for the first three nights and the last two. Ask if they can keep your big suitcase in between, because not every hotel does. Then you take only a small bag to Gangneung, for four nights near the station there.',
+      },
+      {
+        type: 'p',
+        text: 'I would land on a Friday: 8, 15 or 22 January 2027. Then every place is open on its day. {red:Changdeokgung, Changgyeonggung, the War Memorial, the Skyvalley in Mukho and the greenhouse in Magok are all closed on Mondays.} {red:From 6 to 9 February it is Seollal} (설날), the Lunar New Year. Many small restaurants close then, and train tickets sell out.',
+      },
+      {
+        type: 'table',
+        head: ['Day', 'From and to', 'About'],
+        rows: [
+          ['1, 10', 'Airport and Seoul Station, express train', '43 min from Terminal 1'],
+          ['4', 'Seoul to Gangneung, KTX at 9:55', '2 hours'],
+          ['5', 'Gangneung to Mukho, train at 10:41, back at 18:50', '37 min each way'],
+          ['6', 'Taxis around Gyeongpo', '6 to 9 min each'],
+          ['7', 'Gangneung to Jinbu, KTX at 9:48, back at 18:04', '20 min each way'],
+          ['8', 'Gangneung to Seoul, KTX at 12:23', '2 hours 10 min'],
+          ['9', 'Magok to Yeouido, river bus', '42 min'],
+        ],
+      },
+      {
+        type: 'p',
+        text: 'These are the train times at the start of January 2027. Check them again when you buy the tickets.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'ice_skate', text: 'Days 1 to 3: the Seoul you skipped' },
+      {
+        type: 'p',
+        text: 'The rink in front of City Hall is open until 9 February 2027, and until 00:30 on a Friday night. I skated a lot as a kid, on used speed skates from my grandpa, and I fell down so many times. If you are too tired after the flight, just walk around the strawberry market next to the ice. How to get a ticket is in [my ice skating post](https://koreatravelpath.com/blog/2026-12-11-1729/).',
+      },
+      {
+        type: 'p',
+        text: 'The picture says Leeum Museum of Art for Day 2, but {red:Leeum has no exhibition until 2 March 2027}. Before that I would go to the **War Memorial of Korea** (전쟁기념관), which is a big history museum. The last entry is at 17:00.',
+      },
+      {
+        type: 'p',
+        text: 'Be in **Haebangchon** (해방촌) about an hour before sunset. You go up the **108 Stairs** (108계단), or take the small lift next to them. Dinner is under the glass roof of **Sinheung Market** (신흥시장). After that you see the city lights from the road above, and the walk ends at the lit city wall. It is 2.4 km.',
+      },
+      {
+        type: 'img',
+        src: 'changdeokgung-secret-garden-snow.jpg',
+        alt: 'A small square pavilion with green doors and red railings at Changdeokgung, snow on its tiled roof and bare trees behind it',
+        caption: 'A pavilion at Changdeokgung after a morning of snow.',
+        href: 'https://commons.wikimedia.org/wiki/File:Changdeokgung_Palace_Snow_11_(16076879592).jpg',
+        credit: { author: 'Jeon Han / Korea.net', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/' },
+      },
+      {
+        type: 'p',
+        text: '**Changdeokgung** (창덕궁) gets the whole afternoon of Day 3. You can see its Secret Garden only on a guided tour. Book it on [the Secret Garden page](https://ticket.uforus.co.kr/web/main?shopEncode=&lang=en), which opens at 10:00 six days before. Look for the English tour at 14:30, and check the time there, because there are fewer tours in winter.',
+      },
+      {
+        type: 'p',
+        text: 'A gate in the wall takes you to **Changgyeonggung** (창경궁), the palace next door. I took my wedding photos there. It has an old glass greenhouse, and it is open until 21:00, so you can stay after dark.',
+      },
+      { type: 'ad', slot: 'inArticle' },
+      { type: 'space' },
+      { type: 'h', icon: 'water_wave', text: 'Days 4 to 6: the sea in winter' },
+      {
+        type: 'p',
+        text: 'Leave your bag at the hotel and take a taxi to **Anmok Coffee Street** (안목 커피거리), about nine minutes. The cafés stand in a row along the beach. Find a seat at a window and look at the sea from there, because the wind outside is cold. Gangneung Port is at the end of the beach, and you can eat raw fish there.',
+      },
+      {
+        type: 'photo',
+        src: 'mukho-snow-sunrise.jpg',
+        alt: 'Hundreds of small houses with snow on their roofs on a hill in Mukho, a white lighthouse at the top and the sun rising over the sea behind it',
+        caption: 'Mukho on a snowy morning. Photo: Korea Tourism Organization, KOGL Type 1.',
+      },
+      {
+        type: 'p',
+        text: 'On Day 5 you walk up this hill. **Mukho** (묵호) is a fishing town, and the people who live here painted their life on the walls of the lanes, **Nongol-gil** (논골담길). You see squid, rubber boots and a grandfather carrying fish on his back.',
+      },
+      {
+        type: 'p',
+        text: 'The white lighthouse is at the top. Next to it is the **Skyvalley** (도째비골 스카이밸리), a walkway with a glass floor, with the last ticket at 16:30. Then go down to the **Haerang** (해랑) walkway over the water, which is open until 21:00. The lanes are steep, so after fresh snow I would go to **Cheongok Cave** (천곡동굴) in the same city instead.',
+      },
+      {
+        type: 'p',
+        text: 'Day 6 is the slow one. Start at **Ojukheon** (오죽헌), a house with black bamboo around it. The woman on the 50,000 won note, Shin Saimdang, lived there. Lunch is soft tofu in **Chodang** (초당), and then you walk along Gyeongpo Lake to the beach.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'ewe', text: 'Day 7: a fir forest and sheep' },
+      {
+        type: 'photo',
+        src: 'sheep-farm-feeding-own.jpg',
+        alt: 'A man in a blue jacket feeding hay from a wicker basket to a white sheep over a wooden fence, with families and more sheep behind',
+      },
+      {
+        type: 'p',
+        text: 'This is the **Daegwallyeong sheep farm** (대관령양떼목장). There was no snow when I went, but the hills are high and they turn white in winter. A snowy mountain is always pretty, so this is the day I would not skip. The sheep are mostly in the barn in the cold months, and you can feed them hay there.',
+      },
+      {
+        type: 'p',
+        text: 'In the morning you go to the fir forest at **Woljeongsa** (월정사), a temple. It is in the drama Goblin, and I had the songs of that drama stuck in my head. The other places are in [my Goblin post](https://koreatravelpath.com/blog/2026-12-09-1607/).',
+      },
+      {
+        type: 'list',
+        items: [
+          '**9:48** KTX to **Jinbu** (진부), then a taxi to the forest, 16 minutes. Walk to the temple.',
+          '**12:05** bus 226 back to Jinbu, 20 minutes. Eat something quick.',
+          '**13:00** bus 240 to **Hoenggye** (횡계), 20 minutes, then bus 440 at **13:30** to the farm, 10 minutes. The last ticket is at 16:00.',
+          '**16:15** bus 440 to Hoenggye, then bus 420 at **16:35** to Jinbu, and a short taxi to the station.',
+          '**18:04** KTX to Gangneung.',
+        ],
+      },
+      {
+        type: 'p',
+        text: '{red:There is no train back to Gangneung between 13:56 and 18:04.} Bus times can change, so ask at your hotel the day before. If this is too many buses for you, leave out the forest and take a taxi from Jinbu Station straight to the farm, about half an hour.',
+      },
+      { type: 'space' },
+      { type: 'h', icon: 'ferry', text: 'Days 8 and 9: sauna, then the river' },
+      {
+        type: 'p',
+        text: 'You are back in Seoul at 14:33 and the big suitcase is waiting. In the evening I would go to the charcoal sauna near Sinchon. It was in the first plan too, but when my body feels stiff in winter I always go to a sauna, and after four days by the cold sea I would want it again. The hot rooms are open until 21:00. [This is what it looks like inside](https://koreatravelpath.com/blog/korean-sauna-stone-oven-for-humans/).',
+      },
+      {
+        type: 'p',
+        text: 'On Day 9 sleep in, and go to the big greenhouse of **Seoul Botanic Park** (서울식물원) in Magok. The last entry is at 16:00. From there it is about 1 km on foot to the pier, and you take the **Han River Bus** (한강버스), a boat, to Yeouido around sunset.',
+      },
+      {
+        type: 'p',
+        text: '{red:The boat stops in bad weather, and from January the piers close one after another for building work.} Look at [hgbus.co.kr](https://www.hgbus.co.kr) that morning. If it does not run, take the subway to Yeouido.',
+      },
+      {
+        type: 'p',
+        text: 'I know Yeouido from winter mornings. I often ate [odeng](https://koreatravelpath.com/blog/2026-12-03-1740/) (오뎅), fish cake on a stick, at a stall there on my way to work, and took the hot broth with me in a paper cup. For your last evening I would get ramyeon at a convenience store by the river, with an egg in it.',
+      },
+    ],
+  },
+  {
     id: 'heyri-retro-museum',
     title: 'A 1970s Korean street in a Heyri museum, with my parents',
     description:
