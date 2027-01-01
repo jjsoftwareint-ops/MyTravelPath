@@ -390,7 +390,7 @@ export const cities: City[] = [
         seoDescription:
           'Walk Gyeongbokgung stop by stop on the official course, then Changdeokgung, Changgyeonggung, Deoksugung and Gyeonghuigung. Guard ceremony times, hours, night tours.',
         duration: 'Full day',
-        updated: '2026-12-16',
+        updated: '2027-01-01',
         tags: [{ icon: 'village', label: 'Traditional' }, { icon: 'moon', label: 'Night walk' }],
         whyVisit: [
           "I took my wedding photos at **Changgyeonggung**. We were lucky: the cherry blossoms were out and there were hardly any people.",
@@ -426,9 +426,9 @@ export const cities: City[] = [
             icon: '🌳',
             title: 'The Secret Garden needs a booking',
             at: 'Changdeokgung',
-            body: "**Huwon**, the Secret Garden, is seen on a guided tour only, with its own ticket on top of the Changdeokgung ticket. Book on the [Secret Garden booking page](https://ticket.uforus.co.kr/web/main?shopEncode=&lang=en) from **10:00, six days before** the date, up to the day before. Tours in English run at set times, up to 5 tickets a day, card payment only. Tours fill fast in autumn.",
-            since: 'Checked 16 December 2026.',
-            source: 'Changdeokgung booking page (ticket.uforus.co.kr), English version: booking from 10:00 six days before until the day before, tour language by session, the general ticket bought separately, up to 5 tickets a day, credit card only. Checked 12 November and 16 December 2026.',
+            body: "**Huwon**, the Secret Garden, is seen on a guided tour only, with its own ticket on top of the Changdeokgung ticket. Book on the [Secret Garden booking page](https://ticket.khs.go.kr/reservation/02/02000005) from **10:00, six days before** the date, up to the day before. Half of the 100 places on each tour are sold at the palace on the day, from 09:00. Tours in English run at set times and last 70 minutes. Be at the garden entrance on time: it is a 15-minute walk from the main gate, and {red:nobody is let in late}. Tours fill fast in autumn.",
+            since: 'Checked 1 January 2027.',
+            source: 'Changdeokgung booking page (ticket.uforus.co.kr), English version: booking from 10:00 six days before until the day before, tour language by session, the general ticket bought separately, up to 5 tickets a day, credit card only. Checked 12 November and 16 December 2026. From 1 January 2027 the old address forwards to ticket.khs.go.kr, whose Secret Garden page gives: online from 10:00 six days before until the day before, 50 places online and 50 on site per tour, ticket office from 09:00, 70 minutes, no late entry, closed Mondays. Checked 1 January 2027.',
           },
           {
             icon: '🌙',

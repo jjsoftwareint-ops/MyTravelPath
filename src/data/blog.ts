@@ -56,7 +56,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'In [my plan for a first trip](https://koreatravelpath.com/blog/first-korea-trip-winter/) I wrote that I would keep Busan for the second one. Then I made the plan for the second one, and Busan is not in it. I changed my mind, because I don\'t think Busan is the best option in winter.',
+        text: 'This is my plan for a second trip, and Busan is not in it. In [my plan for a first trip](https://koreatravelpath.com/blog/first-korea-trip-winter/) I wrote that I would keep Busan for the second one. I changed my mind, because I don\'t think Busan is the best option in winter.',
       },
       {
         type: 'p',
@@ -98,53 +98,53 @@ export const posts: Post[] = [
         rows: [
           ['1, 10', 'Airport and Seoul Station, express train', '43 min from Terminal 1'],
           ['4', 'Seoul to Gangneung, KTX at 9:55', '2 hours'],
-          ['5', 'Gangneung to Mukho, train at 10:41, back at 18:50', '37 min each way'],
+          ['5', 'Gangneung to Mukho, KTX at 9:36, back at 18:50', '35 min each way'],
           ['6', 'Taxis around Gyeongpo', '6 to 9 min each'],
-          ['7', 'Gangneung to Jinbu, KTX at 9:48, back at 18:04', '20 min each way'],
+          ['7', 'Gangneung to Jinbu, KTX at 10:14, back at 18:04', '20 min each way'],
           ['8', 'Gangneung to Seoul, KTX at 12:23', '2 hours 10 min'],
           ['9', 'Magok to Yeouido, river bus', '42 min'],
         ],
       },
       {
         type: 'p',
-        text: 'These are the train times at the start of January 2027. Check them again when you buy the tickets.',
+        text: 'These are the train times for the right weekdays at the start of January 2027. Trains on Saturday and Sunday are different, so check them again when you buy the tickets.',
       },
       { type: 'space' },
-      { type: 'h', icon: 'ice_skate', text: 'Days 1 to 3: the Seoul you skipped' },
+      { type: 'h', icon: 'ice_skate', text: 'Days 1 to 3: Seoul again' },
       {
         type: 'p',
         text: 'The rink in front of City Hall is open until 9 February 2027, and until 00:30 on a Friday night. I skated a lot as a kid, on used speed skates from my grandpa, and I fell down so many times. If you are too tired after the flight, just walk around the strawberry market next to the ice. How to get a ticket is in [my ice skating post](https://koreatravelpath.com/blog/2026-12-11-1729/).',
       },
       {
         type: 'p',
-        text: 'The picture says Leeum Museum of Art for Day 2, but {red:Leeum has no exhibition until 2 March 2027}. Before that I would go to the **War Memorial of Korea** (전쟁기념관), which is a big history museum. The last entry is at 17:00.',
+        text: 'The picture says Leeum Museum of Art for Day 2, but {red:Leeum has no exhibition until 2 March 2027}. Before that I would go to the **War Memorial of Korea** (전쟁기념관), which is a big history museum. Go there after lunch, because you should be in Haebangchon by about 16:30.',
       },
       {
         type: 'p',
-        text: 'Be in **Haebangchon** (해방촌) about an hour before sunset. You go up the **108 Stairs** (108계단), or take the small lift next to them. Dinner is under the glass roof of **Sinheung Market** (신흥시장). After that you see the city lights from the road above, and the walk ends at the lit city wall. It is 2.4 km.',
+        text: '**Haebangchon** (해방촌) is best from about an hour before sunset. You go up the **108 Stairs** (108계단), or take the small lift next to them. Dinner is under the glass roof of **Sinheung Market** (신흥시장). After that you see the city lights from the road above, and the walk ends at the lit city wall. It is 2.4 km on a steep hill, so wear shoes with grip. If there is ice, I would go to the National Museum of Korea instead, which is open late on Saturdays.',
       },
       {
         type: 'img',
         src: 'changdeokgung-secret-garden-snow.jpg',
         alt: 'A small square pavilion with green doors and red railings at Changdeokgung, snow on its tiled roof and bare trees behind it',
-        caption: 'A pavilion at Changdeokgung after a morning of snow.',
+        caption: 'Seungjaejeong (승재정), a pavilion in the Secret Garden, with snow on its roof.',
         href: 'https://commons.wikimedia.org/wiki/File:Changdeokgung_Palace_Snow_11_(16076879592).jpg',
         credit: { author: 'Jeon Han / Korea.net', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/' },
       },
       {
         type: 'p',
-        text: '**Changdeokgung** (창덕궁) gets the whole afternoon of Day 3. You can see its Secret Garden only on a guided tour. Book it on [the Secret Garden page](https://ticket.uforus.co.kr/web/main?shopEncode=&lang=en), which opens at 10:00 six days before. Look for the English tour at 14:30, and check the time there, because there are fewer tours in winter.',
+        text: '**Changdeokgung** (창덕궁) gets the whole afternoon of Day 3. The main gate is under repair, so go in by Geumhomun, the gate just to its left. You can see the Secret Garden only on a guided tour, and it needs its own ticket as well as the palace ticket. Booking opens on [the Secret Garden page](https://ticket.khs.go.kr/reservation/02/02000005) six days before, at 10:00 Korean time. Look for an English tour around 14:30. The tour takes 70 minutes, and from the gate to the garden it is a 15-minute walk. {red:Nobody is let in late.}',
       },
       {
         type: 'p',
-        text: 'A gate in the wall takes you to **Changgyeonggung** (창경궁), the palace next door. I took my wedding photos there. It has an old glass greenhouse, and it is open until 21:00, so you can stay after dark.',
+        text: 'A gate in the wall takes you to **Changgyeonggung** (창경궁), the palace next door. I took my wedding photos there. See the old glass greenhouse first, while it is light. The palace is open until 21:00, with the last entry at 20:00.',
       },
       { type: 'ad', slot: 'inArticle' },
       { type: 'space' },
       { type: 'h', icon: 'water_wave', text: 'Days 4 to 6: the sea in winter' },
       {
         type: 'p',
-        text: 'Leave your bag at the hotel and take a taxi to **Anmok Coffee Street** (안목 커피거리), about nine minutes. The cafés stand in a row along the beach. Find a seat at a window and look at the sea from there, because the wind outside is cold. Gangneung Port is at the end of the beach, and you can eat raw fish there.',
+        text: 'In Gangneung, leave your bag at the hotel and take a taxi to **Anmok Coffee Street** (안목 커피거리), about nine minutes. The cafés stand in a row along the beach. Find a seat at a window and look at the sea from there, because the wind outside is cold. Gangneung Port is at the end of the beach, and you can eat raw fish there.',
       },
       {
         type: 'photo',
@@ -154,11 +154,11 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'On Day 5 you walk up this hill. **Mukho** (묵호) is a fishing town, and the people who live here painted their life on the walls of the lanes, **Nongol-gil** (논골담길). You see squid, rubber boots and a grandfather carrying fish on his back.',
+        text: 'On Day 5 you walk up this hill. **Mukho** (묵호) is a fishing town, and the people who live here painted their life on the walls of the lanes, **Nongol-gil** (논골담길). In the paintings you see squid, rubber boots and a grandfather carrying fish on his back.',
       },
       {
         type: 'p',
-        text: 'The white lighthouse is at the top. Next to it is the **Skyvalley** (도째비골 스카이밸리), a walkway with a glass floor, with the last ticket at 16:30. Then go down to the **Haerang** (해랑) walkway over the water, which is open until 21:00. The lanes are steep, so after fresh snow I would go to **Cheongok Cave** (천곡동굴) in the same city instead.',
+        text: 'The white lighthouse is at the top. Next to it is the **Skyvalley** (도째비골 스카이밸리), a walkway with a glass floor, with the last ticket at 16:30. Then go down to the **Haerang** (해랑) walkway over the water, which is open until 21:00. {red:It closes in bad weather.} The lanes are steep, so after fresh snow I would go to **Cheongok Cave** (천곡동굴) instead. It is in Donghae, the city Mukho belongs to. If you are finished early, there is also a KTX back at 17:15.',
       },
       {
         type: 'p',
@@ -167,22 +167,22 @@ export const posts: Post[] = [
       { type: 'space' },
       { type: 'h', icon: 'ewe', text: 'Day 7: a fir forest and sheep' },
       {
+        type: 'p',
+        text: 'In the morning you go to the fir forest at **Woljeongsa** (월정사), a temple. It is in the drama Goblin, and I had the songs of that drama stuck in my head. The other places are in [my Goblin post](https://koreatravelpath.com/blog/2026-12-09-1607/).',
+      },
+      {
         type: 'photo',
         src: 'sheep-farm-feeding-own.jpg',
         alt: 'A man in a blue jacket feeding hay from a wicker basket to a white sheep over a wooden fence, with families and more sheep behind',
       },
       {
         type: 'p',
-        text: 'This is the **Daegwallyeong sheep farm** (대관령양떼목장). There was no snow when I went, but the hills are high and they turn white in winter. A snowy mountain is always pretty, so this is the day I would not skip. The sheep are mostly in the barn in the cold months, and you can feed them hay there.',
-      },
-      {
-        type: 'p',
-        text: 'In the morning you go to the fir forest at **Woljeongsa** (월정사), a temple. It is in the drama Goblin, and I had the songs of that drama stuck in my head. The other places are in [my Goblin post](https://koreatravelpath.com/blog/2026-12-09-1607/).',
+        text: 'This is the **Daegwallyeong sheep farm** (대관령양떼목장). There was no snow when I went, but the hills are high and they are often white in winter. A snowy mountain is always pretty. The sheep are mostly in the barn in the cold months, and you can feed them hay there.',
       },
       {
         type: 'list',
         items: [
-          '**9:48** KTX to **Jinbu** (진부), then a taxi to the forest, 16 minutes. Walk to the temple.',
+          '**10:14** KTX to **Jinbu** (진부), then a taxi to the forest, 16 minutes. Walk to the temple, about 1 km.',
           '**12:05** bus 226 back to Jinbu, 20 minutes. Eat something quick.',
           '**13:00** bus 240 to **Hoenggye** (횡계), 20 minutes, then bus 440 at **13:30** to the farm, 10 minutes. The last ticket is at 16:00.',
           '**16:15** bus 440 to Hoenggye, then bus 420 at **16:35** to Jinbu, and a short taxi to the station.',
@@ -191,13 +191,13 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: '{red:There is no train back to Gangneung between 13:56 and 18:04.} Bus times can change, so ask at your hotel the day before. If this is too many buses for you, leave out the forest and take a taxi from Jinbu Station straight to the farm, about half an hour.',
+        text: '{red:There is no train back to Gangneung between 13:56 and 18:04.} Bus times can change, so ask at your hotel the day before. If this is too many buses for you, leave out the forest and take a taxi from Jinbu Station straight to the farm, about half an hour. Take a taxi back too, and you can catch the 13:56 train.',
       },
       { type: 'space' },
       { type: 'h', icon: 'ferry', text: 'Days 8 and 9: sauna, then the river' },
       {
         type: 'p',
-        text: 'You are back in Seoul at 14:33 and the big suitcase is waiting. In the evening I would go to the charcoal sauna near Sinchon. It was in the first plan too, but when my body feels stiff in winter I always go to a sauna, and after four days by the cold sea I would want it again. The hot rooms are open until 21:00. [This is what it looks like inside](https://koreatravelpath.com/blog/korean-sauna-stone-oven-for-humans/).',
+        text: 'You are back in Seoul at 14:33 and the big suitcase is waiting. In the evening I would go to **Forest Herbal Land** (숲속한방랜드), the charcoal sauna near Sinchon. It was in the first plan too. I often go to a sauna in winter when my body feels stiff, so I put it in again. The hot rooms are open until 21:00. [This is what it looks like inside](https://koreatravelpath.com/blog/korean-sauna-stone-oven-for-humans/).',
       },
       {
         type: 'p',
