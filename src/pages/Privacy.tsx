@@ -102,7 +102,8 @@ export default function Privacy() {
         <p>
           Your light or dark theme choice is kept in your browser's local
           storage. It never leaves your device and can be cleared through your
-          browser settings. The same storage keeps the date of your last visit.
+          browser settings. The same storage keeps the
+          locations you tick on a path page and the date of your last visit.
           When you come back on a later day, GoatCounter receives one anonymous
           “returning visitor” count, without the date or anything that
           identifies you.

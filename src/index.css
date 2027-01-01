@@ -1368,6 +1368,39 @@ button.cta {
   font-weight: 700;
 }
 
+/* The checkbox at the right end of a location (PlaceCheck.tsx): the text keeps clear of it, a notice box under
+   the location still takes the full width */
+.guide .place-hint {
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.guide .place-item {
+  position: relative;
+}
+.place-text {
+  padding-right: 40px;
+}
+.place-check {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+.place-check input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
 /* Highlighted words and hashtags inside guide text (see RichText.tsx) */
 .hl {
   color: var(--accent);

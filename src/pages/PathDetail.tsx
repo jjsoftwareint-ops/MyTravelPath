@@ -15,6 +15,7 @@ import RichText from "../components/RichText";
 import Layout from "../components/Layout";
 import MapOverlay from "../components/MapOverlay";
 import MoreWalks from "../components/MoreWalks";
+import PlaceCheck from "../components/PlaceCheck";
 import ShareLink from "../components/ShareLink";
 import { track } from "../events";
 import SocialLinks from "../components/SocialLinks";
@@ -419,19 +420,30 @@ export default function PathDetail() {
                     <h3 id="locations">
                       <Emoji name="round_pushpin" size={20} /> The Locations
                     </h3>
+                    <p className="place-hint">
+                      Tick the places you want to visit, or the ones you have
+                      been to. Your ticks stay in this browser.
+                    </p>
                     {noticesBlock}
                     {path.guide.groups.map((group, gi) => {
                       const items = group.places.map((place) => (
-                        <li key={place}>
-                          <GuideLine
-                            text={place}
-                            city={
-                              group.color && !city.theme
-                                ? city.name.replace(/-do$/, "")
-                                : undefined
-                            }
-                            onPlace={setPlaceQuery}
-                            onLink={setPopup}
+                        <li key={place} className="place-item">
+                          <div className="place-text">
+                            <GuideLine
+                              text={place}
+                              city={
+                                group.color && !city.theme
+                                  ? city.name.replace(/-do$/, "")
+                                  : undefined
+                              }
+                              onPlace={setPlaceQuery}
+                              onLink={setPopup}
+                            />
+                          </div>
+                          <PlaceCheck
+                            cityId={city.id}
+                            pathId={path.id}
+                            line={place}
                           />
                         </li>
                       ));
@@ -459,19 +471,30 @@ export default function PathDetail() {
                     <h3 id="locations">
                       <Emoji name="round_pushpin" size={20} /> The Locations
                     </h3>
+                    <p className="place-hint">
+                      Tick the places you want to visit, or the ones you have
+                      been to. Your ticks stay in this browser.
+                    </p>
                     {noticesBlock}
                     <ol id="locations-list">
                       {path.guide.route.map((step, i) => (
-                        <li key={step}>
-                          <GuideLine
-                            text={step}
-                            city={
-                              city.theme
-                                ? undefined
-                                : city.name.replace(/-do$/, "")
-                            }
-                            onPlace={setPlaceQuery}
-                            onLink={setPopup}
+                        <li key={step} className="place-item">
+                          <div className="place-text">
+                            <GuideLine
+                              text={step}
+                              city={
+                                city.theme
+                                  ? undefined
+                                  : city.name.replace(/-do$/, "")
+                              }
+                              onPlace={setPlaceQuery}
+                              onLink={setPopup}
+                            />
+                          </div>
+                          <PlaceCheck
+                            cityId={city.id}
+                            pathId={path.id}
+                            line={step}
                           />
                           {noticesAt(i)}
                         </li>
