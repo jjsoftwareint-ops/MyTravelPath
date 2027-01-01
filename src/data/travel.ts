@@ -418,9 +418,9 @@ export const cities: City[] = [
             icon: '🚧',
             title: 'Changdeokgung: enter by the side gate',
             at: 'Changdeokgung',
-            body: "The main gate, **Donhwamun**, is under repair until about October 2028. Enter by **Geumhomun**, the gate just to its left. Open **09:00–17:30** from November to January (last entry 16:30). {red:Closed on Mondays}.",
-            since: 'Checked 2 December 2026.',
-            source: 'YTN report of 9 November 2026 and Naver Map on the repair; Seoul city articles on hours and closing day. Checked 12 November 2026. Hours re-checked on the Royal Palaces office visitor guide (Nov–Jan 09:00–17:30, last entry 16:30), 2 December 2026.',
+            body: "The main gate, **Donhwamun**, is under repair until about October 2028. Enter by **Geumhomun**, the gate just to its left. Open **09:00–17:30** from November to January (last entry 16:30) and **09:00–18:00** from February to May (last entry 17:00). {red:Closed on Mondays}.",
+            since: 'Checked 1 January 2027.',
+            source: 'YTN report of 9 November 2026 and Naver Map on the repair; Seoul city articles on hours and closing day. Checked 12 November 2026. Hours re-checked on the Royal Palaces office visitor guide (Nov–Jan 09:00–17:30, last entry 16:30), 2 December 2026. 1 January 2027: hours by month re-checked on royal.khs.go.kr (Feb–May 09:00–18:00, last entry 17:00).',
           },
           {
             icon: '🌳',
@@ -447,10 +447,10 @@ export const cities: City[] = [
           },
           {
             icon: '🎟️',
-            title: 'Tickets',
-            body: "Gyeongbokgung and Changdeokgung **₩3,000**, Changgyeonggung and Deoksugung **₩1,000**; the Secret Garden costs extra. Gyeonghuigung has no ticket. Visitors in hanbok, and foreigners aged 18 or under or 65 and over, go in without a ticket. A price rise planned for **1 January 2027** is on hold: no new prices or date have been announced, and free entry in hanbok is under review.",
-            since: 'Checked 2 December 2026.',
-            source: 'News reports of May and August 2026 on prices. The Korea Times (8 October 2026) and SBS Biz: the Korea Heritage Service lists the rise and its timing as undecided; no announcement found by 2 December 2026.',
+            title: "Tickets: at the gate or online with a QR code",
+            body: "Gyeongbokgung and Changdeokgung **₩3,000**, Changgyeonggung and Deoksugung **₩1,000**; the Secret Garden costs extra. Gyeonghuigung has no ticket. Visitors in hanbok, and foreigners aged 18 or under or 65 and over, go in without a ticket. Since **1 January 2027** you can also buy palace tickets in advance at [ticket.khs.go.kr](https://ticket.khs.go.kr) and **enter with the QR code** on your phone. Prices did not rise on 1 January: a rise is still under discussion, with no amount or date.",
+            since: 'Checked 1 January 2027.',
+            source: 'News reports of May and August 2026 on prices. The Korea Times (8 October 2026) and SBS Biz: the Korea Heritage Service lists the rise and its timing as undecided; no announcement found by 2 December 2026. 1 January 2027: press release of the Royal Palaces and Tombs Center, 29 December 2026 (royal.khs.go.kr, Korean and English): online booking at ticket.khs.go.kr and QR entry from 1 January 2027. News reports of 28 December 2026: the price rise is still undecided.',
           },
           {
             icon: '🔗',
@@ -571,7 +571,7 @@ export const cities: City[] = [
         seoDescription:
           'Climb Inwangsan along the Seoul fortress wall for views over Gyeongbokgung and the whole city. Free map with the route, pins and tips.',
         duration: '2.5h',
-        updated: '2026-12-15',
+        updated: '2027-01-01',
         tags: [
           { icon: 'hiker', label: 'Hiking' },
           { icon: 'sunset', label: 'Evening walk' },
@@ -593,10 +593,10 @@ export const cities: City[] = [
         notices: [
           {
             icon: '🔥',
-            title: "Fire-prevention season until 15 December",
-            body: "The autumn fire-prevention period runs until **15 December 2026**. Inwangsan is not a national park, and **no closure of its trails was announced**, but Jongno-gu can restrict paths on dry, windy days. If you add a Bukhansan hike, only the 1 km Darakwon–Eunseokam section was closed this autumn. Spring brings another fire-prevention period. The mountain has no gates or opening hours.",
-            since: "Checked 15 December 2026.",
-            source: "Korea Forest Service and the national park closure list for 2026, checked 29 October 2026. Korea National Park Service closures 15 November–15 December 2026 (Metro Seoul, 1 November 2026; News1, 13 November 2026, for Bukhansan's Darakwon–Eunseokam section); no Inwangsan closure or extension found in Korean searches, 15 December 2026.",
+            title: "Fire-prevention seasons: spring and late autumn",
+            body: "The seasons are usually **1 February to 15 May** and **1 November to 15 December**. Inwangsan is not a national park, and **no closure of its trails was announced last autumn**, but Jongno-gu can restrict paths on dry, windy days. The mountain has no gates or opening hours.",
+            since: 'Checked 1 January 2027.',
+            source: "Korea Forest Service and the national park closure list for 2026, checked 29 October 2026. Korea National Park Service closures 15 November–15 December 2026 (Metro Seoul, 1 November 2026; News1, 13 November 2026, for Bukhansan's Darakwon–Eunseokam section); no Inwangsan closure or extension found in Korean searches, 15 December 2026. 1 January 2027: the dates are the usual national fire-prevention seasons; no Jongno-gu notice for spring 2027 found.",
           },
           {
             icon: '📚',
@@ -1045,7 +1045,7 @@ export const cities: City[] = [
         seoDescription:
           'What to do in Seoul when it rains or freezes: a botanic-park greenhouse, malls, museums, the Han River Bus and a jjimjilbang. Cafés and restaurants checked, map included.',
         duration: 'Full day',
-        updated: '2026-12-15',
+        updated: '2027-01-01',
         tags: [{ icon: 'rainy', label: 'Rainy day' }],
         whyVisit: [
           "A rainy day in Seoul with **a greenhouse in the middle of the city, eight big museums and a sauna in the woods** on the same map.",
@@ -1063,9 +1063,9 @@ export const cities: City[] = [
           {
             icon: '🚫',
             title: 'Closed on Mondays',
-            body: "{red:Closed every Monday}: Seoul Botanic Park's greenhouse and theme gardens (the open parkland stays open), the War Memorial of Korea and Leeum Museum of Art. The Seoul Museum of History and LG Arts Center Seoul usually {red:close on Mondays} too. Plan these for Tuesday to Sunday. The National Palace Museum {red:closes on the last Monday of each month}, and the National Museum of Korea's galleries {red:close on Monday 7 December 2026}. Public holidays can change the closing day.",
-            since: "Checked 2 December 2026.",
-            source: 'Opening hours as listed on Naver Map, checked 24 October 2026; the Botanic Park closure also matches its official site. 2 December 2026: Monday closures re-checked on Naver Map; National Palace Museum last-Monday closure from its official site (gogung.go.kr) and Naver Map, in force since March 2026 (Daum/Yonhap, 8 February 2026); National Museum of Korea gallery closure on 7 December from museum.go.kr and Naver Map. Public holidays can change the closing day.',
+            body: "{red:Closed every Monday}: Seoul Botanic Park's greenhouse and theme gardens (the open parkland stays open), the War Memorial of Korea and Leeum Museum of Art. The Seoul Museum of History and LG Arts Center Seoul usually {red:close on Mondays} too. Plan these for Tuesday to Sunday. The National Palace Museum {red:closes on the last Monday of each month}, and the National Museum of Korea's galleries {red:close on the first Monday of March, June, September and December}; the whole museum {red:closes on 1 January, Seollal and Chuseok}. Public holidays can change the closing day.",
+            since: 'Checked 1 January 2027.',
+            source: 'Opening hours as listed on Naver Map, checked 24 October 2026; the Botanic Park closure also matches its official site. 2 December 2026: Monday closures re-checked on Naver Map; National Palace Museum last-Monday closure from its official site (gogung.go.kr) and Naver Map, in force since March 2026 (Daum/Yonhap, 8 February 2026); National Museum of Korea gallery closure on 7 December from museum.go.kr and Naver Map. Public holidays can change the closing day. 1 January 2027: museum.go.kr lists 1 January, Seollal and Chuseok as closed, and gallery closures on 1 June, 7 September and 7 December 2026 (first Mondays); the 2027 dates are not published yet.',
           },
           {
             icon: '🎟️',
@@ -1261,7 +1261,7 @@ export const cities: City[] = [
         seoDescription:
           'The real KPop Demon Hunters filming locations in Seoul on one map: N Seoul Tower, Bukchon, the Naksan wall and COEX, with Lotte World for kids.',
         duration: '2 days',
-        updated: '2026-12-21',
+        updated: '2027-01-01',
         tags: ['👨‍👩‍👧 With kids', '🎬 KPop Demon Hunters'],
         image: 'seoul-with-kids.jpg',
         imageCredit: 'Photo: kallerna · CC BY-SA 4.0',
@@ -1316,11 +1316,11 @@ export const cities: City[] = [
           },
           {
             icon: '🛷',
-            title: "The sledding hill opens on 31 December",
+            title: "The sledding hill runs until 14 February",
             at: 'HUNTR/X',
-            body: "{red:Too warm to make snow: the Ttukseom sledding hill now opens on 31 December}, a week later than planned, and the date can move again. Then it runs daily to **14 February**, **09:00–17:00**, and to **20:00 on 1–3 January**, for **₩6,000** at any age. {red:The slope closes for grooming for about an hour around midday.} Under 36 months get in free but cannot ride.",
-            since: 'Checked 21 December 2026.',
-            source: '21 December 2026: News1 (news1.kr/local/moi/6393773) and Kyunghyang (khan.co.kr/article/202612211432001): opening moved again from 24 to 31 December, artificial snow about 10% made, finish planned by 30 December; then daily 09:00–17:00 to 14 February, Ttukseom to 20:00 on 1–3 January; ₩6,000, under 36 months free (Kyunghyang); may change again with the weather. Vegan News 418021, 7 December 2026 (Hangang Park office): Ttukseom and Yeouido sledding hills 18 December to 14 February 2027, 09:00–17:00, slope closed 12:00–12:45, ₩6,000 for all ages, under 36 months free entry but no sledding; may change with weather or fine-dust measures. The Hangang Park facility page (probably the 2025–26 season) gives 13:00–14:00 for the grooming break, so the page says only "around midday". News report of 15 December 2026 (Nate news 20261215n01208): opening moved from 18 to 24 December for lack of artificial snow.',
+            body: "The Ttukseom sledding hill runs daily to **14 February**, **09:00–17:00**, and to **20:00 on 1–3 January**, for **₩6,000** at any age. {red:The slope closes for grooming 12:00–13:00.} Under 36 months get in free but cannot ride. It can close on warm days or when the air is bad, so check before you go.",
+            since: 'Checked 1 January 2027.',
+            source: '21 December 2026: News1 (news1.kr/local/moi/6393773) and Kyunghyang (khan.co.kr/article/202612211432001): opening moved again from 24 to 31 December, artificial snow about 10% made, finish planned by 30 December; then daily 09:00–17:00 to 14 February, Ttukseom to 20:00 on 1–3 January; ₩6,000, under 36 months free (Kyunghyang); may change again with the weather. Vegan News 418021, 7 December 2026 (Hangang Park office): Ttukseom and Yeouido sledding hills 18 December to 14 February 2027, 09:00–17:00, slope closed 12:00–12:45, ₩6,000 for all ages, under 36 months free entry but no sledding; may change with weather or fine-dust measures. The Hangang Park facility page (probably the 2025–26 season) gives 13:00–14:00 for the grooming break, so the page says only "around midday". News report of 15 December 2026 (Nate news 20261215n01208): opening moved from 18 to 24 December for lack of artificial snow. 1 January 2027: Hangang Park notice: 31 December to 14 February, 09:00–17:00, slope closed 12:00–13:00, 6,000 won. No report yet that confirms the opening on 31 December.',
           },
         ],
         guide: {
@@ -1513,7 +1513,7 @@ export const cities: City[] = [
         seoDescription:
           'Four Busan walks on one map: the Igidae cliff path to Oryukdo Skywalk, Huinnyeoul to the Taejongdae lighthouse, the Songdo cloud bridge and the Geumjeongsanseong hike.',
         duration: '1–4h each',
-        updated: '2026-12-27',
+        updated: '2027-01-01',
         tags: [{ icon: 'hiking', label: 'Trekking' }],
         image: 'busan-coast.jpg',
         imageCredit: 'Photo: travel oriented · CC BY-SA 2.0',
@@ -1550,11 +1550,11 @@ export const cities: City[] = [
           },
           {
             icon: '🎟️',
-            title: 'Songdo Yonggung Cloud Bridge tickets and hours',
+            title: 'Songdo Yonggung Cloud Bridge: tickets, closed 1st and 3rd Mondays',
             at: 'Songdo',
-            body: "Open every day **09:00–17:30**, last entry **17:00**. Entry **₩1,000**, free under 7. {red:Closed on 7 December 2026} and in bad weather. The Cloud Walkway at the beach is free, **06:00–23:00**.",
-            since: 'Checked 16 November 2026.',
-            source: 'Naver Map places 1202664243 (hours, ₩1,000 price list, irregular closure 12/07) and 38501595 (Cloud Walkway 06:00–23:00); whatmytrip lists the same ₩1,000 and free under 7. Checked 16 November 2026.',
+            body: "Open **09:00–17:30** from October to February and **09:00–18:00** from March to September, last entry 30 minutes before closing. Entry **₩1,000**, free under 7. {red:Closed on the first and third Monday of each month} (the next day if that Monday is a public holiday), {red:on Seollal and Chuseok day} and in bad weather. The Cloud Walkway at the beach is free, **06:00–23:00**.",
+            since: 'Checked 1 January 2027.',
+            source: 'Naver Map places 1202664243 (hours, ₩1,000 price list, irregular closure 12/07) and 38501595 (Cloud Walkway 06:00–23:00); whatmytrip lists the same ₩1,000 and free under 7. Checked 16 November 2026. 1 January 2027: official Busan Seo-gu page (bsseogu.go.kr/tour, dataSid=204104): hours, last entry and regular closing days.',
           },
           {
             icon: '⏰',
@@ -1631,7 +1631,7 @@ export const cities: City[] = [
         seoDescription:
           "Busan's must-sees on one map: the Gwangalli night walk under the lit bridge, the Dadaepo sunset, Gamcheon and Huinnyeoul villages, Nampo-dong markets, Haedong Yonggungsa, Beomeosa, the Dongbaek Island night views and the Songdo cloud bridge.",
         duration: '2h walk',
-        updated: '2026-12-27',
+        updated: '2027-01-01',
         tags: [{ icon: 'moon', label: 'Night walk' }, { icon: 'hot', label: 'Hot place' }],
         whyVisit: [
           "A long beach with **a bridge lit in colour across the whole bay**, chicken and beer on the sand, and a fish market where you buy dinner downstairs and eat it on the steps.",
@@ -1653,11 +1653,11 @@ export const cities: City[] = [
           busanCashlessBus,
           {
             icon: '🌃',
-            title: 'Starry Sea Busan Night Market: seasonal, 2026 dates have ended',
+            title: "Hwamyeong night market: seasonal, next season planned from March",
             at: "Starry Sea",
-            body: "The night market at **Hwamyeong Eco Park** is seasonal. In 2026 it ran **10–14 June** and **26 September to 18 October**, Thursday to Saturday 17:00–22:00 and Sunday 16:00–21:00. {red:Both 2026 seasons are over} and no new dates are announced. Check [Visit Busan](https://www.visitbusan.net/v/7DND) or Instagram @starrynightbusan.",
-            since: "Checked 2 December 2026.",
-            source: 'Visit Busan event page and Busan city press releases. Checked 25 October 2026. Re-checked 2 December 2026: Visit Busan still lists 26 September – 18 October 2026, and no winter season or 2027 dates on busan.go.kr.',
+            body: "The **Starry Sea Busan Night Market** at Hwamyeong Eco Park is seasonal, and {red:there is none in winter}. In 2026 it ran **10–14 June** and **26 September to 18 October**. For 2027 the district, Buk-gu, plans a much longer season: **Fridays and Saturdays from March to June** and again in **September and October**. Exact dates and hours are not announced yet, so check [Visit Busan](https://www.visitbusan.net/v/7DND) before you go.",
+            since: 'Checked 1 January 2027.',
+            source: 'Visit Busan event page and Busan city press releases. Checked 25 October 2026. Re-checked 2 December 2026: Visit Busan still lists 26 September – 18 October 2026, and no winter season or 2027 dates on busan.go.kr. 1 January 2027: Korea Time News 1341504, 8 December 2026 (Buk-gu office): 52 days in 2027, every Friday and Saturday in March–June and September–October, by the lotus ponds at Hwamyeong Eco Park, under the new name Geumbit Noeul Night Market.',
           },
           {
             icon: '⛲',
@@ -2237,7 +2237,7 @@ export const cities: City[] = [
         seoTitle: 'Jeju Olle Trail 17: Gwangnyeong to Jeju City',
         seoDescription: 'Olle Trail route 17, 19 km from Gwangnyeong to Jeju City: Musucheon gorge, Dodu-bong and Dongmun Market, with stamps, toilets and cafés mapped.',
         duration: '1 day',
-        updated: '2026-12-02',
+        updated: '2027-01-01',
         tags: [{ icon: 'hiking', label: 'Trekking' }],
         image: 'olle17.jpg',
         imageCredit: 'Photo: Jeju Olle Foundation · CC BY-SA 4.0',
@@ -2266,9 +2266,9 @@ export const cities: City[] = [
             icon: '🏯',
             title: "Jeju Mokgwana: ticket for the restored offices, Gwandeokjeong is free",
             at: "Mokgwana",
-            body: "**Gwandeokjeong** pavilion: open plaza, free. Restored **Jeju Mokgwana** offices behind it: **₩1,500**, **09:00–18:00** daily, last ticket 17:30. Some years it is free in the evenings from May to October; not confirmed for 2026. Tel. 064-710-6717.",
-            since: "Checked 2 December 2026.",
-            source: "Visit Jeju and Naver Map, tel. 064-710-6717. Checked 29 October 2026. Re-checked 2 December 2026: ktriptips listing updated 29 June 2026 (09:00–18:00, adult ₩1,500, open every day).",
+            body: "**Gwandeokjeong** pavilion: open plaza, free. Restored **Jeju Mokgwana** offices behind it: **₩1,500**, **09:00–18:00** daily, last ticket 17:30. From May to October it also opens free in the evenings, **Wednesday to Sunday 18:00–21:00** (2026 dates; 2027 not announced yet). Tel. 064-710-6717.",
+            since: 'Checked 1 January 2027.',
+            source: "Visit Jeju and Naver Map, tel. 064-710-6717. Checked 29 October 2026. Re-checked 2 December 2026: ktriptips listing updated 29 June 2026 (09:00–18:00, adult ₩1,500, open every day). 1 January 2027: 2026 evening opening 1 May to 31 October, every day except Monday and Tuesday, 18:00–21:00, free.",
           },
         ],
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1cMhDeaaSQ67KAfCaduH2pO01t-d9Rt0',
@@ -2888,7 +2888,7 @@ export const cities: City[] = [
         tags: [{ icon: 'dmz', label: 'DMZ' }, { icon: 'art', label: 'Art village' }],
         image: 'paju.jpg',
         imageCredit: 'Photo: 한국문화관광연구원 · CC0',
-        updated: '2026-12-30',
+        updated: '2027-01-01',
         keywords: ['Paju', 'Gyeonggi', 'DayTripFromSeoul', 'DMZ', 'DMZTrain', 'Imjingak', 'HeyriArtVillage', 'PajuBookCity', 'GamaksanSuspensionBridge', 'MajangLake', 'PajuPremiumOutlets', 'KoreaTravel'],
         whyVisit: [
           "**A gondola over the Imjin River, a walk down into the 3rd Tunnel, and a window straight into Kaesong.** All of it is an hour from Seoul.",
@@ -2905,11 +2905,11 @@ export const cities: City[] = [
         notices: [
           {
             icon: '🛂',
-            title: 'DMZ tour: no online booking in December, passport, closed Mondays',
+            title: "DMZ tour: January tickets at Imjingak only, passport, closed Mondays",
             at: "Imjingak",
-            body: "The tour to the **3rd Tunnel** and **Dora Observatory** leaves from the Imjingak ticket office, Tue–Sun **09:00–14:30**; {red:closed Mondays}, {red:on weekday public holidays} and {red:on Seollal and Chuseok days}. Foreign visitors need the **original passport** or a Korean residence card; photos and screenshots are not accepted. Walking into the tunnel ₩9,200, with the monorail ₩12,200. No foreign concessions, no photos on the course. {red:Online booking is paused for all of December} while the fares are reworked, so buy your ticket at the Imjingak office on the day; booking opens again on **2 January 2027**, and {red:the fares change on 1 January 2027}. {red:On Wed 23 December the walkway into the 3rd Tunnel is closed} for duct work. Ticket office: 031-954-0303.",
-            since: "Checked 15 December 2026.",
-            source: 'Paju city DMZ site (dmz.paju.go.kr) and Naver Map, checked 30 October 2026. Re-checked 2 December 2026 on dmz.paju.go.kr: visitor guide (closing days, ID rules, ticket hours), fee table unchanged, and two notice images of 26 November 2026, read by the lead: "DMZ 평화관광 예약 중단 안내" (December bookings paused for the fare overhaul, normal booking from Sat 2 Jan 2027) and "제3땅굴 도보로 관람 통제" (walkway closed Wed 23 Dec 2026 for duct work, on-site tickets only during the period). No news report found. Re-checked 15 December 2026: the dmz.paju.go.kr home page still shows the pop-up "12월 예약 중지" and the 27 November notice "DMZ 평화관광 예약 일시 중단 안내 (정상운영·현장매표만 가능)"; Korea Time News reports Paju\'s fee change for the 3rd Tunnel and Dora Observatory from 1 January 2027.',
+            body: "The tour to the **3rd Tunnel** and **Dora Observatory** leaves from the Imjingak ticket office, Tue–Sun **09:00–14:30**; {red:closed Mondays}, {red:on weekday public holidays} and {red:on Seollal and Chuseok days}. Foreign visitors need the **original passport** or a Korean residence card; photos and screenshots are not accepted. An adult ticket is **₩12,000** walking into the tunnel, **₩15,000** with the shuttle lift. No foreign concessions, no photos on the course. {red:No online booking for January 2027}: buy your ticket at the Imjingak office on the day, and come early. Online booking opens again on **3 January** for visits in February. Ticket office: 031-954-0303.",
+            since: 'Checked 1 January 2027.',
+            source: 'Paju city DMZ site (dmz.paju.go.kr) and Naver Map, checked 30 October 2026. Re-checked 2 December 2026 on dmz.paju.go.kr: visitor guide (closing days, ID rules, ticket hours), fee table unchanged, and two notice images of 26 November 2026, read by the lead: "DMZ 평화관광 예약 중단 안내" (December bookings paused for the fare overhaul, normal booking from Sat 2 Jan 2027) and "제3땅굴 도보로 관람 통제" (walkway closed Wed 23 Dec 2026 for duct work, on-site tickets only during the period). No news report found. Re-checked 15 December 2026: the dmz.paju.go.kr home page still shows the pop-up "12월 예약 중지" and the 27 November notice "DMZ 평화관광 예약 일시 중단 안내 (정상운영·현장매표만 가능)"; Korea Time News reports Paju\'s fee change for the 3rd Tunnel and Dora Observatory from 1 January 2027. 1 January 2027: official notice on dmz.paju.go.kr (board_key=520): new fares from 1 January 2027 (adults and foreigners 12,000 on foot, 15,000 with the shuttle lift), January visits on-site tickets only, online booking from Sunday 3 January for February visits.',
           },
           {
             icon: '🚆',
@@ -2929,11 +2929,11 @@ export const cities: City[] = [
           },
           {
             icon: '🎟️',
-            title: 'Peace Gondola fares',
+            title: 'Peace Gondola: fares, closed 18–20 January',
             at: "Imjingak",
-            body: "The gondola over the Imjin River: **09:00–18:00** daily (booking sites say 19:00 at weekends), last tickets 30 minutes before closing. {red:Closed the first Monday} of March, June, September and December for safety checks, so {red:closed on Monday 7 December 2026}. Return ticket adult **₩12,000**, child ₩10,000; glass-floor crystal cabin ₩15,000 / ₩13,000.",
-            since: "Checked 2 December 2026.",
-            source: 'dmzgondola.com and Naver Map, checked 30 October 2026. Re-checked 2 December 2026: dmzgondola.com lists 09:00–18:00 every day, the same fares and a safety-check closure on 7 December; booking sites (waug) give 19:00 at weekends and last tickets 30 minutes before closing.',
+            body: "The gondola over the Imjin River: **09:00–18:00** daily (booking sites say 19:00 at weekends), last tickets 30 minutes before closing. {red:Closed the first Monday} of March, June, September and December for safety checks, and {red:closed 18–20 January 2027} for the yearly safety inspection. Return ticket adult **₩12,000**, child ₩10,000; glass-floor crystal cabin ₩15,000 / ₩13,000.",
+            since: 'Checked 1 January 2027.',
+            source: 'dmzgondola.com and Naver Map, checked 30 October 2026. Re-checked 2 December 2026: dmzgondola.com lists 09:00–18:00 every day, the same fares and a safety-check closure on 7 December; booking sites (waug) give 19:00 at weekends and last tickets 30 minutes before closing. 1 January 2027: dmzgondola.com home page and its notice of 24 December 2026: closed 18–20 January 2027 for the national safety inspection; 09:00–18:00 otherwise.',
           },
           {
             icon: '⛵',
@@ -3456,7 +3456,7 @@ export const cities: City[] = [
         seoDescription:
           'Easy snow walks and cable cars in Gangwon-do: Seoraksan, the Goblin fir forest at Odaesan, the Balwangsan skywalk, Wondae-ri birch forest, sheep farms and hot springs.',
         duration: 'Day trips, 1–2 days',
-        updated: '2026-12-29',
+        updated: '2027-01-01',
         tags: [{ icon: 'snow', label: 'Snow walks' }, { icon: 'cablecar', label: 'Cable cars' }],
         image: 'gangwon-winter.jpg',
         imageCredit: 'Photo: Sohyeon Bak · CC BY-SA 3.0',
@@ -3495,9 +3495,9 @@ export const cities: City[] = [
             icon: '⏰',
             title: 'Cable cars stop in strong wind',
             at: 'Seorak cable car',
-            body: "All three cable cars **stop in strong wind**, and the Seorak cable car changes its hours day by day. Check the operator's website the day before, and go up in the morning. Heavy snow closed every Seoraksan trail on 14 December. Since **19 December** part of the park is open again, the **Biseondae** trail up to Daecheongbong among them; {red:other trails, such as Oseam to Bongjeongam and Madeungnyeong to Hangyeryeong, are still closed} until safety checks end. **Check the Korea National Park Service closure page (knps.or.kr) that morning** before you go.",
-            since: 'Checked 21 December 2026.',
-            source: 'Vegan News 425528, 19 December 2026 (Seoraksan National Park office): from 04:00 on 19 December Osaek–Daecheongbong, Biseondae–Huiungak–Jungcheong–Daecheongbong and Baekdamsa–Suryeomdong reopened; Oseam–Bongjeongam, Daeseung Falls–Daeseungnyeong, Madeungnyeong–Hangyeryeong and others stay closed; the 23 December 22:00 shown on the KNPS page is a system entry, not a reopening time. Earlier, Vegan News: all Seoraksan trails closed from 01:00 on 14 December 2026 under a heavy-snow warning, Heullimgol and Heundeulbawi included; KNPS listed 04:00 on 16 December as the planned end, subject to safety checks. Checked 15 December 2026. sorakcablecar.co.kr (about 5 min, round trip only); travel listings for Balwangsan and Samaksan (wind closures, hours disagree between resellers, so none given). Earlier: Seoraksan 2026 fire-season closure (15 Nov–15 Dec, 11 high sections; Sogongwon–Biseondae, Ulsanbawi and Jujeongol open): LG HelloVision news and supple.kr, plus the 2026 national-park closure list on hiking.kworks.co.kr, checked 2 December 2026.',
+            body: "All three cable cars **stop in strong wind**, and the Seorak cable car changes its hours day by day. Check the operator's website the day before, and go up in the morning. Heavy snow closed Seoraksan's trails in December, and they reopen one by one after safety checks. **Biseondae**, **Ulsanbawi** and **Gwongeumseong** are open again; {red:some high trails, such as Oseam to Bongjeongam and Madeungnyeong to Muneomi, are still closed}, with no reopening date. Bring ice cleats. **Check the Korea National Park Service closure page (knps.or.kr) that morning** before you go.",
+            since: 'Checked 1 January 2027.',
+            source: 'Vegan News 425528, 19 December 2026 (Seoraksan National Park office): from 04:00 on 19 December Osaek–Daecheongbong, Biseondae–Huiungak–Jungcheong–Daecheongbong and Baekdamsa–Suryeomdong reopened; Oseam–Bongjeongam, Daeseung Falls–Daeseungnyeong, Madeungnyeong–Hangyeryeong and others stay closed; the 23 December 22:00 shown on the KNPS page is a system entry, not a reopening time. Earlier, Vegan News: all Seoraksan trails closed from 01:00 on 14 December 2026 under a heavy-snow warning, Heullimgol and Heundeulbawi included; KNPS listed 04:00 on 16 December as the planned end, subject to safety checks. Checked 15 December 2026. sorakcablecar.co.kr (about 5 min, round trip only); travel listings for Balwangsan and Samaksan (wind closures, hours disagree between resellers, so none given). Earlier: Seoraksan 2026 fire-season closure (15 Nov–15 Dec, 11 high sections; Sogongwon–Biseondae, Ulsanbawi and Jujeongol open): LG HelloVision news and supple.kr, plus the 2026 national-park closure list on hiking.kworks.co.kr, checked 2 December 2026. 1 January 2027: Vegan News 433628, 30 December 2026 (Seoraksan National Park office): Heundeulbawi–Ulsanbawi and Sogongwon–Gwongeumseong open since 04:00 on 30 December; six sections still closed (Namgyo-ri–Hangyeryeong junction, Geumganggul–Yeongsiam, Jungcheong–Hangyeryeong, Madeungnyeong–Muneomi, Oseam–Bongjeongam, Daeseungnyeong–Jangsudae), no reopening date set; 3 January 22:00 on the KNPS page is only a system entry.',
           },
           {
             icon: '⏰',
@@ -3577,8 +3577,8 @@ export const cities: City[] = [
             {
               title: 'Winter festivals',
               places: [
-                "[[Pyeongchang Trout Festival|평창송어축제 겨울]], ice fishing and snow sledding on the frozen river in Jinbu, usually January to early February.",
-                "[[Daegwallyeong Snow Festival|대관령 눈꽃축제 겨울]], big snow sculptures in Hoenggye, usually in February.",
+                "[[Pyeongchang Trout Festival|평창송어축제 겨울]], ice fishing and snow sledding on the frozen river in Jinbu, **8 January to 9 February 2027**. Check before you go: it needs thick ice.",
+                "[[Daegwallyeong Snow Festival|대관령 눈꽃축제 겨울]], big snow sculptures in Hoenggye, **29 January to 9 February 2027**.",
               ],
             },
           ],
@@ -3604,7 +3604,7 @@ export const cities: City[] = [
         seoDescription:
           'Cheorwon in winter: the Hantan River Water Trail (Mulwitgil) on floating bridges past Jiktang Falls, basalt cliffs and Seungil Bridge, then the cliff walkway.',
         duration: 'Day trip',
-        updated: '2026-12-20',
+        updated: '2027-01-01',
         tags: [{ icon: 'snow', label: 'Winter only' }, { icon: 'hiking', label: 'Trekking' }],
         image: 'cheorwon-hantan.jpg',
         imageCredit: 'Photo: My Travel Path',
@@ -3632,9 +3632,9 @@ export const cities: City[] = [
           {
             icon: '🎟️',
             title: 'Two trails, two tickets',
-            body: "Each trail has its own ticket: **10,000 won** for an adult, and you get **5,000 won** back in Cheorwon gift vouchers for local cafés and restaurants. The water trail is open **09:00–17:00**, last tickets **16:00**. The cliff walkway is open **09:00–16:00** in winter, last entry about **15:00**. One ticket lets you in and out all day.",
-            since: 'Checked 20 December 2026.',
-            source: 'news-wa 30 Nov 2026 and foxcg (river path 10,000 won, 5,000 won vouchers, 09:00-17:00, last tickets 16:00); source video AMfVvVcg-dw (same price, in and out all day). Cliff walkway: ktriptips 2760361 (10,000 won, 5,000 back); Naver ticket office pages 1078127051 and 1395250492 list 09:00-16:00 and 09:00-15:00 (winter, last entry 15:00), checked 20 Dec 2026.',
+            body: "Each trail has its own ticket: **10,000 won** for an adult, and you get **5,000 won** back in Cheorwon gift vouchers for local cafés and restaurants. The water trail is open **09:00–17:00**, last tickets **16:00**. The cliff walkway is open **09:00–17:00** in winter, last entry **15:00**. One ticket lets you in and out all day.",
+            since: 'Checked 1 January 2027.',
+            source: 'news-wa 30 Nov 2026 and foxcg (river path 10,000 won, 5,000 won vouchers, 09:00-17:00, last tickets 16:00); source video AMfVvVcg-dw (same price, in and out all day). Cliff walkway: ktriptips 2760361 (10,000 won, 5,000 back); Naver ticket office pages 1078127051 and 1395250492 list 09:00-16:00 and 09:00-15:00 (winter, last entry 15:00), checked 20 Dec 2026. 1 January 2027: Travel News (thetravelnews.co.kr, 5 December 2026), citing the Cheorwon county winter notice: cliff walkway 09:00–17:00, last entry 15:00, from 1 November 2026 to 28 February 2027. Festival: VisitKorea (16 January to 14 February 2027); main ground moved from Seungil Bridge to the Goseokjeong flower field, Gangwon Sinmun and onulnews on the Cheorwon Culture Foundation call for stalls (read in search results only).',
           },
         ],
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1QDl_VtF5PUWQwHsMnnmefprnWKIBIjs',
@@ -3678,7 +3678,7 @@ export const cities: City[] = [
             "✂️ Walking only the cliff walkway? Start at Deureuni. The Sundam end begins with a long climb of stairs.",
             "🚕 On weekdays there is no shuttle, so take a taxi back to the start or on to the bus.",
             "🍜 Spend your gift vouchers on lunch. The pink pin on the map is a noodle-soup place right by the Deureuni ticket office.",
-            "📅 The Hantan River Ice Trekking Festival is held on this path, listed for 16 January to 14 February 2027, with shows and winter games under Seungil Bridge.",
+            "📅 The Hantan River Ice Trekking Festival is held on this path from 16 January to 14 February 2027. The main ground, with shows and winter games, is at the Goseokjeong flower field this time.",
             "🔗 Seoraksan, Balwangsan and the birch forest are on the Gangwon Winter Trekking page.",
           ],
         },
@@ -4351,7 +4351,7 @@ export const cities: City[] = [
         seoDescription:
           "Mokpo's old town, Yudalsan and Korea's longest sea cable car, then over the Cheonsa Bridge to the Sinan islands: Purple Island, the Infinite Bridge, Jeungdo salt farm and the 12 Apostles chapels.",
         duration: '2–3 days',
-        updated: '2026-12-12',
+        updated: '2027-01-01',
         tags: [{ icon: 'cablecar', label: 'Sea cable car' }, '🏝️ Islands'],
         whyVisit: [
           "Mokpo's cable car is **Korea's longest over the sea**, gliding over Yudalsan and the harbour to the island of Gohado.",
@@ -4370,9 +4370,9 @@ export const cities: City[] = [
             icon: '🎟️',
             title: 'Sea cable car: winter hours and tickets',
             at: 'Mokpo Sea Cable Car',
-            body: "A return ride costs **24,000 won**, or **29,000 won** in a glass-floor Crystal cabin. In winter it runs **09:30 to 18:00**, on Fridays and Saturdays to **19:00**.",
-            since: 'Checked 12 December 2026.',
-            source: 'Naver Map, 목포해상케이블카 북항승강장 1962607432, winter hours and fares, 12 December 2026.',
+            body: "A return ride costs **26,000 won**, or **31,000 won** in a glass-floor Crystal cabin. In winter (November to February) it runs **09:30 to 19:00** from Sunday to Thursday and to **20:00** on Fridays, Saturdays and public holidays. Tickets stop an hour before closing.",
+            since: 'Checked 1 January 2027.',
+            source: 'Naver Map, 목포해상케이블카 북항승강장 1962607432, winter hours and fares, 12 December 2026. 1 January 2027: official fee and hours page, mmcablecar.com/utilize/fee.html (higher fares and longer hours than Naver listed).',
           },
           {
             icon: '🎟️',
@@ -4680,7 +4680,7 @@ export const cities: City[] = [
         seoTitle: "Korea's German village, Petite France and more",
         seoDescription:
           'Korean places that feel like somewhere else: European villages, a Swiss theme park, an Alps ice festival, Japanese sites and China Towns. 24 places.',
-        updated: '2026-12-15',
+        updated: '2027-01-01',
         image: 'abroad.jpg',
         imageCredit: 'Photo: Choi2451 · CC0',
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1Bbj7tkaIr9_-vF7Y9NRViJcr3pulbGQ',
@@ -4710,9 +4710,9 @@ export const cities: City[] = [
             icon: '❄️',
             title: 'Cheongyang Alps Village: a winter trip',
             at: 'Cheongyang Alps Village',
-            body: "The ice fountains and sledding run only during the **Chilgapsan Ice Fountain Festival**: this winter it has a soft opening from **24 to 31 December**, then runs **1 January to 14 February 2027**. Village open daily 09:00–18:00.",
-            since: 'Checked 15 December 2026.',
-            source: 'Naver place page (hours); 2026 dates from a travel guide. Re-checked 15 December 2026: Chungcheong Today and Joongdo Ilbo (13 December 2026) on the safety plan for the 19th festival: soft opening 24–31 December, festival 1 January–14 February 2027.',
+            body: "The ice fountains and sledding run only during the **Chilgapsan Ice Fountain Festival**, **1 January to 14 February 2027**. Open **09:30 to 19:00** Monday to Thursday and **09:00 to 20:00** Friday to Sunday and on public holidays; tickets stop an hour before closing. After 18:00 the hours can change on the day.",
+            since: 'Checked 1 January 2027.',
+            source: 'Naver place page (hours); 2026 dates from a travel guide. Re-checked 15 December 2026: Chungcheong Today and Joongdo Ilbo (13 December 2026) on the safety plan for the 19th festival: soft opening 24–31 December, festival 1 January–14 February 2027. 1 January 2027: travelpost.kr, citing the Alps Village website (weekdays 09:30–19:00, weekends and holidays 09:00–20:00, after 18:00 subject to change), and ezday (Friday has the weekend hours; tickets to 18:00 on weekdays, 19:00 Friday to Sunday and holidays). The 2027 prices are not announced.',
           },
         ],
         guide: {
