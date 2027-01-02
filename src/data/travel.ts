@@ -1939,16 +1939,16 @@ export const cities: City[] = [
       "The **Olle trails** loop around the coast and through villages for more than 400 km. Public buses are slow and sparse, so many visitors rent a car.",
     ],
     seoTitle: 'Jeju walking trails: Olle routes and Hallasan in snow',
-    seoDescription: 'Jeju walking maps on Google My Maps: Hallasan snow trails (Yeongsil, Eorimok, 1100 Highland) and Olle routes 1, 1-1, 5, 6, 7, 10, 10-1, 17 and 18-1, with toilets pinned.',
+    seoDescription: 'Jeju walking maps: Hallasan snow trails, winter flowers, sledding, and Olle routes 1, 1-1, 5, 6, 7, 10, 10-1, 17 and 18-1, with toilets pinned.',
     image: 'jeju.jpg',
     imageCredit: 'Photo: Jeju Olle Foundation · CC BY-SA 4.0',
     paths: [
       {
         id: 'hallasan-winter-trekking',
-        name: 'Hallasan Winter Trekking: Snow Trails & Camellias',
-        seoTitle: 'Hallasan winter hiking map: Yeongsil, Eorimok',
+        name: 'Jeju Winter Trip: Snow Trails & Flowers',
+        seoTitle: 'Jeju in winter map: Hallasan snow trails, flowers',
         seoDescription:
-          'Hallasan in winter on one map: Yeongsil and Eorimok snow trails, the 1100 Highland, Halla snow bus (한라눈꽃버스) times, camellias and tangerine picking.',
+          'Jeju in winter on one map: Hallasan snow trails (Yeongsil, Eorimok), snow bus (한라눈꽃버스) times, sledding, camellias, canola and plum blossoms.',
         duration: 'Half day per trail',
         updated: '2027-01-02',
         tags: [{ icon: 'snow', label: 'Snow walks' }, { icon: 'hiking', label: 'Trekking' }],
@@ -1957,7 +1957,7 @@ export const cities: City[] = [
         whyVisit: [
           "On the Yeongsil trail you walk past rock pillars white with frost and come out on **a wide snow plain right under the summit wall**.",
           "At the 1100 Highland the bus stops beside a flat boardwalk where **the trees turn white with frost**, with no hiking at all.",
-          "Down by the sea, in the same week, red and pink camellias are in flower.",
+          "Down by the sea, in the same week, red and pink camellias are in flower, and **the first yellow canola opens** below Seongsan Ilchulbong and Sanbangsan.",
           "A hot spring with fizzy mineral water is waiting at the end of the cold day.",
         ],
         story: {
@@ -2029,6 +2029,14 @@ export const cities: City[] = [
             source: 'Naver place page 1081961094 (하례감귤체험농장), read 2 January 2027: 타이벡 감귤 22 Sep 2026 – 31 Jan 2027, 하우스 감귤 1 Feb – 31 Mar 2027.',
           },
           {
+            icon: '🎟️',
+            title: 'Plum blossoms and canola: when and how much',
+            at: 'Camellia gardens',
+            body: "**Norimae Park**: daily **09:00–18:00**, last entry **17:00**, adults **₩9,000**. The plum blossoms are usually at their best in February and early March, when the park holds its **plum blossom festival**. The 2027 dates are not out yet. **Gwangchigi canola field**: open all day with no ticket, and usually full from late January to March. The small private fields nearby and the **Sanbangsan** fields ask about **₩1,000 to ₩2,000** each.",
+            since: 'Checked 2 January 2027.',
+            source: 'Naver place pages 21607831 (노리매: hours, adult 9,000) and 17077646 (유채꽃재배단지, no entry fee, toilet by the car park), read 2 January 2027. Last entry one hour before closing, bloom times and private field prices: Naver blog reports January to March 2026 and December 2026. Norimae and Hueree plum festival dates for 2027 not announced (reports of late December 2026); usual dates early February to early March.',
+          },
+          {
             icon: '⏰',
             title: 'Osulloc Tea Museum hours',
             at: 'Camellia gardens',
@@ -2062,11 +2070,11 @@ export const cities: City[] = [
           },
         ],
         mapUrl: 'https://www.google.com/maps/d/viewer?mid=1XaLkdl5L6wcidPcpD1uJCndlSGPMDYI',
-        keywords: ['Jeju', 'Hallasan', 'KoreaWinter', 'JejuHiking', 'Yeongsil', 'Eorimok', 'WitseOreum', '1100Highland', 'Saryeoni', 'HallasanSnowBus', 'Camellia', 'TangerinePicking', 'Osulloc', 'KoreaTravel'],
+        keywords: ['Jeju', 'Hallasan', 'KoreaWinter', 'JejuHiking', 'Yeongsil', 'Eorimok', 'WitseOreum', '1100Highland', 'Saryeoni', 'HallasanSnowBus', 'JejuWinter', 'Camellia', 'JejuCanola', 'PlumBlossom', 'TangerinePicking', 'Osulloc', 'KoreaTravel'],
         guide: {
           intro: [
             "❄️ Pick one snow walk for a day. Yeongsil is the short one with the rock views, and Eorimok starts closer to the bus. Both end at the same shelter, so many people go up one and come down the other. **Be at the trailhead before noon**, or the rangers will not let you in.",
-            "When the mountain is closed, or you just want an easy day, ride the bus to the 1100 Highland boardwalk or walk under the cedars at Saryeoni. I would keep the camellia gardens and the hot spring for an afternoon on the south side of the island. The two summit trails are another story: a hard full day, and you have to book.",
+            "When the mountain is closed, or you just want an easy day, ride the bus to the 1100 Highland boardwalk or walk under the cedars at Saryeoni. I would keep the camellias, the canola and the hot spring for an afternoon on the south side of the island. With children, go sledding in the fields near Nokkome Oreum after a snowfall. The two summit trails are another story: a hard full day, and you have to book.",
           ],
           groups: [
             {
@@ -2096,10 +2104,11 @@ export const cities: City[] = [
               ],
             },
             {
-              title: 'Saryeoni forest path',
+              title: 'Saryeoni forest path and Bijarim-ro',
               places: [
                 "[[Bijarim-ro entrance|제주 사려니숲길 겨울]], one end of a wide, nearly flat forest road: 10 km and about 3 hours to the other entrance, with no ticket. You can also walk in for half an hour and turn back.",
                 "[[Bulgeun Oreum entrance|제주 사려니숲길 붉은오름 삼나무 겨울]], the other end, with a dense forest of tall cedars right by the gate. Start here for a short visit and photos.",
+                "[[Bijarim-ro|제주 비자림로 삼나무 겨울]], the scenic road past the forest, between rows of tall cedars that turn white after snow. The first few kilometres are the best part, and the road runs 27 km down to the sea. There is no pavement, so see it from a bus or a taxi.",
               ],
             },
             {
@@ -2114,21 +2123,25 @@ export const cities: City[] = [
               ],
             },
             {
-              title: 'Camellia gardens, tangerines, green tea and a hot spring',
+              title: 'Camellia gardens, canola, plum blossoms, tangerines and a hot spring',
               places: [
                 "[[Camellia Hill|제주 카멜리아힐 동백 겨울]], a large garden of paths under red and pink camellia trees, usually at their best in December and January.",
                 "[[Hueree Natural Park|제주 휴애리 동백축제 겨울]], a garden park on the south slope of Hallasan with a camellia festival each winter and tangerine picking in season.",
                 "[[Dongbaek Forest|제주 동백포레스트 겨울]], a camellia grove close to Hueree, easy to see on the same trip.",
                 "[[Jeju Dongbaek Arboretum|제주동백수목원 겨울]], big ball-shaped camellia trees, pink all over in mid-winter.",
                 "[[Wimi camellia grove|제주 위미 동백나무군락 겨울]], tall old camellias along a village lane, planted long ago by a village woman as a wall against the sea wind. It is an open lane.",
+                "[[Gwangchigi canola field|광치기해변 유채꽃 성산일출봉]], yellow flowers with Seongsan Ilchulbong behind them, across the road from the beach. It is on the east coast, at the end of Olle route 1.",
+                "[[Sanbangsan canola fields|산방산 유채꽃밭]], private fields right under the rock dome of Sanbangsan. Some of them flower as early as December.",
+                "[[Norimae Park|제주 노리매공원 매화]], a garden around a pond, full of plum trees. They flower in February, and the park holds a plum blossom festival.",
                 "[[Harye tangerine farm|하례감귤체험농장 귤따기]], an orchard close to Hueree and Dongbaek Forest where you pick your own tangerines and eat as many as you like.",
                 "[[Osulloc Tea Museum|제주 오설록 티뮤지엄 녹차밭]], a green tea museum and café beside wide tea fields that stay green in winter. It is on the west side of the island, past Camellia Hill.",
                 "[[Sanbangsan carbonated hot spring|제주 산방산탄산온천 겨울]], a bathhouse near Sanbangsan with separate baths for men and women and outdoor pools.",
               ],
             },
             {
-              title: 'More snow and forest stops',
+              title: 'More snow and forest stops, with sledding',
               places: [
+                "[[Nokkome Oreum sledding|제주 노꼬메오름 눈썰매]], open fields where Jeju families bring plastic sleds after a good snowfall. It is natural snow, not a sledding park, so bring your own sled and go soon, because it melts fast. The fields are private ranch land: stay outside the fences. {red:After heavy snow the road there (1117) can close.}",
                 "[[Shiny forest path|제주 샤이니숲길 겨울]], a very short path between two rows of tall cypress trees with low stone walls. People come here for the photo, not for a walk.",
                 "[[Let's Run Farm|제주 렛츠런팜 전망대 겨울]], a racehorse ranch with white fences and a lookout towards Hallasan.",
                 "[[Jeju Stone Park|제주돌문화공원 겨울]], a very large park of black volcanic stone, with rows of old stone grandfathers and a round pond on the museum roof.",
@@ -2151,7 +2164,7 @@ export const cities: City[] = [
             "💧 Bring water, a hot drink and food. Nothing is sold on the mountain above the trailheads.",
             "🌲 For Saryeoni, reports say buses 231 and 232 from Jeju Bus Terminal reach the Bulgeun Oreum entrance in about an hour, and 232 passes both entrances. They do not run often, so check the return time before you walk in.",
             "🚌 Buses **231** and **232** also stop at **Let's Run Farm** (제주목장) and **Muryeongari** (물영아리). **231** stops at **Jeju Stone Park** too, and the **Shiny forest path** is about 550 m from the Saryeoni Village (사려니마을) stop of bus **232**.",
-            "🚕 The camellia gardens are easiest by taxi: Camellia Hill from Jungmun, about 15 minutes, and the others from Seogwipo.",
+            "🚕 The camellia gardens are easiest by taxi: Camellia Hill from Jungmun, about 15 minutes, and the others from Seogwipo. Take a taxi to the **Nokkome Oreum** sledding fields and **Norimae Park** too.",
             "🔗 The Wimi camellia grove is on Olle route 5. The [Olle Trail 5-6-7 page](https://koreatravelpath.com/jeju/jeju-olle-trail/) has the coast walk past it.",
           ],
         },
